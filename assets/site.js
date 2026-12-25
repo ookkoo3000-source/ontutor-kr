@@ -21,7 +21,7 @@ const FORM_ENDPOINT = "https://formsubmit.co/ajax/ookkoo12@naver.com";
     if(!document.getElementById('c_agree').checked){alert('개인정보 수집·이용에 동의해 주세요.');return}
     const btn=f.querySelector('button[type=submit]'),o=btn.textContent;btn.disabled=true;btn.textContent='접수 중…';
     const payload={_subject:'[ontutor.kr] 상담 신청 · '+v('c_name'),_template:'table',_captcha:'false',사이트:'ontutor.kr',성함:v('c_name'),연락처:v('c_phone'),학년:v('c_grade'),관심:v('c_topic'),남길말:v('c_memo'),접수페이지:location.pathname,접수시각:new Date().toLocaleString('ko-KR')};
-    try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});if(!r.ok)throw 0;
+    try{const r=await fetch(FORM_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)});if(!r.ok)throw 0;const j=await r.json().catch(()=>({}));if(String(j.success)!=='true')throw 0;
       document.getElementById('consultOk').hidden=false;btn.textContent='접수 완료';f.reset();}
     catch(err){alert('전송에 실패했습니다. 잠시 후 다시 시도하시거나 010-2068-5776로 연락 주세요.');btn.disabled=false;btn.textContent=o;}
   });
