@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ontutor.kr/</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://ontutor.kr/ib.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://ontutor.kr/ap.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://ontutor.kr/igcse.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://ontutor.kr/sat.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://ontutor.kr/about.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://ontutor.kr/contact.html</loc><lastmod>2026-12-25</lastmod></url>
-  <url><loc>https://ontutor.kr/privacy.html</loc><lastmod>2026-12-25</lastmod></url>
+  <url><loc>https://ontutor.kr/</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ontutor.kr/ib.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ontutor.kr/ap.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ontutor.kr/igcse.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ontutor.kr/sat.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ontutor.kr/about.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ontutor.kr/contact.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ontutor.kr/price.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ontutor.kr/faq-fee.html</loc><lastmod>2026-12-26</lastmod></url>
+  <url><loc>https://ontutor.kr/privacy.html</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
