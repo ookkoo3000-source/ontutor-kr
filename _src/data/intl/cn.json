@@ -1,0 +1,3384 @@
+[
+  {
+    "q": "Shanghai American School",
+    "status": "ok",
+    "name_en": "Shanghai American School",
+    "name_ko": "상하이 미국학교",
+    "short": "SAS",
+    "country": "중국",
+    "city": "상하이",
+    "area": "푸동·푸시 2개 캠퍼스",
+    "website": "https://www.saschina.org",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Pudong Campus: Pre-K3 to 12th Grade / Puxi Campus: Pre-K3 to 12th Grade",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://www.saschina.org/admissions"
+    },
+    "programmes": {
+      "v": [
+        "IB DP",
+        "AP"
+      ],
+      "src": [
+        "https://www.saschina.org/admissions",
+        "https://www.ibo.org/school/001207",
+        "https://www.ibo.org/programmes/find-an-ib-school/ibap/s/shanghai-american-school-pudong-campus"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "MATH ANALYSIS",
+        "BUS MAN",
+        "BIOLOGY",
+        "MUSIC",
+        "FILM",
+        "SPANISH AB.",
+        "VISUAL ARTS",
+        "MATH APPS",
+        "PSYCHOLOGY",
+        "ENGLISH A LAL",
+        "ECONOMICS",
+        "PHYSICS",
+        "FRENCH AB.",
+        "MANDARIN AB.",
+        "GLOB. POL",
+        "COMPUTER SC.",
+        "SPANISH B",
+        "FRENCH B",
+        "SPORTS EX SCI",
+        "ENV. AND SOC.",
+        "CHEMISTRY",
+        "ENGLISH A LIT",
+        "THEATRE",
+        "HISTORY",
+        "PHILOSOPHY",
+        "THEORY KNOWL.",
+        "CHINESE B",
+        "DANCE",
+        "SWEDISH A LIT",
+        "HEBREW A LIT",
+        "CHINESE A LAL"
+      ],
+      "src": "https://www.ibo.org/school/001207"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "Pre-K: strong preference for those already three years old by the first day of the academic year or before mid-August, whichever is first; Kindergarten: students should be five years old",
+      "src": "https://www.saschina.org/admissions"
+    },
+    "admission_tests": {
+      "v": [
+        "Student interview",
+        "Parent interview",
+        "English language proficiency test (non-native)",
+        "NWEA MAP (Math, Language Usage, Reading) Grade 6-12",
+        "Writing sample"
+      ],
+      "src": "https://www.saschina.org/admissions"
+    },
+    "admission_steps": {
+      "v": [
+        "Family Questionnaire Form",
+        "Confidential School Recommendation Form",
+        "School reports (current + previous two years)",
+        "Grade 6-12: English·Math teacher recommendation forms",
+        "선발 지원자 평가·면접"
+      ],
+      "src": "https://www.saschina.org/admissions"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "Families from over 45 countries (입학 페이지 표기, 연도 미표기)",
+      "src": "https://www.saschina.org/admissions"
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "SHMEC 외국인 자녀 학교 규정에 따라 지원 자격 4범주: 1) 외국 시민 자녀 2) 해외 출생 중국 시민 자녀 3) 홍콩·마카오·대만 거주민 자녀 4) SHMEC 면제서(waiver) 보유. 가족의 여권, 상하이 근무·거주 여부로 판단. 한국 여권 학생은 1번 범주.",
+      "src": "https://www.saschina.org/admissions"
+    },
+    "notes": "IB DP 과목은 IBO 페이지의 \"현재 등록 과목\" 목록(Puxi 001207 기준; Pudong 002763 별도). AP 과목 목록은 HS course catalogue 미확인. 비영리 학교로 소개. 설립연도 공식 페이지 미확인.",
+    "k": {
+      "short": "SAS",
+      "city": "상하이",
+      "area": "푸동·푸시 2개 캠퍼스",
+      "grades": "Pre-K3~12학년",
+      "year_start": null,
+      "founded": null,
+      "system": "미국식",
+      "tests": [
+        "학생 면접",
+        "학부모 면접",
+        "영어 능력 시험(비원어민)",
+        "NWEA MAP(수학·언어 사용·읽기, 6~12학년)",
+        "영어 작문 샘플"
+      ],
+      "steps": [
+        "가정 설문지 제출",
+        "학교 추천서 제출",
+        "최근 2년 성적표 제출",
+        "6~12학년 영어·수학 교사 추천서",
+        "선발 지원자 평가·면접"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "상하이 외국인 자녀 학교 규정(SHMEC)에 따라 4개 범주만 지원할 수 있어요. 한국 여권 학생은 외국 시민 자녀 범주에 해당해요.",
+      "cutoff": "Pre-K는 학년 시작일 또는 8월 중순 중 먼저 오는 날까지 만 3세가 되는 것이 우선이고, 유치원은 만 5세여야 해요.",
+      "students": null,
+      "nationalities": "45개국 이상(연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [
+        "Math Analysis and Approaches",
+        "Business Management",
+        "Biology",
+        "Music",
+        "Film",
+        "Spanish ab initio",
+        "Visual Arts",
+        "Math Applications and Interpretations",
+        "Psychology",
+        "English A: Language and Literature",
+        "Economics",
+        "Physics",
+        "French ab initio",
+        "Mandarin ab initio",
+        "Global Politics",
+        "Computer Science",
+        "Spanish B",
+        "French B",
+        "Sports, Exercise and Health Science",
+        "Environmental Systems and Societies",
+        "Chemistry",
+        "English A: Literature",
+        "Theatre",
+        "History",
+        "Philosophy",
+        "Theory of Knowledge",
+        "Chinese B",
+        "Dance",
+        "Swedish A: Literature",
+        "Hebrew A: Literature",
+        "Chinese A: Language and Literature"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "DP 과목은 푸시 캠퍼스(IBO 001207) 기준이라 푸동 캠퍼스와 다를 수 있어요",
+        "AP 과목 목록은 확인되지 않았어요"
+      ],
+      "name_ko": "상하이 미국학교"
+    }
+  },
+  {
+    "q": "Shanghai Community International School",
+    "status": "ok",
+    "name_en": "Shanghai Community International School",
+    "name_ko": "상하이 커뮤니티 국제학교",
+    "short": "SCIS",
+    "country": "중국",
+    "city": "상하이",
+    "area": "홍차오(창닝구)·푸동 캠퍼스",
+    "website": "https://www.scis-china.org",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Kindergarten to high school",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://ibo.org/programmes/find-an-ib-school?SearchFields.ProgrammeMYP=true&page=89"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.ibo.org/school/003565",
+        "https://ibo.org/programmes/find-an-ib-school/ibap/s/shanghai-community-international-school--pudong-campus",
+        "https://ibo.org/programmes/find-an-ib-school?SearchFields.ProgrammeMYP=true&page=89"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원(OpenApply)",
+        "영어 능력 평가 결과(1-12학년, 있으면)",
+        "학습지원 서류(IEP 등, 있으면)",
+        "학생·부모 여권 사본",
+        "거주 비자 사본",
+        "출생증명서",
+        "예방접종 기록"
+      ],
+      "src": "https://www.scis-china.org/admissions/apply"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "SHMEC 규정상 4범주만 입학 가능: Type A 외국 시민 자녀, Type B 중국 시민 자녀 중 해외 출생증명서(B1) 또는 홍콩·마카오·대만 출생(B2), Type C 홍콩·마카오·대만 거주민 자녀. 한국 여권 학생은 Type A.",
+      "src": "https://www.scis-china.org/admissions/admissions-guidelines"
+    },
+    "notes": "공식 사이트는 Cloudflare로 직접 열람 불가, 검색 결과 발췌로 확인. DP 과목·설립연도·학생 수 미확인.",
+    "k": {
+      "short": "SCIS",
+      "city": "상하이",
+      "area": "홍차오(창닝구)·푸동 캠퍼스",
+      "grades": "유치원~고등학교",
+      "year_start": null,
+      "founded": null,
+      "system": "IB",
+      "tests": [],
+      "steps": [
+        "온라인 지원(OpenApply)",
+        "영어 능력 평가 결과(있으면)",
+        "학습지원 서류(있으면)",
+        "학생·부모 여권 사본",
+        "거주 비자 사본",
+        "출생증명서",
+        "예방접종 기록"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "SHMEC 규정상 A·B·C 유형 중 하나에 해당해야 해요. 한국 여권 학생은 외국 시민 자녀(A 유형)에 해당해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "DP 과목, 설립연도, 학생 수는 확인되지 않았어요",
+        "공식 사이트를 직접 열지 못해 검색 발췌로 확인한 값이 있어요"
+      ],
+      "name_ko": "상하이 커뮤니티 국제학교"
+    }
+  },
+  {
+    "q": "Dulwich College Shanghai Pudong",
+    "status": "ok",
+    "name_en": "Dulwich College Shanghai Pudong",
+    "name_ko": "덜위치 칼리지 상하이 푸동",
+    "short": "덜위치 푸동",
+    "country": "중국",
+    "city": "상하이",
+    "area": "푸동 진차오",
+    "website": "https://shanghai-pudong.dulwich.org",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Kindergarten to high school (ages 2–18)",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://shanghai-pudong.dulwich.org/admissions/apply/eligibility"
+    },
+    "programmes": {
+      "v": [
+        "IB DP"
+      ],
+      "src": [
+        "https://www.ibo.org/school/003057"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": "After the initial review of the application materials, the admissions office will contact you with payment information (금액 미기재)",
+      "src": "https://dulwichpudong.openapply.cn/"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "상하이 교육국 정책상 6개 범주만 가능. 1) 부모가 외국 여권 소지자이며 상하이 발급 취업·거주 허가 보유 2) 홍콩·마카오·대만 부모 3) 중국 여권 부모+해외 출생 자녀 등. 한국 여권 가정은 1번 범주(상하이 거주허가·취업허가 필요).",
+      "src": "https://dulwichpudong.openapply.cn/"
+    },
+    "notes": "IBO: IB School since 05 December 2006, 수업 언어 ENGLISH, CHINESE. 영국식 IGCSE 개설은 공식 페이지 미확인. grades 표기는 상하이시 정부 안내.",
+    "k": {
+      "short": "덜위치 푸동",
+      "city": "상하이",
+      "area": "푸동 진차오",
+      "grades": "유치원~고등학교(만 2~18세)",
+      "year_start": null,
+      "founded": null,
+      "system": "영국식",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "상하이 교육국 기준상 6개 범주 중 하나에 해당해야 해요. 한국 여권 가정은 상하이 취업·거주허가를 가진 부모가 있는 범주에 해당해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학년 범위는 상하이시 정부 안내 기준이에요",
+        "영국식 IGCSE 개설은 공식 페이지에서 확인되지 않았어요"
+      ],
+      "name_ko": "덜위치 칼리지 상하이 푸동"
+    }
+  },
+  {
+    "q": "Dulwich College Shanghai Puxi",
+    "status": "ok",
+    "name_en": "Dulwich College Shanghai Puxi",
+    "name_ko": "덜위치 칼리지 상하이 푸시",
+    "short": "덜위치 푸시",
+    "country": "중국",
+    "city": "상하이",
+    "area": "민항구 마차오",
+    "website": "https://shanghai-puxi.dulwich.org",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Toddler to Year 9, plus Year 11 (2026-2027 academic year); Toddler to Year 9 from the 2027-2028 academic year",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://shanghai-puxi.dulwich.org/admissions/admissions-overview"
+    },
+    "programmes": {
+      "v": [
+        "IB DP"
+      ],
+      "src": [
+        "https://www.ibo.org/school/060390"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "The primary language of the classroom is English ... we assess the level of English of non-native speakers.",
+      "src": "https://shanghai-puxi.dulwich.org/admissions/admissions-overview"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "외국 여권 또는 외국 출생증명서 보유 학생만 입학 가능(SMEC 기준). 부모 중 한쪽이라도 외국 여권이면 지원 가능, 부모 모두 중국 국적이면 SMEC 면제서 필요. 학업 선발(academically selective), 비원어민은 영어 수준 평가.",
+      "src": "https://shanghai-puxi.dulwich.org/admissions/apply/admissions-criteria"
+    },
+    "notes": "중요: 상하이시 정부 안내에 따르면 2027-28학년도부터 Toddler–Year 9만 운영(고등과정 축소). IBO에는 DP 인가(2021-05-13)가 남아 있으나 2027-28 이후 DP 운영 여부는 학교 공지 확인 필요.",
+    "k": {
+      "short": "덜위치 푸시",
+      "city": "상하이",
+      "area": "민항구 마차오",
+      "grades": "2026-27학년도 토들러~9학년·11학년, 2027-28학년도부터 토들러~9학년",
+      "year_start": null,
+      "founded": null,
+      "system": "영국식",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": "수업 언어는 영어이고, 비원어민 학생은 영어 수준을 평가해요.",
+      "knote": "외국 여권 또는 외국 출생증명서가 있는 학생만 입학할 수 있어요. 부모 한 명이라도 외국 여권이면 지원할 수 있고, 부모가 모두 중국 국적이면 면제서가 필요해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "2027-28학년도부터 토들러~9학년만 운영된다는 상하이시 안내가 있어 DP 운영 여부를 학교 공지로 확인해야 해요"
+      ],
+      "name_ko": "덜위치 칼리지 상하이 푸시"
+    }
+  },
+  {
+    "q": "Western International School of Shanghai",
+    "status": "ok",
+    "name_en": "Western International School of Shanghai",
+    "name_ko": "상하이 서화(西华) 국제학교",
+    "short": "WISS",
+    "country": "중국",
+    "city": "상하이",
+    "area": "칭푸구 쉬징",
+    "website": "https://www.wiss.cn",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Kindergarten to high school",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://new.wiss.cn/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "IB CP"
+      ],
+      "src": [
+        "http://www.ibo.org/programmes/find-an-ib-school/ibap/w/western-international-school-of-shanghai"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "MATH ANALYSIS",
+        "BUS MAN",
+        "BIOLOGY",
+        "MUSIC",
+        "FILM",
+        "SPANISH AB.",
+        "VISUAL ARTS",
+        "MATH APPS",
+        "PSYCHOLOGY",
+        "ENGLISH A LAL",
+        "ECONOMICS",
+        "PHYSICS",
+        "GERMAN A LAL",
+        "FRENCH AB.",
+        "MANDARIN AB.",
+        "SPANISH B",
+        "FRENCH B",
+        "ENGLISH B",
+        "CHEMISTRY",
+        "DESIGN TECH.",
+        "THEATRE",
+        "HISTORY",
+        "KOREAN A LIT",
+        "GERMAN B",
+        "THEORY KNOWL.",
+        "CHINESE B",
+        "CHINESE A LAL"
+      ],
+      "src": "http://www.ibo.org/programmes/find-an-ib-school/ibap/w/western-international-school-of-shanghai"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "Admissions Placement Assessment",
+        "Academic Interview",
+        "English speaking·reading·writing evaluation"
+      ],
+      "src": "http://www.wiss.cn/wiss-welcome-to-admissions.html"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서",
+        "최근 2년 성적표",
+        "교사 추천서",
+        "학생·부모 여권 사본",
+        "의료 정보",
+        "배치평가·면접·캠퍼스 투어",
+        "지원비 납부"
+      ],
+      "src": "http://www.wiss.cn/wiss-welcome-to-admissions.html"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "Admission is open to all foreign citizenship holders. 학생은 부모 1명 또는 승인된 후견인(위임장)과 거주해야 함. 중등 지원자는 교과 수강 가능한 영어 수준 필요. DP에 KOREAN A LIT 등록 학생 있음(IBO).",
+      "src": "http://www.wiss.cn/wiss-welcome-to-admissions.html"
+    },
+    "notes": "IBO: IB School since 28 April 2010, MYP 2012, CP(IBCC) 2017. 홈페이지에 \"Shanghai's First IB School\" 표기. 상시 입학(rolling).",
+    "k": {
+      "short": "WISS",
+      "city": "상하이",
+      "area": "칭푸구 쉬징",
+      "grades": "유치원~고등학교",
+      "year_start": null,
+      "founded": null,
+      "system": "IB",
+      "tests": [
+        "배치 평가",
+        "학업 면접",
+        "영어 말하기·읽기·쓰기 평가"
+      ],
+      "steps": [
+        "온라인 지원서 제출",
+        "최근 2년 성적표",
+        "교사 추천서",
+        "학생·부모 여권 사본",
+        "의료 정보",
+        "배치평가·면접·캠퍼스 투어",
+        "지원비 납부"
+      ],
+      "fee": null,
+      "eal": "중등 지원자는 교과 수업을 따라갈 수 있는 영어 수준이 필요해요.",
+      "knote": "외국 시민권이 있으면 누구나 지원할 수 있어요. 학생은 부모 한 명 또는 승인된 후견인과 함께 거주해야 해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [
+        "Math Analysis and Approaches",
+        "Business Management",
+        "Biology",
+        "Music",
+        "Film",
+        "Spanish ab initio",
+        "Visual Arts",
+        "Math Applications and Interpretations",
+        "Psychology",
+        "English A: Language and Literature",
+        "Economics",
+        "Physics",
+        "German A: Language and Literature",
+        "French ab initio",
+        "Mandarin ab initio",
+        "Spanish B",
+        "French B",
+        "English B",
+        "Chemistry",
+        "Design Technology",
+        "Theatre",
+        "History",
+        "Korean A: Literature",
+        "German B",
+        "Theory of Knowledge",
+        "Chinese B",
+        "Chinese A: Language and Literature"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [],
+      "name_ko": "상하이 서화 국제학교"
+    }
+  },
+  {
+    "q": "Yew Chung International School of Shanghai",
+    "status": "ok",
+    "name_en": "Yew Chung International School of Shanghai",
+    "name_ko": "상하이 요중(耀中) 국제학교",
+    "short": "YCIS 상하이",
+    "country": "중국",
+    "city": "상하이",
+    "area": "푸시(창닝구)·푸동·린강 캠퍼스",
+    "website": "https://www.ycis-sh.com",
+    "founded": {
+      "v": 1993,
+      "src": "http://www.ycis-sh.com/"
+    },
+    "grades": {
+      "v": "K2 to Year 13",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": [
+        "IB DP"
+      ],
+      "src": [
+        "http://www.ibo.org/programmes/find-an-ib-school/ibap/y/yew-chung-international-school-shanghai",
+        "https://www.ibo.org/en/school/006318"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "MATH ANALYSIS",
+        "BUS MAN",
+        "BIOLOGY",
+        "MUSIC",
+        "VISUAL ARTS",
+        "MATH APPS",
+        "PSYCHOLOGY",
+        "ENGLISH A LAL",
+        "ECONOMICS",
+        "PHYSICS",
+        "MANDARIN AB.",
+        "COMPUTER SC.",
+        "ENGLISH B",
+        "SPORTS EX SCI",
+        "ENV. AND SOC.",
+        "CHEMISTRY",
+        "THEATRE",
+        "HISTORY",
+        "THEORY KNOWL.",
+        "GEOGRAPHY",
+        "CHINESE B",
+        "CHINESE A LAL",
+        "DIGITAL SOC."
+      ],
+      "src": "https://www.ibo.org/en/school/006318"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "SHMEC 규정상 3범주만 가능: 외국 시민 자녀, 대만·홍콩·마카오 거주민 자녀, 중국 시민의 해외 출생 자녀. 외국 시민 자녀는 자녀·부모 여권, 비자/거주허가, 상하이 거주 증빙, 외국인 취업증, 고용증명 필요.",
+      "src": "https://www.ycis-sh.com/en/admissions/eligibility-requirements-n-guidelines"
+    },
+    "notes": "\"established in 1993 as the first independent international school in Shanghai officially recognised by and registered with the Chinese government\" (홈페이지). DP 과목은 푸동 캠퍼스(IBO 006318) 등록 과목. 푸시 IBO 001496.",
+    "k": {
+      "short": "YCIS 상하이",
+      "city": "상하이",
+      "area": "푸시(창닝구)·푸동·린강 캠퍼스",
+      "grades": "K2~13학년",
+      "year_start": null,
+      "founded": 1993,
+      "system": null,
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "SHMEC 규정상 외국 시민 자녀, 대만·홍콩·마카오 거주민 자녀, 해외 출생 중국 시민 자녀 3개 범주만 가능해요. 외국 시민 자녀는 여권, 비자나 거주허가, 상하이 거주 증빙 등이 필요해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [
+        "Math Analysis and Approaches",
+        "Business Management",
+        "Biology",
+        "Music",
+        "Visual Arts",
+        "Math Applications and Interpretations",
+        "Psychology",
+        "English A: Language and Literature",
+        "Economics",
+        "Physics",
+        "Mandarin ab initio",
+        "Computer Science",
+        "English B",
+        "Sports, Exercise and Health Science",
+        "Environmental Systems and Societies",
+        "Chemistry",
+        "Theatre",
+        "History",
+        "Theory of Knowledge",
+        "Geography",
+        "Chinese B",
+        "Chinese A: Language and Literature",
+        "Digital Society"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "DP 과목은 푸동 캠퍼스(IBO 006318) 등록 기준이라 다른 캠퍼스와 다를 수 있어요"
+      ],
+      "name_ko": "상하이 요중 국제학교"
+    }
+  },
+  {
+    "q": "Concordia International School Shanghai",
+    "status": "ok",
+    "name_en": "Concordia International School Shanghai",
+    "name_ko": "상하이 콩코디아 국제학교",
+    "short": "콩코디아",
+    "country": "중국",
+    "city": "상하이",
+    "area": "푸동 진차오",
+    "website": "https://www.concordiashanghai.org",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Kindergarten to high school",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://www.concordiashanghai.org/academics/high-school"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "Applied Learning",
+        "Global Online Academy"
+      ],
+      "src": [
+        "https://www.concordiashanghai.org/academics/high-school",
+        "https://www.concordiashanghai.org/academics/high-school/ap"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원·서류(지원비, 성적표, 시험 결과, 추천서)",
+        "초기 검토",
+        "(필요시) 영어 평가"
+      ],
+      "src": "https://www.concordiashanghai.org/Admissions"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "Kindergarten–Grade 12 지원자는 연령 수준의 영어 능력 필요. Preschool·Pre-K는 초급 영어로 입학 가능. 모국어·영어 교육 연수·성적·추천서에 따라 영어 평가.",
+      "src": "https://www.concordiashanghai.org/admissions/requirements"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "SHMEC 규정에 따른 6개 범주 중 하나 충족 필요(외국인 가정은 상하이 근무 부모 1명 이상). 재학 중 부모 1명 이상과 상하이 거주 필수, 위반 시 퇴학·학비 몰수.",
+      "src": "https://www.concordiashanghai.org/admissions/requirements"
+    },
+    "notes": "AP 수강 한도: 9·10학년 1과목, 11학년 3과목, 12학년 4과목(공식 AP 페이지). 전체 AP 목록은 HS Course Guide 2026-27 PDF(https://doc.concordiashanghai.cn/ciss-website/prod/Public/ACADEMICS/HS/High%20School%20Course%20Guide%20%E2%80%93%202026-2027%20Final.pdf)에 있으나 미추출. IB 미운영(공식 페이지상 AP).",
+    "k": {
+      "short": "콩코디아",
+      "city": "상하이",
+      "area": "푸동 진차오",
+      "grades": "유치원~고등학교",
+      "year_start": null,
+      "founded": null,
+      "system": "미국식",
+      "tests": [],
+      "steps": [
+        "온라인 지원 및 서류 제출(지원비, 성적표, 시험 결과, 추천서)",
+        "초기 검토",
+        "필요 시 영어 평가"
+      ],
+      "fee": null,
+      "eal": "유치원~12학년 지원자는 나이에 맞는 영어 능력이 필요해요. 유치원과 Pre-K는 초급 영어로도 입학할 수 있어요.",
+      "knote": "SHMEC 규정의 6개 범주 중 하나를 충족해야 해요. 외국인 가정은 상하이에서 근무하는 부모 한 명 이상이 필요하고, 재학 중에도 부모 한 명 이상이 상하이에 살아야 해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "AP 과목 전체 목록은 공식 자료에서 확인되지 않았어요"
+      ],
+      "name_ko": "상하이 콩코디아 국제학교"
+    }
+  },
+  {
+    "q": "British International School Shanghai Puxi",
+    "status": "ok",
+    "name_en": "The British International School Shanghai, Puxi",
+    "name_ko": "상하이 영국국제학교 푸시",
+    "short": "BISS 푸시",
+    "country": "중국",
+    "city": "상하이",
+    "area": "민항구 화차오",
+    "website": "https://www.nordangliaeducation.com/biss-puxi",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Kindergarten to high school",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": [
+        "IB DP"
+      ],
+      "src": [
+        "https://www.ibo.org/en/school/003359"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "Age-appropriate online exam",
+        "Interview with senior admissions member",
+        "English language assessment"
+      ],
+      "src": "https://www.nordangliaeducation.com/biss-puxi/admissions/entry-requirements"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서",
+        "최근 2년 성적표",
+        "의료 서류",
+        "여권 정보",
+        "평가·면접"
+      ],
+      "src": "https://www.nordangliaeducation.com/biss-puxi/admissions/entry-requirements"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "상하이시 정부 \"외국인 자녀 학교\" 목록에 등록된 학교(上海英国外籍人员子女学校). 학교 입학 페이지에는 여권 정보 제출 요구만 있고 국적 범주 상세는 미게재.",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "notes": "노드앵글리아 소속. IBO: IB School since 09 May 2007. IGCSE 개설은 공식 페이지 미확인. 상시 접수.",
+    "k": {
+      "short": "BISS 푸시",
+      "city": "상하이",
+      "area": "민항구 화차오",
+      "grades": "유치원~고등학교",
+      "year_start": null,
+      "founded": null,
+      "system": "영국식",
+      "tests": [
+        "나이에 맞는 온라인 시험",
+        "입학 담당자 면접",
+        "영어 능력 평가"
+      ],
+      "steps": [
+        "온라인 지원서 제출",
+        "최근 2년 성적표",
+        "의료 서류",
+        "여권 정보 제출",
+        "평가·면접"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "상하이시 외국인 자녀 학교 목록에 등록된 학교예요. 입학 페이지에는 여권 정보 제출만 안내돼 있고 국적 기준 상세는 공개돼 있지 않아요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "국적 자격 상세는 공개되지 않았어요",
+        "IGCSE 개설은 공식 페이지에서 확인되지 않았어요"
+      ],
+      "name_ko": "상하이 영국국제학교 푸시"
+    }
+  },
+  {
+    "q": "Wellington College International Shanghai",
+    "status": "ok",
+    "name_en": "Wellington College International Shanghai",
+    "name_ko": "웰링턴 칼리지 상하이",
+    "short": "웰링턴 상하이",
+    "country": "중국",
+    "city": "상하이",
+    "area": "푸동",
+    "website": "https://shanghai.wellingtoncollege.cn",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Kindergarten to high school",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": [
+        "IB DP"
+      ],
+      "src": [
+        "https://www.ibo.org/en/school/050582"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "지원서 작성·서명",
+        "지원비",
+        "최근 2년 영문 성적표",
+        "특수교육 서류(해당시)",
+        "SHMEC 요구 서류(여권, 관계 증빙, 상하이 거주허가 등)"
+      ],
+      "src": "https://oss.wellingtoncollege.cn/wellington/20260306/1772772729887_013318276423023856.pdf"
+    },
+    "application_fee": {
+      "v": "RMB 3,500 non-refundable application fee",
+      "src": "https://oss.wellingtoncollege.cn/wellington/20260306/1772772729887_013318276423023856.pdf"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "SHMEC 정책상 6범주만 지원 가능. Type A: 근무 부모가 상하이 외국인 취업허가 보유 외국인. 외국 여권 학생은 유효한 장기 비자 필요. 해외 거주 가정은 입학 후 30일 내 거주허가·상하이 거주 증빙 제출.",
+      "src": "https://shanghai.wellingtoncollege.cn/admissions/eligibility-requirements"
+    },
+    "notes": "IBO: IB School since 17 March 2015, 기숙 MIXED 표기. IGCSE 개설 여부 공식 페이지 미확인.",
+    "k": {
+      "short": "웰링턴 상하이",
+      "city": "상하이",
+      "area": "푸동",
+      "grades": "유치원~고등학교",
+      "year_start": null,
+      "founded": null,
+      "system": null,
+      "tests": [],
+      "steps": [
+        "지원서 작성·서명",
+        "지원비 납부",
+        "최근 2년 영문 성적표",
+        "특수교육 서류(해당 시)",
+        "SHMEC 요구 서류(여권, 관계 증빙, 상하이 거주허가 등)"
+      ],
+      "fee": "RMB 3,500 (환불 불가 지원비)",
+      "eal": null,
+      "knote": "SHMEC 정책상 6개 범주 중 하나에 해당해야 지원할 수 있어요. 외국 여권 학생은 유효한 장기 비자가 필요하고, 해외 거주 가정은 입학 후 30일 안에 상하이 거주 증빙을 내야 해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [],
+      "name_ko": "웰링턴 칼리지 상하이"
+    }
+  },
+  {
+    "q": "Harrow International School Shanghai",
+    "status": "ok",
+    "name_en": "Harrow International School Shanghai",
+    "name_ko": "상하이 해로우 국제학교",
+    "short": "해로우 상하이",
+    "country": "중국",
+    "city": "상하이",
+    "area": "푸동",
+    "website": "https://www.harrowshanghai.cn",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Kindergarten to high school",
+      "src": "https://english.shanghai.gov.cn/en-Individuals-BasicEducation/20260827/81c8cafd1e014a639567f6541f125bab.html"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.harrowshanghai.cn/wp-content/uploads/2023/09/Prospectus-2026.pdf"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE",
+        "A Level",
+        "EPQ"
+      ],
+      "src": [
+        "https://www.harrowshanghai.cn/academic/upper-school",
+        "https://www.harrowshanghai.cn/academic/sixth-form",
+        "https://www.harrowshanghai.cn/wp-content/uploads/2025/11/School-Profile-2025-26.pdf"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "IGCSE core: Mathematics, English (first & second language), Physics, Chemistry, Biology, Global Perspectives",
+        "IGCSE options: Chinese (first & second language), Spanish, Geography, History, Art and Design, Music, Drama, Business Studies, Economics, Computer Science, Physical Education",
+        "A Level: Art and Design, Biology, Business, Chemistry, Chinese, Computer Science, Economics, English Literature, Further Mathematics, Geography, History, Mathematics, Music, Physics (2025-26 school profile, 14 subjects)"
+      ],
+      "src": "https://www.harrowshanghai.cn/wp-content/uploads/2025/11/School-Profile-2025-26.pdf"
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "Upper School (Year 6-9): English Interview, Parent Interview, Independent writing, Cognitive Test, English Proficiency Test"
+      ],
+      "src": "https://www.harrowshanghai.cn/wp-content/uploads/2023/09/Admission-Guide-2026.pdf"
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "SMEC 기준 충족 필요: 중국 발급 취업·거주허가 보유 외국 여권 소지자 자녀, 해외/홍콩·마카오·대만 출생 중국 국적 자녀, 홍콩·마카오·대만 거주민 자녀, SHMEC 면제서 보유 해외 영주권 가정.",
+      "src": "https://harrowshanghai.openapply.cn/"
+    },
+    "notes": "IB 미운영(IGCSE→A Level). 대부분 학년 대기자 명단 있다고 공지.",
+    "k": {
+      "short": "해로우 상하이",
+      "city": "상하이",
+      "area": "푸동",
+      "grades": "유치원~고등학교",
+      "year_start": null,
+      "founded": null,
+      "system": "영국식",
+      "tests": [
+        "상급 과정(6~9학년) 영어 면접",
+        "학부모 면접",
+        "독립 작문",
+        "인지 능력 검사",
+        "영어 능력 시험"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "SMEC 기준을 충족해야 해요. 중국 취업·거주허가가 있는 외국 여권 가정 자녀, 홍콩·마카오·대만 거주민 자녀, SHMEC 면제서가 있는 해외 영주권 가정 등이 해당해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "Mathematics",
+        "English First Language",
+        "English Second Language",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "Global Perspectives",
+        "Chinese",
+        "Spanish",
+        "Geography",
+        "History",
+        "Art and Design",
+        "Music",
+        "Drama",
+        "Business Studies",
+        "Economics",
+        "Computer Science",
+        "Physical Education",
+        "English Literature",
+        "Further Mathematics"
+      ],
+      "flags": [],
+      "name_ko": "상하이 해로우 국제학교"
+    }
+  },
+  {
+    "q": "International School of Beijing",
+    "status": "ok",
+    "name_en": "International School of Beijing",
+    "name_ko": "베이징 국제학교",
+    "short": "ISB",
+    "country": "중국",
+    "city": "베이징",
+    "area": "순이구",
+    "website": "https://www.isb.cn",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": null,
+      "src": null
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "베이징 외국인 자녀 학교로 등록되어 중국 본토 영주 중국 국적 가정은 지원 불가. 우선순위: 1) 창립 대사관(호주·캐나다·뉴질랜드·영국·미국) 직원의 외국 여권 자녀 2) 부모가 중국 취업비자, 학생이 S1 동반비자인 외국 여권 가정 3) 홍콩·마카오·대만 통행증 가정, Q1 비자/중국 거주허가 보유 가정. 한국 주재원 가정은 보통 2순위.",
+      "src": "https://www.isb.cn/admissions/application-process/admissions-criteria-policies"
+    },
+    "notes": "시간 제약으로 프로그램·학년·과목은 공식 페이지 미확인(null). 추가 조사 필요: isb.cn 커리큘럼, ibo.org 학교 페이지.",
+    "k": {
+      "short": "ISB",
+      "city": "베이징",
+      "area": "순이구",
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": null,
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "베이징 외국인 자녀 학교로 등록되어 있어 중국 본토 영주 중국 국적 가정은 지원할 수 없어요. 창립 대사관(호주·캐나다·뉴질랜드·영국·미국) 직원의 외국 여권 자녀가 1순위예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학년·프로그램·커리큘럼은 공식 페이지에서 확인되지 않아 비워 두었어요"
+      ],
+      "name_ko": "베이징 국제학교"
+    }
+  },
+  {
+    "q": "Western Academy of Beijing",
+    "status": "ok",
+    "name_en": "Western Academy of Beijing",
+    "name_ko": "베이징 웨스턴 아카데미",
+    "short": "WAB",
+    "country": "중국",
+    "city": "베이징",
+    "area": null,
+    "website": "https://www.wab.edu",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": null,
+      "src": null
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "학생 사진",
+        "출생증명서",
+        "학생·부모 여권 정보면",
+        "중국 거주 시 유효 거주허가",
+        "학년별 필수 서류 업로드"
+      ],
+      "src": "https://wab.openapply.cn/"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "카테고리 1: 외국 여권 학생 + 해당 중국 거주허가(외교, 사적 업무, 가족 재결합, 중국 영주권) 중 하나. 카테고리 2: 홍콩·마카오·대만 영주민, 중국 여행증 보유 외국 여권 학생, 부모 1명이 외국 여권+중국 거주허가인 외국 여권 학생. 카테고리 3: 해외 영주권 중국 국적 가정 등(1년 이상 해외 거주 증빙).",
+      "src": "https://www.wab.edu/join-us/admissions/admissions-guidelines"
+    },
+    "notes": "프로그램·학년 공식 페이지 미확인(시간 제약). 추가 조사 필요.",
+    "k": {
+      "short": "WAB",
+      "city": "베이징",
+      "area": null,
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": null,
+      "tests": [],
+      "steps": [
+        "학생 사진",
+        "출생증명서",
+        "학생·부모 여권 정보면",
+        "중국 거주 시 유효 거주허가",
+        "학년별 필수 서류 업로드"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "외국 여권 학생은 중국 거주허가 등 3개 범주 중 하나에 해당해야 해요. 홍콩·마카오·대만 영주민, 해외 영주권 중국 국적 가정 등도 범주에 포함돼요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "프로그램·학년은 공식 페이지에서 확인되지 않아 비워 두었어요"
+      ],
+      "name_ko": "베이징 웨스턴 아카데미"
+    }
+  },
+  {
+    "q": "British School of Beijing Shunyi",
+    "status": "ok",
+    "name_en": "The British School of Beijing, Shunyi",
+    "name_ko": "베이징 영국학교 순이",
+    "short": "BSB 순이",
+    "country": "중국",
+    "city": "베이징",
+    "area": "순이구",
+    "website": "https://www.nordangliaeducation.com/bsb-shunyi",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": null,
+      "src": null
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "교육부 허가 외국인(expat) 학교로, 적절한 비자를 가진 외국 여권 소지 학생만 입학 가능. 홍콩·마카오·대만 학생은 해당 여권+통행증 필요. 타국 영주권 가정은 서류 상담.",
+      "src": "https://www.nordangliaeducation.com/bsb-shunyi/admissions/entry-requirements"
+    },
+    "notes": "노드앵글리아 소속. 커리큘럼(IGCSE/IB DP)은 공식 페이지에서 미확인(시간 제약).",
+    "k": {
+      "short": "BSB 순이",
+      "city": "베이징",
+      "area": "순이구",
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": null,
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "교육부 허가 외국인 학교라서 적절한 비자를 가진 외국 여권 학생만 입학할 수 있어요. 홍콩·마카오·대만 학생은 해당 여권과 통행증이 필요해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "커리큘럼과 학년은 공식 페이지에서 확인되지 않아 비워 두었어요"
+      ],
+      "name_ko": "베이징 영국학교 순이"
+    }
+  },
+  {
+    "q": "Dulwich College Beijing",
+    "status": "ok",
+    "name_en": "Dulwich College Beijing",
+    "name_ko": "덜위치 칼리지 베이징",
+    "short": "덜위치 베이징",
+    "country": "중국",
+    "city": "베이징",
+    "area": null,
+    "website": "https://beijing.dulwich.org",
+    "founded": {
+      "v": 2005,
+      "src": "https://assets.dulwich.org/dulwich/blocks/211373/p/0/download/2026-dcb-school-profile.pdf"
+    },
+    "grades": {
+      "v": "Age range 2-18",
+      "src": "https://assets.dulwich.org/dulwich/blocks/211373/p/0/download/2026-dcb-school-profile.pdf"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://assets.dulwich.org/dulwich/blocks/211373/p/0/download/2026-dcb-school-profile.pdf"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE",
+        "IB DP",
+        "A Level (International Advanced Diploma)"
+      ],
+      "src": [
+        "https://assets.dulwich.org/dulwich/blocks/211373/p/0/download/2026-dcb-school-profile.pdf",
+        "https://assets.dulwich.org/dulwich/blocks/78689/p/0/download/admission-handbook-20260706.pdf"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "Our cutoff date for grade placement is 1st September",
+      "src": "https://beijing.dulwich.org/admissions/admissions-overview"
+    },
+    "admission_tests": {
+      "v": [
+        "Junior School: verbal, quantitative and non-verbal assessments",
+        "writing assignment",
+        "interview"
+      ],
+      "src": "https://beijing.dulwich.org/admissions/apply/admissions-criteria"
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "1559 students (2026-2027 School Profile)",
+      "src": "https://assets.dulwich.org/dulwich/blocks/211373/p/0/download/2026-dcb-school-profile.pdf"
+    },
+    "nationalities": {
+      "v": "43 nationalities (2026-2027 School Profile)",
+      "src": "https://assets.dulwich.org/dulwich/blocks/211373/p/0/download/2026-dcb-school-profile.pdf"
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "BMEC 자격 요건: 유효한 중국 비자 또는 여행증을 가진 외국 여권 소지자, 홍콩·마카오·대만 영주민(통행증), 해외 영주권+1년 이상 해외 거주 증빙 중국 여권 소지자.",
+      "src": "https://beijing.dulwich.org/admissions/admissions-overview"
+    },
+    "notes": "Year 10-11 IGCSE 후 Year 12-13 IB DP 또는 A Level(IAD) 선택. 학업 선발.",
+    "k": {
+      "short": "덜위치 베이징",
+      "city": "베이징",
+      "area": null,
+      "grades": "만 2~18세",
+      "year_start": null,
+      "founded": 2005,
+      "system": "영국식",
+      "tests": [
+        "저학년 언어·수리·비언어 평가",
+        "작문 과제",
+        "면접"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "BMEC 기준상 유효한 중국 비자나 여행증이 있는 외국 여권 소지자, 홍콩·마카오·대만 영주민 등이 지원할 수 있어요.",
+      "cutoff": "학년 배정 기준일은 9월 1일이에요.",
+      "students": "1,559명(2026-27 학교 소개서 기준)",
+      "nationalities": "43개국(2026-27 학교 소개서 기준)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [],
+      "name_ko": "덜위치 칼리지 베이징"
+    }
+  },
+  {
+    "q": "Yew Chung International School of Beijing",
+    "status": "ok",
+    "name_en": "Yew Chung International School of Beijing",
+    "name_ko": "베이징 요중 국제학교",
+    "short": "YCIS 베이징",
+    "country": "중국",
+    "city": "베이징",
+    "area": null,
+    "website": "https://www.ycis-bj.com",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "children aged 2 to 18",
+      "src": "https://www.ycis-bj.com/en/admissions/eligibility-requirements-n-guidelines"
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": [
+        "IGCSE",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.ycyw-edu.com/en/article/ycyw-learning-hub/choosing-an-international-middle-school-in-beijing",
+        "https://ibo.org/programmes/find-an-ib-school?SearchFields.ProgrammeDP=true&SearchFields.Sort=school&SearchFields.SortDirection=Desc"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "외국인 자녀 학교. 공개된 자격: 외국 여권 소지자, 홍콩·마카오·대만 거주민, 요건 충족 해외 귀국 가정. 신분 서류는 입학팀 심사.",
+      "src": "https://www.ycyw-edu.com/en/article/ycyw-learning-hub/choosing-an-international-middle-school-in-beijing"
+    },
+    "notes": "Year 7-9 Yew Chung 중영 이중언어 과정 → Year 10-11 IGCSE → Year 12-13 IBDP (YCYW 그룹 공식 사이트). IBO 학교코드 002761.",
+    "k": {
+      "short": "YCIS 베이징",
+      "city": "베이징",
+      "area": null,
+      "grades": "만 2~18세",
+      "year_start": null,
+      "founded": null,
+      "system": null,
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "외국인 자녀 학교로, 외국 여권 소지자, 홍콩·마카오·대만 거주민, 요건을 갖춘 해외 귀국 가정이 지원할 수 있어요. 신분 서류는 입학팀이 심사해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "커리큘럼은 그룹 소개 페이지 기준이라 학교 공식 페이지에서 다시 확인해야 해요"
+      ],
+      "name_ko": "베이징 요중 국제학교"
+    }
+  },
+  {
+    "q": "Harrow International School Beijing",
+    "status": "ok",
+    "name_en": "Harrow International School Beijing",
+    "name_ko": "베이징 해로우 국제학교",
+    "short": "해로우 베이징",
+    "country": "중국",
+    "city": "베이징",
+    "area": "차오양구 허거좡",
+    "website": "https://www.harrowbeijing.cn",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Pre-Nursery to Year 13 (aged 2 to 18)",
+      "src": "https://www.harrowbeijing.cn/wp-content/uploads/2026/11/School-Profile-2026-2027.pdf"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.harrowbeijing.cn/wp-content/uploads/2026/11/School-Profile-2026-2027.pdf"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE",
+        "A Level",
+        "EPQ"
+      ],
+      "src": [
+        "https://www.harrowbeijing.cn/wp-content/uploads/2026/11/School-Profile-2026-2027.pdf"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "All non-native English speakers in Year 12 take English for Academic Purposes (EAP)",
+      "src": "https://www.harrowbeijing.cn/wp-content/uploads/2026/11/School-Profile-2026-2027.pdf"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://www.harrowbeijing.cn/wp-content/uploads/2026/12/ADMISSIONS-QUICK-GUIDE-26-27-12.pdf"
+    },
+    "korean_note": {
+      "v": "\"accepts students of all nationalities that meet our academic and social entry requirements\". Year 12 직접 입학은 GCSE(동등) 5과목 C 이상, A Level 희망 과목 B 이상 필요.",
+      "src": "https://www.harrowbeijing.cn/admissions"
+    },
+    "notes": "2026-27 A Level 18과목(목록 미추출). 중국 공립 출신 Year 10 입학생용 3년 A Level 과정 있음. 공식 입학 페이지는 국적 제한 없다고 표기(중국 법적 자격 요건은 별도 확인 권장).",
+    "k": {
+      "short": "해로우 베이징",
+      "city": "베이징",
+      "area": "차오양구 허거좡",
+      "grades": "Pre-Nursery~Year 13(만 2~18세)",
+      "year_start": null,
+      "founded": null,
+      "system": "영국식",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": "Year 12의 비원어민 학생은 학술 영어(EAP) 수업을 들어요.",
+      "knote": "학업·사회적 입학 기준을 충족하는 모든 국적 학생을 받는다고 밝혔어요. Year 12 직접 입학은 GCSE 동등 5과목 C 이상, A Level 희망 과목 B 이상이 필요해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "중국 법적 자격 요건은 별도 확인이 필요해요"
+      ],
+      "name_ko": "베이징 해로우 국제학교"
+    }
+  },
+  {
+    "q": "Keystone Academy Beijing",
+    "status": "ok",
+    "name_en": "Keystone Academy",
+    "name_ko": "베이징 키스톤 아카데미",
+    "short": "키스톤",
+    "country": "중국",
+    "city": "베이징",
+    "area": null,
+    "website": "https://www.keystoneacademy.cn",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.keystoneacademy.cn/en/admission/admission-policy",
+        "https://www.ycyw-edu.com/en/article/ycyw-learning-hub/choosing-an-international-middle-school-in-beijing"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "Students applying to Grade One must be six years old by August 31st of the entry year",
+      "src": "https://www.keystoneacademy.cn/en/admission/admission-policy"
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "Bilingual immersion curriculum (English·Chinese); 1학년 이후 입학자는 영어·중국어 모두 해당 학년 수준 필요",
+      "src": "https://www.keystoneacademy.cn/en/admission/admission-policy"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "외국인 자녀 전용 학교가 아님: 중국 국적자와 외국 여권 소지자 모두 지원 가능(학생 다수는 중국인). 단 중국어·영어 이중언어 능력 요구가 한국 학생에게 관건.",
+      "src": "https://www.keystoneacademy.cn/en/admission/admission-policy"
+    },
+    "notes": "중학 과정은 중국 국가교육과정 + MYP 결합(MYP는 타 학교 그룹 사이트 설명 기반, 학교 공식 페이지 재확인 필요). 11·12학년 IB DP.",
+    "k": {
+      "short": "키스톤",
+      "city": "베이징",
+      "area": null,
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": null,
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "중국 국적자와 외국 여권 소지자 모두 지원할 수 있어요. 다만 영어와 중국어 이중언어 능력이 필요해서 한국 학생에게는 이 점이 중요해요.",
+      "cutoff": "1학년 입학생은 입학 연도 8월 31일까지 만 6세가 되어야 해요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "영어·중국어 이중언어 몰입 과정이에요. 1학년 이후 입학자는 영어와 중국어 모두 해당 학년 수준이어야 해요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "MYP 설명은 그룹 사이트 기반이라 학교 공식 페이지 재확인이 필요해요"
+      ],
+      "name_ko": "베이징 키스톤 아카데미"
+    }
+  },
+  {
+    "q": "Qingdao Amerasia International School",
+    "status": "ok",
+    "name_en": "Qingdao Amerasia International School",
+    "name_ko": "칭다오 아메라시아 국제학교",
+    "short": "QAIS",
+    "country": "중국",
+    "city": "칭다오",
+    "area": null,
+    "website": "https://www.qingdaoamerasia.org",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.qingdaoamerasia.org/"
+    },
+    "programmes": {
+      "v": [
+        "Montessori",
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.qingdaoamerasia.org/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "MYP Language and Literature (English, Chinese, Korean), Language Acquisition (English and Chinese)",
+      "src": "https://www.qingdaoamerasia.org/"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "중국 정부 규정상 외국 여권 소지자만 지원 가능, 가족이 중국 발급 취업허가 보유(또는 발급 중)여야 함. 영어 수준 평가, 학년 수준 영어 가능자 우선. MYP에 한국어 언어·문학 과목 개설.",
+      "src": "https://www.qingdaoamerasia.org/assets/e9d213cec6f96d66.pdf"
+    },
+    "notes": "DP 과목·설립연도는 공식 출처 미확인(비공식 사이트 값은 넣지 않음).",
+    "k": {
+      "short": "QAIS",
+      "city": "칭다오",
+      "area": null,
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": "IB",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "중국 정부 규정상 외국 여권 소지자만 지원할 수 있고, 가족이 중국 취업허가를 보유(또는 발급 중)해야 해요. 영어 수준 평가가 있으며 학년 수준 영어가 가능한 지원자가 우선이에요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "MYP 언어·문학은 영어·중국어·한국어로, 언어 습득은 영어·중국어로 개설돼요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "DP 과목과 설립연도는 공식 출처에서 확인되지 않았어요"
+      ],
+      "name_ko": "칭다오 아메라시아 국제학교"
+    }
+  },
+  {
+    "q": "Suzhou Singapore International School",
+    "status": "ok",
+    "name_en": "Suzhou Singapore International School",
+    "name_ko": "쑤저우 싱가포르 국제학교",
+    "short": "SSIS",
+    "country": "중국",
+    "city": "쑤저우",
+    "area": null,
+    "website": "https://www.suzhousinternationalschool.com",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.suzhousinternationalschool.com/uploaded/file/Academic_profile_2025.pdf"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "MYP Language and Literature (Chinese, English, German, Japanese & Korean); Language Acquisition (Chinese, English, French, & Spanish)",
+      "src": "https://www.suzhousinternationalschool.com/uploaded/file/Academic_profile_2025.pdf"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "학생은 외국 여권+유효 거주허가 보유, 부모/후견인 1명 이상과 중국 거주, 부모 1명 이상 외국 여권+중국 거주허가 필요. 후견인 위탁 가능(후견인도 외국 여권·거주허가). MYP에 한국어 언어·문학 개설.",
+      "src": "https://www.suzhousinternationalschool.com/admissions/admissions-criteria"
+    },
+    "notes": "PYP 여부·학년 범위 공식 확인 못함.",
+    "k": {
+      "short": "SSIS",
+      "city": "쑤저우",
+      "area": null,
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": null,
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "학생은 외국 여권과 유효한 거주허가가 있어야 하고, 부모 한 명 이상이 외국 여권과 중국 거주허가를 가진 채 중국에 살아야 해요. 후견인 위탁도 가능해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "MYP 언어·문학은 중국어·영어·독일어·일본어·한국어로, 언어 습득은 중국어·영어·프랑스어·스페인어로 개설돼요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "PYP 여부와 학년 범위는 공식 확인되지 않았어요"
+      ],
+      "name_ko": "쑤저우 싱가포르 국제학교"
+    }
+  },
+  {
+    "q": "Dulwich College Suzhou",
+    "status": "ok",
+    "name_en": "Dulwich College Suzhou",
+    "name_ko": "덜위치 칼리지 쑤저우",
+    "short": "덜위치 쑤저우",
+    "country": "중국",
+    "city": "쑤저우",
+    "area": null,
+    "website": "https://suzhou.dulwich.org",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": "British",
+      "src": "https://suzhou.dulwich.org/admissions/admissions-overview"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE",
+        "IB DP"
+      ],
+      "src": [
+        "https://suzhou.dulwich.org/admissions/admissions-overview"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "학생은 외국 여권 소지자이고 부모 1명 이상이 외국 여권+중국 유효 거주허가 보유해야 함. 홍콩·마카오·대만 영주 부모 자녀도 지원 가능. 학업 선발.",
+      "src": "https://suzhou.dulwich.org/admissions/apply/admissions-criteria"
+    },
+    "notes": "Year 10-11 IGCSE, Year 12-13 IB DP.",
+    "k": {
+      "short": "덜위치 쑤저우",
+      "city": "쑤저우",
+      "area": null,
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": "영국식",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "학생은 외국 여권 소지자여야 하고, 부모 한 명 이상이 외국 여권과 중국 유효 거주허가를 가져야 해요. 홍콩·마카오·대만 영주 부모의 자녀도 지원할 수 있어요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [],
+      "name_ko": "덜위치 칼리지 쑤저우"
+    }
+  },
+  {
+    "q": "Shekou International School",
+    "status": "ok",
+    "name_en": "Shekou International School",
+    "name_ko": "선전 서커우 국제학교",
+    "short": "SIS",
+    "country": "중국",
+    "city": "선전",
+    "area": "서커우",
+    "website": "https://www.sis-shekou.org.cn",
+    "founded": {
+      "v": 1988,
+      "src": "https://www.sis-shekou.org.cn/wp-content/uploads/2026/09/High-School-Profile.pdf"
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.sis-shekou.org.cn/wp-content/uploads/2026/09/High-School-Profile.pdf"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "SIS High School Diploma"
+      ],
+      "src": [
+        "https://www.sis-shekou.org.cn/wp-content/uploads/2026/09/High-School-Profile.pdf"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "English A: Language & Literature SL/HL",
+        "Chinese A: Language & Literature SL/HL",
+        "School Supported Self-Taught Literature",
+        "Chinese B SL/HL",
+        "French B SL/HL",
+        "Spanish ab initio SL",
+        "Spanish B SL",
+        "Business Management SL/HL",
+        "Economics SL/HL",
+        "Psychology SL/HL",
+        "Biology SL/HL",
+        "Chemistry SL/HL",
+        "Environmental Systems & Societies SL",
+        "Physics SL/HL",
+        "Math Analysis and Approaches SL/HL",
+        "Math Applications and Interpretations SL/HL",
+        "Visual Arts SL/HL"
+      ],
+      "src": "https://www.sis-shekou.org.cn/wp-content/uploads/2026/09/High-School-Profile.pdf"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "외국 여권 소지자용 국제학교(홍콩·마카오·대만 거주민도 가능). 1순위: 외국 여권 자녀+부모 1명 외국 여권이면서 재학생 10명 이상 기업 후원 또는 재학생 형제. 2순위: 자녀 또는 부모 1명 외국 여권.",
+      "src": "https://www.sis-shekou.org.cn/wp-content/uploads/2026/04/405-Admissions-Policy-2024-251.pdf"
+    },
+    "notes": "비영리, 3개 캠퍼스. IB DP 2010년부터, 32개 DP 과목 옵션(프로필), 위 목록은 프로필 발췌분으로 일부일 수 있음. 졸업 24학점.",
+    "k": {
+      "short": "SIS",
+      "city": "선전",
+      "area": "서커우",
+      "grades": null,
+      "year_start": null,
+      "founded": 1988,
+      "system": "IB",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "외국 여권 소지자를 위한 국제학교예요. 1순위는 외국 여권 자녀이면서 부모 한 명도 외국 여권이고, 재학생 10명 이상 기업 후원 또는 재학생 형제가 있는 경우예요. 2순위는 자녀 또는 부모 한 명이 외국 여권인 경우예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [
+        "English A: Language & Literature SL/HL",
+        "Chinese A: Language & Literature SL/HL",
+        "School Supported Self-Taught Literature",
+        "Chinese B SL/HL",
+        "French B SL/HL",
+        "Spanish ab initio SL",
+        "Spanish B SL",
+        "Business Management SL/HL",
+        "Economics SL/HL",
+        "Psychology SL/HL",
+        "Biology SL/HL",
+        "Chemistry SL/HL",
+        "Environmental Systems & Societies SL",
+        "Physics SL/HL",
+        "Math Analysis and Approaches SL/HL",
+        "Math Applications and Interpretations SL/HL",
+        "Visual Arts SL/HL"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "DP 과목 목록은 프로필 발췌라 일부 누락됐을 수 있어요"
+      ],
+      "name_ko": "선전 서커우 국제학교"
+    }
+  },
+  {
+    "q": "American International School of Guangzhou",
+    "status": "ok",
+    "name_en": "American International School of Guangzhou",
+    "name_ko": "광저우 미국국제학교",
+    "short": "AISG",
+    "country": "중국",
+    "city": "광저우",
+    "area": null,
+    "website": "https://www.aisgz.org",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "American Diploma"
+      ],
+      "src": [
+        "https://ibo.org/programmes/find-an-ib-school/ibap/a/american-international-school-of-guangzhou",
+        "https://www.state.gov/american-international-school-of-guangzhou-fact-sheet"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "MATH ANALYSIS",
+        "BUS MAN",
+        "BIOLOGY",
+        "SPANISH A LIT",
+        "MUSIC",
+        "SPANISH AB.",
+        "VISUAL ARTS",
+        "MATH APPS",
+        "PSYCHOLOGY",
+        "ENGLISH A LAL",
+        "ECONOMICS",
+        "PHYSICS",
+        "FRENCH AB.",
+        "MANDARIN AB.",
+        "COMPUTER SC.",
+        "SPANISH B",
+        "FRENCH B",
+        "ENGLISH B",
+        "ENV. AND SOC.",
+        "CHEMISTRY",
+        "HISTORY",
+        "KOREAN A LIT",
+        "THEORY KNOWL.",
+        "CHINESE B",
+        "CHINESE A LAL"
+      ],
+      "src": "https://ibo.org/programmes/find-an-ib-school/ibap/a/american-international-school-of-guangzhou"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "MAP (학교 시행 시험, 입학용 여부 미확인)"
+      ],
+      "src": "https://www.state.gov/american-international-school-of-guangzhou-fact-sheet"
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "WASC"
+      ],
+      "src": "https://www.state.gov/american-international-school-of-guangzhou-fact-sheet"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "외국 여권 소지자용 국제학교. 홍콩·마카오·대만 여권도 가능, 중국(PRC) 여권 학생은 중국법상 불가.",
+      "src": "https://www.aisgz.org/admissions/apply-to-aisg"
+    },
+    "notes": "미 국무부 2026 Fact Sheet: IB·American Diploma 제공, AP 미제공. IBO: PYP 2004, DP 2004, MYP 2024-12 인가. DP에 KOREAN A LIT 등록.",
+    "k": {
+      "short": "AISG",
+      "city": "광저우",
+      "area": null,
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": "복합",
+      "tests": [
+        "MAP"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "외국 여권 소지자용 국제학교예요. 홍콩·마카오·대만 여권도 가능하고, 중국(PRC) 여권 학생은 중국 법상 지원할 수 없어요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [
+        "Math Analysis and Approaches",
+        "Business Management",
+        "Biology",
+        "Spanish A: Literature",
+        "Music",
+        "Spanish ab initio",
+        "Visual Arts",
+        "Math Applications and Interpretations",
+        "Psychology",
+        "English A: Language and Literature",
+        "Economics",
+        "Physics",
+        "French ab initio",
+        "Mandarin ab initio",
+        "Computer Science",
+        "Spanish B",
+        "French B",
+        "English B",
+        "Environmental Systems and Societies",
+        "Chemistry",
+        "History",
+        "Korean A: Literature",
+        "Theory of Knowledge",
+        "Chinese B",
+        "Chinese A: Language and Literature"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "MAP 시험이 입학용인지 확인되지 않았어요",
+        "미국식 과정과 IB를 함께 운영해 system은 복합으로 표기했어요"
+      ],
+      "name_ko": "광저우 미국국제학교"
+    }
+  },
+  {
+    "q": "Tianjin International School",
+    "status": "ok",
+    "name_en": "Tianjin International School",
+    "name_ko": "톈진 국제학교",
+    "short": "TIS",
+    "country": "중국",
+    "city": "톈진",
+    "area": "허시구",
+    "website": "https://tiseagles.com",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": "American",
+      "src": "https://tis-web-assets.oss-cn-hangzhou.aliyuncs.com/documents/2026-2027/admissions-packet-2026-2027-eng.pdf"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "AERO framework"
+      ],
+      "src": [
+        "https://tis-web-assets.oss-cn-hangzhou.aliyuncs.com/documents/2026-2027/admissions-packet-2026-2027-eng.pdf"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "interview",
+        "examination and/or educational records (English·학업 능력)",
+        "medical report",
+        "immunization record"
+      ],
+      "src": "https://tiseagles.com/admissions/requirements-fees"
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "중국법상 다음 중 하나 충족 필요: 부모 1명 이상 외국 여권+톈진에서 합법 근무·방문·학업(L 관광비자 제외), 부모·자녀 모두 외국 여권+자녀가 법정 후견인과 톈진 거주, 홍콩·마카오·대만 거주민, 해외 영주권 2년 거주, 해외 출생+출생국 여권.",
+      "src": "https://tiseagles.com/admissions/requirements-fees"
+    },
+    "notes": "IB 미운영(AP). AP 과목 목록 공식 미추출.",
+    "k": {
+      "short": "TIS",
+      "city": "톈진",
+      "area": "허시구",
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": "미국식",
+      "tests": [
+        "면접",
+        "영어·학업 능력 시험 또는 학업 기록",
+        "건강 보고서",
+        "예방접종 기록"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "중국 법상 다음 중 하나를 충족해야 해요. 부모 한 명 이상이 외국 여권으로 톈진에서 합법적으로 근무·방문·학업 중이거나, 홍콩·마카오·대만 거주민이거나, 해외 영주권으로 2년 거주한 경우 등이에요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "AP 과목 목록은 공식 자료에서 추출되지 않았어요"
+      ],
+      "name_ko": "톈진 국제학교"
+    }
+  },
+  {
+    "q": "Dalian American International School",
+    "status": "ok",
+    "name_en": "Dalian American International School",
+    "name_ko": "다롄 미국국제학교",
+    "short": "DAIS",
+    "country": "중국",
+    "city": "다롄",
+    "area": null,
+    "website": "https://www.daischina.org",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Early Years through to Grade 12 (ages 3 to 18)",
+      "src": "https://www.daischina.org/admissions"
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": null,
+      "src": null
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "academic assessment",
+        "English Language Proficiency test (non-native, Grades 2-12: reading, writing, oral)"
+      ],
+      "src": "https://www.daischina.org/admissions/entry-requirements"
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "국가 규정상 유효한 외국 여권 소지+다롄 또는 인근 지역 거주 학생만 입학 가능. 입학 마감은 매년 교육국이 정함.",
+      "src": "https://www.daischina.org/admissions/entry-requirements"
+    },
+    "notes": "커리큘럼(IB/AP) 공식 확인 못함.",
+    "k": {
+      "short": "DAIS",
+      "city": "다롄",
+      "area": null,
+      "grades": "영유아(3세)~12학년",
+      "year_start": null,
+      "founded": null,
+      "system": null,
+      "tests": [
+        "학업 평가",
+        "영어 능력 시험(비원어민, 2~12학년: 읽기·쓰기·말하기)"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "국가 규정상 유효한 외국 여권을 가지고 다롄 또는 인근 지역에 사는 학생만 입학할 수 있어요. 입학 마감은 매년 교육국이 정해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "커리큘럼(IB/AP)은 공식 확인되지 않았어요"
+      ],
+      "name_ko": "다롄 미국국제학교"
+    }
+  }
+]

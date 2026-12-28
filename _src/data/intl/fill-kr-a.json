@@ -1,0 +1,428 @@
+[
+ {
+  "q": "NLCS Jeju|제주",
+  "igcse_alevel_subjects": {
+   "v": [
+    "Biology",
+    "Chemistry",
+    "Critical Thinking",
+    "English (First or Second Language)",
+    "First Language Chinese or Second Language Chinese (for native Chinese students)",
+    "International Mathematics",
+    "Korean Language & History (First or Second Language)",
+    "Personal and Social Development (PSD)",
+    "Physical Education Core",
+    "Physics",
+    "World Literature (with English First Language)",
+    "Additional Mathematics (with International Mathematics)",
+    "Art & Design (Fine Art)",
+    "Mandarin Chinese Foreign Language",
+    "Computer Science",
+    "Dance",
+    "Drama",
+    "French",
+    "Geography",
+    "History",
+    "Latin",
+    "Music",
+    "Physical Education (Edexcel)",
+    "Psychology",
+    "Spanish"
+   ],
+   "src": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf"
+  }
+ },
+ {
+  "q": "Branksome Hall Asia|제주",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "COMPUTER SC.",
+    "ENGLISH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "CHINESE A LIT",
+    "KOREAN A LAL",
+    "KOREAN B"
+   ],
+   "src": "https://www.ibo.org/en/school/049159"
+  }
+ },
+ {
+  "q": "Chadwick International|인천 송도",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "ARABIC A LIT",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "MANDARIN AB.",
+    "GLOB. POL",
+    "SPANISH B",
+    "FRENCH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "KOREAN A LIT",
+    "THEORY KNOWL.",
+    "FRENCH A LIT",
+    "CHINESE B",
+    "CHINESE A LIT",
+    "REF PROJECT",
+    "KOREAN A LAL"
+   ],
+   "src": "https://www.ibo.org/en/school/007066"
+  },
+  "founded": {
+   "v": 2010,
+   "src": "https://www.chadwickinternational.org/about/a-rich-history"
+  }
+ },
+ {
+  "q": "Seoul Foreign School|서울",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH A LIT",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "GLOB. POL",
+    "SPANISH B",
+    "FRENCH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "PHILOSOPHY",
+    "THEORY KNOWL.",
+    "FRENCH A LIT",
+    "CHINESE B",
+    "CHINESE A LIT",
+    "GERMAN A LIT",
+    "CZECH A LIT",
+    "POLISH A LIT",
+    "DANISH A LIT",
+    "PORTUGU A LIT",
+    "LITHUAN A LIT",
+    "KOREAN A LAL",
+    "KOREAN B"
+   ],
+   "src": "https://www.ibo.org/en/school/000166"
+  }
+ },
+ {
+  "q": "Dwight School Seoul|서울",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH A LIT",
+    "FILM",
+    "ARABIC A LIT",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "SPANISH B",
+    "ENGLISH B",
+    "CHEMISTRY",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "GERMAN B",
+    "THEORY KNOWL.",
+    "URDU A LIT",
+    "JAPANES A LIT",
+    "GERMAN AB.",
+    "CHINESE B",
+    "RUSSIAN A LIT",
+    "CHINESE A LIT",
+    "RUSSIAN B",
+    "PORTUGU A LIT",
+    "KOREAN A LAL"
+   ],
+   "src": "https://www.ibo.org/en/school/049716"
+  }
+ },
+ {
+  "q": "Dulwich College Seoul|서울",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "THEATRE",
+    "HISTORY",
+    "KOREAN A LIT",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "CHINESE B",
+    "CHINESE A LAL"
+   ],
+   "src": "https://www.ibo.org/en/school/050750"
+  },
+  "igcse_alevel_subjects": {
+   "v": [
+    "GCSE Art and Design",
+    "International GCSE Chinese - First Language",
+    "International GCSE Chinese (Mandarin) - Foreign Language",
+    "International GCSE Chinese - Second Language",
+    "International GCSE Computer Science",
+    "International GCSE Drama",
+    "International GCSE Economics",
+    "International GCSE English - First Language",
+    "International GCSE Literature in English",
+    "International GCSE Geography",
+    "International GCSE History",
+    "International GCSE Mathematics",
+    "International GCSE Mathematics - Additional",
+    "International GCSE Music",
+    "International GCSE Science (Co-ordinated Sciences)",
+    "International GCSE Triple Science - Biology, Chemistry, Physics",
+    "International GCSE Spanish",
+    "International GCSE Physical Education",
+    "Pre-IB Korean - First Language (non-IGCSE)",
+    "Pre-IB Korean - Second Language (non-IGCSE)"
+   ],
+   "src": "https://publications.seoul.dulwich.org/read?id=igcse-programme-2026-28-260226-web-dqwnii"
+  }
+ },
+ {
+  "q": "Gyeonggi Suwon International School|수원",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "MANDARIN AB.",
+    "GLOB. POL",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "ENGLISH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "DESIGN TECH.",
+    "KOREAN A LIT",
+    "THEORY KNOWL.",
+    "CHINESE B",
+    "JAPANES A LAL",
+    "KOREAN A LAL",
+    "KOREAN B"
+   ],
+   "src": "https://www.ibo.org/en/school/003708"
+  }
+ },
+ {
+  "q": "Yongsan International School of Seoul|서울",
+  "ap_courses": {
+   "v": [
+    "AP Spanish Language & Culture",
+    "AP Chinese Language & Culture",
+    "AP Drawing",
+    "AP 2-D Art and Design",
+    "AP 3-D Art and Design",
+    "AP Research",
+    "AP World History: Modern",
+    "AP Psychology",
+    "AP Economics: Micro and Macro",
+    "AP United States History",
+    "AP Comparative Government and Politics",
+    "AP European History",
+    "AP Statistics",
+    "AP Calculus AB",
+    "AP Calculus BC",
+    "AP Biology",
+    "AP Chemistry",
+    "AP Environmental Science",
+    "AP Physics 1",
+    "AP Physics 2",
+    "AP Physics C: Mechanics",
+    "AP Seminar",
+    "AP Language and Composition",
+    "AP Literature and Composition",
+    "AP Computer Science Principles",
+    "AP Computer Science A",
+    "AP Cybersecurity"
+   ],
+   "src": "https://yis.to/hsprofile"
+  }
+ },
+ {
+  "q": "Asia Pacific International School|서울",
+  "ap_courses": {
+   "v": [
+    "AP English Language & Composition",
+    "AP English Literature & Composition",
+    "AP Chinese",
+    "AP Japanese",
+    "AP Calculus AB",
+    "AP Calculus BC",
+    "AP Statistics",
+    "AP Biology",
+    "AP Chemistry",
+    "AP Physics",
+    "AP U.S. History",
+    "AP Psychology",
+    "AP Economics (Micro and Macro)",
+    "AP Computer Science A",
+    "AP Studio Art"
+   ],
+   "src": "https://www.apis.org/resource/2026_2027/2026_10/2026-2027_Academic_Profile_Seoul_Edition_For_Website.pdf"
+  }
+ },
+ {
+  "q": "Korea International School Pangyo|성남 판교",
+  "ap_courses": {
+   "v": [
+    "AP Capstone Research",
+    "AP Capstone Seminar",
+    "AP English Language",
+    "AP English Literature",
+    "AP Seminar: English 10",
+    "AP Statistics",
+    "AP Calculus AB",
+    "AP Calculus BC",
+    "AP Micro/Macroeconomics",
+    "AP Psychology",
+    "AP US History",
+    "AP World History",
+    "AP Comparative Government",
+    "AP Biology",
+    "AP Chemistry",
+    "AP Environmental Science",
+    "AP Physics I & II",
+    "AP Computer Science Principles",
+    "AP Computer Science A",
+    "AP Music Theory",
+    "AP 2D Studio Art",
+    "AP 3D Studio Art",
+    "AP Art History",
+    "AP Chinese",
+    "AP French",
+    "AP Spanish"
+   ],
+   "src": "https://resources.finalsite.net/images/v1792129129/kiskr/l5he1xzmtohxzo89ceek/2026-27KISSchoolProfile_1.pdf"
+  }
+ },
+ {
+  "q": "Seoul International School|성남",
+  "ap_courses": {
+   "v": [
+    "AP Biology",
+    "AP Chemistry",
+    "AP Environmental Science",
+    "AP Physics I",
+    "AP Physics II",
+    "AP Calculus AB",
+    "AP Calculus BC",
+    "AP Computer Science A",
+    "AP Precalculus",
+    "AP Statistics",
+    "AP English Language & Composition",
+    "AP English Literature & Composition",
+    "AP Chinese",
+    "AP Spanish",
+    "AP Economics",
+    "AP Psychology",
+    "AP US History",
+    "AP World History",
+    "AP Art History",
+    "AP Drawing",
+    "AP 2-D Design",
+    "AP 3-D Design",
+    "AP Seminar",
+    "AP Research"
+   ],
+   "src": "https://resources.finalsite.net/images/v1780006629/siskoreaorg/isdfivdhrvzxxrc8vzks/SISSchoolProfile.pdf"
+  },
+  "grades": {
+   "v": "Pre-K–Grade 12",
+   "src": "https://www.isi.go.kr/schoolInfo/SinfoView.do?schoolId=33&schoolType=ST01"
+  }
+ },
+ {
+  "q": "International Christian School Uijeongbu|의정부",
+  "programmes": {
+   "v": [
+    "US college preparatory (US Common Core Standards)",
+    "AP (교내 일부 + NorthStar Academy 온라인 20개 이상)",
+    "US High School Diploma (Standard/Honors)"
+   ],
+   "src": [
+    "https://icsu.kr/academics"
+   ]
+  }
+ }
+]

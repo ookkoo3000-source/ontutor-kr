@@ -1,0 +1,2737 @@
+[
+  {
+    "q": "UWCSEA Dover",
+    "status": "ok",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "website": "https://www.uwcsea.edu.sg",
+    "grades": {
+      "v": "K1–Grade 12 (students aged 4 to 18)",
+      "src": "https://www.uwcsea.edu.sg/about"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.uwcsea.edu.sg/learning/ib-diploma"
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": "https://www.uwcsea.edu.sg/learning/ib-diploma/ib-diploma-results"
+    },
+    "year_start": {
+      "v": "8월 (August 2027 entrants 기준표)",
+      "src": "https://www.uwcsea.edu.sg/admissions/eligibility/age-and-grade"
+    },
+    "age_cutoff": {
+      "v": "Placement is based strictly on your child's age on 1 September in the year they are due to start school. (예: Grade 2 August 2027 entrants born 1 September 2019 - 31 August 2020)",
+      "src": "https://www.uwcsea.edu.sg/admissions/eligibility/age-and-grade"
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "Check eligibility (age/grade, citizenship and residency, language needs)",
+        "Pre-screening for some applicants (Singapore Citizens needing MOE waiver, UNP nominee, out-of-grade requests)",
+        "Create Family Dashboard account",
+        "Fill application form and submit required documents",
+        "Pay application fee"
+      ],
+      "src": "https://www.uwcsea.edu.sg/admissions/how-to-apply"
+    },
+    "application_fee": {
+      "v": "Day student (K1–Grade 11): single campus S$627, dual campus S$1,254; Boarding (Grade 9–11) dual campus S$841; Enrolment fee S$4,992 (2026/2027)",
+      "src": "https://www.uwcsea.edu.sg/admissions/fees-and-scholarships/fees"
+    },
+    "eal": {
+      "v": "EAL support offered; intensified support varies by profile and grade. Grade 9/10: EAL course + English for Academic Purposes; Grade 11/12: English A and English B. About 15% of offers made to applicants requiring EAL support; capacity varies by grade.",
+      "src": "https://www.uwcsea.edu.sg/learning/english-as-an-additional-language-eal"
+    },
+    "language_policy": {
+      "v": "All primary students join Chinese classes; other first/second/heritage languages via Home Language Programme (HLP).",
+      "src": "https://www.uwcsea.edu.sg/learning/english-as-an-additional-language-eal"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School",
+        "UWC member",
+        "PEI registered (SWDA)"
+      ],
+      "src": "https://www.uwcsea.edu.sg/about/accreditations-and-memberships"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.uwcsea.edu.sg/admissions/new-to-uwcsea/dover-and-east-campuses"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "name_en": "United World College of South East Asia (UWCSEA) Dover Campus",
+    "name_ko": "UWC 동남아시아 도버 캠퍼스",
+    "short": "UWC 도버",
+    "area": "Dover Road (서부, 싱가포르 국립대 인근)",
+    "founded": {
+      "v": 1971,
+      "src": "https://www.uwcsea.edu.sg/about"
+    },
+    "programmes": {
+      "v": [
+        "IB DP",
+        "IB DP Certificate Courses",
+        "IB Systems Transformation: Leadership for Change (pilot)",
+        "Grade 9 and 10 Programme (school-designed)"
+      ],
+      "src": [
+        "https://www.uwcsea.edu.sg/learning/ib-diploma"
+      ]
+    },
+    "students": {
+      "v": "more than 3,000 students (Dover campus); whole college more than 6,000 students",
+      "src": "https://www.uwcsea.edu.sg/admissions/new-to-uwcsea/dover-and-east-campuses"
+    },
+    "nationalities": {
+      "v": "more than 80 nationalities (Dover); over 100 nationalities across both campuses",
+      "src": "https://www.uwcsea.edu.sg/admissions/new-to-uwcsea/dover-and-east-campuses"
+    },
+    "notes": "1971년 Singapore International School로 개교, 1975년 UWCSEA로 개명. Dover는 1977년부터 IB DP(아시아 최초 IB DP 인가교). 2032년 8월 Tengah 신캠퍼스 이전 예정. Teacher:student 1:10.3, PEI reg 197000825H. Boarding Grades 9–12(싱가포르 유일 교내 기숙). 공개 IB 평균점수는 결과 페이지 본문에서 확인 못함. DP 과목 목록·입학 시험 종류 페이지 미확인.",
+    "k": {
+      "name_ko": "UWC 동남아시아 도버 캠퍼스",
+      "short": "UWC 도버",
+      "city": "싱가포르",
+      "area": "도버 로드(서부)",
+      "grades": "K1~12학년 (만 4~18세)",
+      "year_start": "8월",
+      "founded": 1971,
+      "system": "IB",
+      "tests": [],
+      "steps": [
+        "적격성 확인(나이·학년, 국적·거주, 언어 필요)",
+        "일부 지원자 사전 심사",
+        "패밀리 대시보드 계정 생성",
+        "지원서 작성·서류 제출",
+        "지원비 납부"
+      ],
+      "fee": "지원비 S$627(단일 캠퍼스) 또는 S$1,254(듀얼 캠퍼스), 입학금 S$4,992 (2026/2027)",
+      "eal": "EAL 지원이 있어요. 9~10학년은 EAL 수업과 학술 영어, 11~12학년은 영어 A·B 수업이에요. 합격 제안의 약 15%는 EAL 지원이 필요한 지원자에게 가요.",
+      "knote": null,
+      "cutoff": "학년 배정은 입학 학년의 9월 1일 기준 나이로 해요.",
+      "students": "3,000명 이상(도버 캠퍼스)",
+      "nationalities": "80개국 이상(도버)",
+      "results": null,
+      "langp": "초등 학생은 모두 중국어 수업을 듣고, 그 밖의 언어는 가정언어 프로그램(HLP)으로 배워요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "DP 과목 목록 미확인",
+        "입학 시험 종류 미확인"
+      ]
+    }
+  },
+  {
+    "q": "UWCSEA East",
+    "status": "ok",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "website": "https://www.uwcsea.edu.sg",
+    "grades": {
+      "v": "K1–Grade 12 (students aged 4 to 18)",
+      "src": "https://www.uwcsea.edu.sg/about"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.uwcsea.edu.sg/learning/ib-diploma"
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": "https://www.uwcsea.edu.sg/learning/ib-diploma/ib-diploma-results"
+    },
+    "year_start": {
+      "v": "8월 (August 2027 entrants 기준표)",
+      "src": "https://www.uwcsea.edu.sg/admissions/eligibility/age-and-grade"
+    },
+    "age_cutoff": {
+      "v": "Placement is based strictly on your child's age on 1 September in the year they are due to start school. (예: Grade 2 August 2027 entrants born 1 September 2019 - 31 August 2020)",
+      "src": "https://www.uwcsea.edu.sg/admissions/eligibility/age-and-grade"
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "Check eligibility (age/grade, citizenship and residency, language needs)",
+        "Pre-screening for some applicants (Singapore Citizens needing MOE waiver, UNP nominee, out-of-grade requests)",
+        "Create Family Dashboard account",
+        "Fill application form and submit required documents",
+        "Pay application fee"
+      ],
+      "src": "https://www.uwcsea.edu.sg/admissions/how-to-apply"
+    },
+    "application_fee": {
+      "v": "Day student (K1–Grade 11): single campus S$627, dual campus S$1,254; Boarding (Grade 9–11) dual campus S$841; Enrolment fee S$4,992 (2026/2027)",
+      "src": "https://www.uwcsea.edu.sg/admissions/fees-and-scholarships/fees"
+    },
+    "eal": {
+      "v": "EAL support offered; intensified support varies by profile and grade. Grade 9/10: EAL course + English for Academic Purposes; Grade 11/12: English A and English B. About 15% of offers made to applicants requiring EAL support; capacity varies by grade.",
+      "src": "https://www.uwcsea.edu.sg/learning/english-as-an-additional-language-eal"
+    },
+    "language_policy": {
+      "v": "All primary students join Chinese classes; other first/second/heritage languages via Home Language Programme (HLP).",
+      "src": "https://www.uwcsea.edu.sg/learning/english-as-an-additional-language-eal"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School",
+        "UWC member",
+        "PEI registered (SWDA)"
+      ],
+      "src": "https://www.uwcsea.edu.sg/about/accreditations-and-memberships"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.uwcsea.edu.sg/admissions/new-to-uwcsea/dover-and-east-campuses"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "name_en": "United World College of South East Asia (UWCSEA) East Campus",
+    "name_ko": "UWC 동남아시아 이스트 캠퍼스",
+    "short": "UWC 이스트",
+    "area": "Tampines (동북부)",
+    "founded": {
+      "v": 2011,
+      "src": "https://www.uwcsea.edu.sg/admissions/new-to-uwcsea/dover-and-east-campuses"
+    },
+    "programmes": {
+      "v": [
+        "IB DP",
+        "IB DP Certificate Courses",
+        "IB Systems Transformation: Leadership for Change (pilot)",
+        "Grade 9 and 10 Programme (school-designed)"
+      ],
+      "src": [
+        "https://www.uwcsea.edu.sg/learning/ib-diploma"
+      ]
+    },
+    "students": {
+      "v": "more than 2,800 students (East campus)",
+      "src": "https://www.uwcsea.edu.sg/admissions/new-to-uwcsea/dover-and-east-campuses"
+    },
+    "nationalities": {
+      "v": "more than 80 nationalities (East)",
+      "src": "https://www.uwcsea.edu.sg/admissions/new-to-uwcsea/dover-and-east-campuses"
+    },
+    "notes": "East Campus는 2011년 개교(캠퍼스 페이지 \"Opened in 2011\"), IB DP는 2012년부터. PEI reg 200801795N, teacher:student 1:10.3. 공개 IB 평균점수·DP 과목 목록·입학 시험 종류 미확인.",
+    "k": {
+      "name_ko": "UWC 동남아시아 이스트 캠퍼스",
+      "short": "UWC 이스트",
+      "city": "싱가포르",
+      "area": "탬파인스(동북부)",
+      "grades": "K1~12학년 (만 4~18세)",
+      "year_start": "8월",
+      "founded": 2011,
+      "system": "IB",
+      "tests": [],
+      "steps": [
+        "적격성 확인(나이·학년, 국적·거주, 언어 필요)",
+        "일부 지원자 사전 심사",
+        "패밀리 대시보드 계정 생성",
+        "지원서 작성·서류 제출",
+        "지원비 납부"
+      ],
+      "fee": "지원비 S$627(단일 캠퍼스) 또는 S$1,254(듀얼 캠퍼스), 입학금 S$4,992 (2026/2027)",
+      "eal": "EAL 지원이 있어요. 9~10학년은 EAL 수업과 학술 영어, 11~12학년은 영어 A·B 수업이에요. 합격 제안의 약 15%는 EAL 지원이 필요한 지원자에게 가요.",
+      "knote": null,
+      "cutoff": "학년 배정은 입학 학년의 9월 1일 기준 나이로 해요.",
+      "students": "2,800명 이상(이스트 캠퍼스)",
+      "nationalities": "80개국 이상(이스트)",
+      "results": null,
+      "langp": "초등 학생은 모두 중국어 수업을 듣고, 그 밖의 언어는 가정언어 프로그램(HLP)으로 배워요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "IB 평균점수·DP 과목 목록 미확인",
+        "입학 시험 종류 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Tanglin Trust School",
+    "status": "ok",
+    "name_en": "Tanglin Trust School",
+    "name_ko": "탱글린 트러스트 스쿨",
+    "short": "탱글린",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": null,
+    "website": "https://www.tts.edu.sg",
+    "founded": {
+      "v": 1925,
+      "src": "https://www.tts.edu.sg/"
+    },
+    "grades": {
+      "v": "Nursery–Year 13 (ages 3 to 18; Infant 3-7, Junior 7-11, Middle 11-14, Upper Years 10-11, Sixth Form Years 12-13)",
+      "src": "https://www.tts.edu.sg/admissions/fees"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.tts.edu.sg/"
+    },
+    "programmes": {
+      "v": [
+        "English National Curriculum (EYFS–KS3)",
+        "(I)GCSE",
+        "A Level",
+        "IB DP",
+        "Extended Project Qualification (EPQ)"
+      ],
+      "src": [
+        "https://www.tts.edu.sg/sixth-form/academics/curriculum",
+        "https://www.tts.edu.sg/about-tanglin/academic-results"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": "https://www.tts.edu.sg/upper-school/academics/curriculum"
+    },
+    "results": {
+      "v": "IBDP average points score 2026: 39.1 (2025: 39.6, 2024: 39.1); A Level 2026: 32% A*, 63% A*/A, 87% A*-B; (I)GCSE 2026: 56% A* or equivalent, 77% A*/A",
+      "src": "https://www.tts.edu.sg/about-tanglin/academic-results"
+    },
+    "year_start": {
+      "v": "8월",
+      "src": "https://www.tts.edu.sg/admissions/how-to-apply"
+    },
+    "age_cutoff": {
+      "v": "Year groups by birth date 1 Sept – 31 Aug (e.g. entry 2027: born 1 Sept 2023 – 31 Aug 2024 → Nursery)",
+      "src": "https://www.tts.edu.sg/admissions/yeargroup-eligibility-calculator"
+    },
+    "admission_tests": {
+      "v": [
+        "age-appropriate assessments",
+        "diagnostic assessments for Year 7 and above",
+        "online assessments and/or written papers (Middle, Upper Senior, Sixth Form)",
+        "interview (may be conducted for any year group)",
+        "English fluency assessment in Senior School"
+      ],
+      "src": "https://www.tts.edu.sg/admissions/admissions-faqs"
+    },
+    "admission_steps": {
+      "v": [
+        "Submit online application (OpenApply; up to three years before entry)",
+        "Pay S$1,000 non-refundable application fee",
+        "Upload passport, birth certificate, last two years of school reports (Senior School: (I)GCSE or mid-programme results)",
+        "Interviews and assessments",
+        "Offers (early offers in Term 1, most from March for August start); applicant pool (waitpool)"
+      ],
+      "src": "https://www.tts.edu.sg/admissions/how-to-apply"
+    },
+    "application_fee": {
+      "v": "S$1,000 (non-refundable); Enrolment fee $4,500; Capital Levy $4,500 (2026-2027, incl. 9% GST)",
+      "src": "https://www.tts.edu.sg/admissions/fees"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "More than 50 nationalities",
+      "src": "https://www.tts.edu.sg/about-tanglin/main"
+    },
+    "accreditation": {
+      "v": [
+        "British Schools Overseas (BSO) inspection 2025: Outstanding",
+        "IAPS kite-mark of Quality (Junior)",
+        "Pearson Centre of Excellence (Senior)"
+      ],
+      "src": "https://www.tts.edu.sg/about-tanglin/inspections-awards"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "싱가포르에서 A Level과 IB DP를 모두 개설한 유일 학교라고 학교가 명시. 2027/28 지원 마감 15 February 2027. Nursery 정원 160명, Reception 32명 추가, 이후는 결원 시. 싱가포르 시민권자 MOE waiver 제한. 학생 수, EAL, 과목 목록(View Booklet에 있음) 미확인.",
+    "k": {
+      "name_ko": "탱글린 트러스트 스쿨",
+      "short": "탱글린",
+      "city": "싱가포르",
+      "area": null,
+      "grades": "너서리~13학년 (만 3~18세)",
+      "year_start": "8월",
+      "founded": 1925,
+      "system": "영국식",
+      "tests": [
+        "나이별 평가",
+        "7학년 이상 진단 평가",
+        "온라인 평가 또는 필기 시험(중등)",
+        "면접",
+        "고등부 영어 능력 평가"
+      ],
+      "steps": [
+        "OpenApply 온라인 지원(입학 최대 3년 전부터)",
+        "지원비 S$1,000 납부(환불 불가)",
+        "여권·출생증명서·최근 2년 성적표 업로드(고등부는 IGCSE 또는 중간 과정 성적)",
+        "면접과 평가",
+        "합격 통보(1학기 초 조기 제안, 8월 입학은 주로 3월부터)",
+        "대기자 풀(waitpool) 운영"
+      ],
+      "fee": "지원비 S$1,000(환불 불가), 입학금 S$4,500, 자본 부담금 S$4,500 (2026-27, 9% GST 포함)",
+      "eal": null,
+      "knote": null,
+      "cutoff": "생년월일 기준 9월 1일~8월 31일로 학년을 나눠요. 예: 2027년 입학 너서리는 2023년 9월 1일~2024년 8월 31일생이에요.",
+      "students": null,
+      "nationalities": "50개국 이상",
+      "results": "2026 IBDP 평균 39.1점(2025년 39.6점, 2024년 39.1점). A Level 2026년 A* 32%, A*/A 63%. (I)GCSE 2026년 A* 또는 동등 56%, A*/A 77%.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학생 수·EAL·과목 목록 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Singapore American School",
+    "status": "ok",
+    "name_en": "Singapore American School",
+    "name_ko": "싱가포르 미국학교",
+    "short": "SAS",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": "Woodlands",
+    "website": "https://www.sas.edu.sg",
+    "founded": {
+      "v": 1956,
+      "src": "https://www.sas.edu.sg/about-us/the-sas-story"
+    },
+    "grades": {
+      "v": "Preschool–Grade 12 (Preschool from 3 years old)",
+      "src": "https://www.sas.edu.sg/"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://www.sas.edu.sg/academics/high-school"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "AP Capstone Diploma",
+        "US High School Diploma (SAS graduation requirements)",
+        "Advanced Topic (AT) courses",
+        "Syracuse University concurrent enrollment credit"
+      ],
+      "src": [
+        "https://www.sas.edu.sg/academics/high-school",
+        "https://www.sas.edu.sg/uploaded/SAS/Learning_at_SAS/HS/docs/High_School_PPG.pdf"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": [
+        "AP English Language",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Statistics",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Physics 2",
+        "AP Physics C",
+        "AP Economics",
+        "AP Gov & Politics: Comparative",
+        "AP Gov & Politics: US",
+        "AP US History",
+        "AP Chinese Language & Culture",
+        "AP French Language & Culture",
+        "AP Spanish Language & Culture",
+        "AP 2-D Art & Design",
+        "AP 3-D Art & Design",
+        "AP Drawing"
+      ],
+      "src": "https://www.sas.edu.sg/uploaded/SAS/Learning_at_SAS/HS/docs/High_School_PPG.pdf"
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": "8월 (Semester One: August; 9–12학년은 8월 또는 1월 학기 시작에 맞춰 입학)",
+      "src": "https://www.sas.edu.sg/admissions/apply/application-process"
+    },
+    "age_cutoff": {
+      "v": "Preschool through First Grade: grade placements are made by birth date. Second Grade and above: based on previous school records and the grade last completed.",
+      "src": "https://www.sas.edu.sg/admissions/entry-requirements/age-and-grade-placements"
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "Submit online application form (active for two years)",
+        "Pay non-refundable application fee (date of fee payment = official application date)",
+        "Complete application checklist (school reports, recommendation forms, supplemental materials)",
+        "Offers released by lane (semester one offers from March, semester two from October)"
+      ],
+      "src": "https://www.sas.edu.sg/admissions/apply/application-process"
+    },
+    "application_fee": {
+      "v": null,
+      "src": "https://www.sas.edu.sg/admissions/tuition-and-fees"
+    },
+    "eal": {
+      "v": "EAL (Foundational/Intermediate/Transitioning support) only through lower grades; Preschool–Pre-K no minimum English; K–Grade 3 various levels required; Grade 4 and above English proficiency required, no EAL program beyond fourth grade. Foundational Support fee $6,990/yr (2025-26).",
+      "src": "https://www.sas.edu.sg/admissions/entry-requirements/language-requirements"
+    },
+    "language_policy": {
+      "v": "World Languages: Chinese, French, Spanish (HS); Chinese Immersion Program launched 2017",
+      "src": "https://www.sas.edu.sg/uploaded/SAS/Learning_at_SAS/HS/docs/High_School_PPG.pdf"
+    },
+    "students": {
+      "v": null,
+      "src": "https://www.sas.edu.sg/"
+    },
+    "nationalities": {
+      "v": null,
+      "src": "https://www.sas.edu.sg/"
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://www.sas.edu.sg/admissions/entry-requirements/parental-residency-requirements"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "학생은 부모 또는 법정후견인 1명과 상시 동거해야 함(기숙 없음, 유학생 단독 불가). HS 2026-27 Program Planning Guide: 180+ courses, AP 시험은 해당 AP/AT 과목 수강자만 응시 가능(AP Seminar/Research/Environmental Science/Physics 1/English Literature/Computer Science 시험은 AT 또는 관련 과목 통해 접근). 홈페이지 학생 수·여권 수는 숫자 카운터로 표시돼 텍스트 추출 실패. 전형료 금액은 페이지에 미기재(PDF 별도). High School Profile PDF 접근 403.",
+    "k": {
+      "name_ko": "싱가포르 미국학교",
+      "short": "SAS",
+      "city": "싱가포르",
+      "area": "우드랜즈",
+      "grades": "프리스쿨~12학년 (프리스쿨은 만 3세부터)",
+      "year_start": "8월",
+      "founded": 1956,
+      "system": "미국식",
+      "tests": [],
+      "steps": [
+        "온라인 지원서 제출(2년간 유효)",
+        "지원비 납부(납부일이 공식 지원일)",
+        "지원 체크리스트 완료(성적표, 추천서, 추가 자료)",
+        "학기별 합격 통보(1학기 3월, 2학기 10월)"
+      ],
+      "fee": null,
+      "eal": "저학년만 EAL(기초·중급·전환) 지원이 있어요. 4학년 이상은 영어 능력이 필요하고 4학년 이후 EAL 프로그램은 없어요. 기초 지원 비용은 연 S$6,990(2025-26)이에요.",
+      "knote": "학생은 부모 또는 법정후견인 1명과 상시 함께 살아야 해요. 기숙사는 없어요.",
+      "cutoff": "프리스쿨~1학년은 생년월일로 학년을 정하고, 2학년 이상은 이전 학교 기록과 마지막으로 다닌 학년 기준이에요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "세계 언어는 중국어, 프랑스어, 스페인어(고등부)가 있고, 2017년부터 중국어 몰입 프로그램이 있어요.",
+      "dp": [],
+      "ap": [
+        "AP English Language",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Statistics",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Physics 2",
+        "AP Physics C",
+        "AP Economics",
+        "AP Gov & Politics: Comparative",
+        "AP Gov & Politics: US",
+        "AP US History",
+        "AP Chinese Language & Culture",
+        "AP French Language & Culture",
+        "AP Spanish Language & Culture",
+        "AP 2-D Art & Design",
+        "AP 3-D Art & Design",
+        "AP Drawing"
+      ],
+      "uk": [],
+      "flags": [
+        "학생 수·국적 수·전형료 미확인(홈페이지 숫자 미추출)"
+      ]
+    }
+  },
+  {
+    "q": "Dulwich College Singapore",
+    "status": "ok",
+    "name_en": "Dulwich College (Singapore)",
+    "name_ko": "덜위치 칼리지 싱가포르",
+    "short": "덜위치",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": null,
+    "website": "https://singapore.dulwich.org",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Toddler–Year 13 (students aged 2-18; DUCKS Pre-Nursery Toddler–Year 2, Junior Years 3–6, Senior Years 7–13)",
+      "src": "https://singapore.dulwich.org/dulwich-highlights"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://singapore.dulwich.org/dulwich-highlights"
+    },
+    "programmes": {
+      "v": [
+        "English National Curriculum (enhanced)",
+        "IGCSE/GCSE (3-year, Years 9–11)",
+        "IB DP",
+        "IB CP",
+        "Pearson Edexcel International A Levels (STEM pathway, from August 2026)",
+        "Dulwich College (Singapore) High School Diploma (from August 2026)"
+      ],
+      "src": [
+        "https://singapore.dulwich.org/admissions/apply/admissions-overview",
+        "https://singapore.dulwich.org/dulwich-life/dulwich-college-singapore-expands-senior-school-pathways-for-every-learner",
+        "https://singapore.dulwich.org/learning/core-curriculum/senior-school"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": "https://singapore.dulwich.org/learning/core-curriculum/senior-school/ibdp"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "IGCSE English Language",
+        "IGCSE English Literature",
+        "IGCSE Mathematics",
+        "IGCSE Separate Sciences (Biology, Chemistry, Physics) or Double Award Science",
+        "4 or 5 option subjects (e.g. Film, Drama, Dance, Art, Design Technology, Physical Education, Food & Nutrition, Business Studies, Economics)"
+      ],
+      "src": "https://singapore.dulwich.org/new-family-information-hub/senior-school/ss-igcse"
+    },
+    "results": {
+      "v": "2026 IB results: average 37.74 points out of 45; 29 perfect scores (homepage figures)",
+      "src": "https://singapore.dulwich.org/"
+    },
+    "year_start": {
+      "v": "8월",
+      "src": "https://singapore.dulwich.org/dulwich-life/dulwich-college-singapore-expands-senior-school-pathways-for-every-learner"
+    },
+    "age_cutoff": {
+      "v": "Year group according to age as of 1 September of that academic year",
+      "src": "https://singapore.dulwich.org/admissions/apply/admissions-overview"
+    },
+    "admission_tests": {
+      "v": [
+        "academic assessments appropriate to year group",
+        "English proficiency assessment",
+        "diagnostic testing for learning needs",
+        "interview (any year group; Year 12 overseas online)",
+        "EAL teacher assessment if needed"
+      ],
+      "src": "https://singapore.dulwich.org/admissions/apply/admissions-criteria"
+    },
+    "admission_steps": {
+      "v": [
+        "Make an enquiry",
+        "Visit",
+        "Submit application via OpenApply with supporting documents + pay fee",
+        "Assessment (on campus or remotely; overseas via current school or British Council)",
+        "Decision (apply by 12 October for possible early offer in November; most outcomes in March); enrolment fee SGD 4,000 within 5 working days"
+      ],
+      "src": "https://singapore.dulwich.org/admissions/apply/how-to-apply"
+    },
+    "application_fee": {
+      "v": "SGD 1,500 (application fee); enrolment fee SGD 4,000",
+      "src": "https://singapore.dulwich.org/admissions/apply/how-to-apply"
+    },
+    "eal": {
+      "v": "No specific or separate EAL programmes; applicants expected to access curriculum in English. Year 7–8 EAL students offered a place receive supplementary EAL lessons. At least one parent should be fluent/native English speaker.",
+      "src": "https://singapore.dulwich.org/admissions/apply/admissions-overview"
+    },
+    "language_policy": {
+      "v": "Mandarin taught at three levels (foreign, second, first language); first language arrangements for European languages; bilingual diploma mentioned on homepage",
+      "src": "https://singapore.dulwich.org/dulwich-highlights"
+    },
+    "students": {
+      "v": "2600 students (welcome page, 연도 미표기)",
+      "src": "https://singapore.dulwich.org/welcome-to-dulwich"
+    },
+    "nationalities": {
+      "v": "more than 50 nationalities (연도 미표기)",
+      "src": "https://singapore.dulwich.org/welcome-to-dulwich"
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "입학 지원은 입학 예정 18개월 이내. Toddler–Year 12 국제학생 접수. 우선순위: Placement Right, 교직원 자녀, Dulwich 계열 전학, 형제, 동문 자녀. IBDP 과목표는 이미지로만 제공되어 텍스트 미확인(IBDP Brochure PDF 별도). 개교 연도 공식 페이지에서 미확인.",
+    "k": {
+      "name_ko": "덜위치 칼리지 싱가포르",
+      "short": "덜위치",
+      "city": "싱가포르",
+      "area": null,
+      "grades": "토들러~13학년 (만 2~18세)",
+      "year_start": "8월",
+      "founded": null,
+      "system": "영국식",
+      "tests": [
+        "학년별 학업 평가",
+        "영어 능력 평가",
+        "학습 필요 진단 검사",
+        "면접(모든 학년, 12학년 해외 지원자는 온라인)",
+        "필요 시 EAL 교사 평가"
+      ],
+      "steps": [
+        "문의하기",
+        "학교 방문",
+        "OpenApply로 서류 제출 및 지원비 납부",
+        "평가(교내 또는 원격, 해외는 현 학교 또는 영국문화원)",
+        "결정: 10월 12일까지 지원하면 11월 조기 제안 가능, 대부분 3월 발표",
+        "등록비 S$4,000 납부(5영업일 내)"
+      ],
+      "fee": "지원비 S$1,500, 등록비 S$4,000",
+      "eal": "별도 EAL 프로그램은 없고, 영어로 수업을 따라갈 수 있어야 해요. 7~8학년 EAL 학생에게는 보충 수업이 있어요. 부모 중 최소 1명은 영어가 유창해야 해요.",
+      "knote": null,
+      "cutoff": "입학 해당 학년도의 9월 1일 기준 나이로 학년을 정해요.",
+      "students": "2,600명(홈페이지, 연도 미표기)",
+      "nationalities": "50개국 이상(연도 미표기)",
+      "results": "2026 IB 평균 37.74점(만점 45점), 만점 29명(홈페이지 수치).",
+      "langp": "중국어를 외국어·제2언어·제1언어 3단계로 가르쳐요.",
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "IGCSE English Language",
+        "IGCSE English Literature",
+        "IGCSE Mathematics",
+        "IGCSE Separate Sciences (Biology, Chemistry, Physics)"
+      ],
+      "flags": [
+        "개교 연도 미확인",
+        "IB DP 과목표는 이미지라 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Stamford American International School",
+    "status": "ok",
+    "name_en": "Stamford American International School",
+    "name_ko": "스탬포드 아메리칸 국제학교",
+    "short": "스탬포드 (SAIS)",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": null,
+    "website": "https://www.sais.edu.sg",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Early Years – Grade 12 (18 months to 18 years old)",
+      "src": "https://www.sais.edu.sg/admissions/faq"
+    },
+    "system": {
+      "v": "Mixed (IB + American)",
+      "src": "https://www.sais.edu.sg/admissions/faq"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "AP",
+        "BTEC International Level 3 Diploma",
+        "US High School Diploma (Stamford American High School Diploma)"
+      ],
+      "src": [
+        "https://www.sais.edu.sg/wp-content/uploads/sites/28/2022/08/SAIS-Admissions-Handbook_2026_Web.pdf",
+        "https://www.sais.edu.sg/about-us/accreditation",
+        "https://www.sais.edu.sg/high-school"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": "https://www.sais.edu.sg/academics/advanced-placement-program/"
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": "8월",
+      "src": "https://www.sais.edu.sg/wp-content/uploads/sites/28/2022/08/SAIS-Admissions-Handbook_2026_Web.pdf"
+    },
+    "age_cutoff": {
+      "v": "The date of reference for grade placement by birthdate is September 1st for Nursery through Grade 12. Pre-Nursery applicants must be 18 months old.",
+      "src": "https://www.sais.edu.sg/wp-content/uploads/sites/28/2022/08/SAIS-Admissions-Handbook_2026_Web.pdf"
+    },
+    "admission_tests": {
+      "v": [
+        "WIDA (KG2–Grade 5)",
+        "SLATE Plus (Grades 6–10)",
+        "Grades 11–12 near-native English expected"
+      ],
+      "src": "https://www.sais.edu.sg/admissions-process"
+    },
+    "admission_steps": {
+      "v": [
+        "Online application form + supporting documents (High School: course information)",
+        "Pay application fee",
+        "English language assessment if required"
+      ],
+      "src": "https://www.sais.edu.sg/admissions-process"
+    },
+    "application_fee": {
+      "v": "$950 one-time non-refundable (2026-2027); Enrollment fee Early Years $4,000, ES/MS/HS $4,140; Facility Fee Early Years $3,200",
+      "src": "https://www.sais.edu.sg/wp-content/uploads/sites/28/2022/08/SAIS-Admissions-Handbook_2026_Web.pdf"
+    },
+    "eal": {
+      "v": "EAL program: English Language Acquisition lessons and/or in-class EAL specialist support by proficiency; KG2–Grade 5 incl. tailored pathway for native Mandarin speakers; Grades 6–10 placed by English assessment.",
+      "src": "https://www.sais.edu.sg/english-as-an-additional-language"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "75+ nationalities (2026 general brochure; South Korea 9%, China 30%, US & Canada 20%)",
+      "src": "https://www.sais.edu.sg/wp-content/uploads/sites/36/2026/10/SAISGeneralBrochure26.pdf"
+    },
+    "accreditation": {
+      "v": [
+        "WASC",
+        "CIS",
+        "IB World School",
+        "EduTrust (EDU-2-2038, 2024–2028)"
+      ],
+      "src": "https://www.sais.edu.sg/about-us/accreditation"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "학교 브로셔 국적 비율: South Korea 9%",
+      "src": "https://www.sais.edu.sg/wp-content/uploads/sites/36/2026/10/SAISGeneralBrochure26.pdf"
+    },
+    "notes": "Grades 9–10 IB MYP, Grades 11–12 full IBDP(약 40%) 또는 AP/BTEC/IB 개별과목/Stamford 과목 조합 개별 경로(약 60%). IBO 학교 페이지 ibo.org/school/006784/. 개교 연도·학생 수·AP 과목 목록 미확인.",
+    "k": {
+      "name_ko": "스탬포드 아메리칸 국제학교",
+      "short": "SAIS",
+      "city": "싱가포르",
+      "area": null,
+      "grades": "영유아~12학년 (생후 18개월~18세)",
+      "year_start": "8월",
+      "founded": null,
+      "system": "복합(IB + 미국식)",
+      "tests": [
+        "WIDA(유치원 2학년~5학년)",
+        "SLATE Plus(6~10학년)",
+        "11~12학년은 원어민에 가까운 영어 필요"
+      ],
+      "steps": [
+        "온라인 지원서와 서류 제출(고등부는 과목 정보 포함)",
+        "지원비 납부",
+        "필요 시 영어 능력 평가"
+      ],
+      "fee": "지원비 $950(환불 불가, 2026-2027), 입학금 영유아 $4,000 / 초·중·고 $4,140, 시설비 영유아 $3,200",
+      "eal": "영어 습득 수업 또는 교실 내 EAL 전문 교사 지원을 능력별로 받아요. 유치원 2학년~5학년은 중국어 원어민 학생을 위한 맞춤 과정도 있어요. 6~10학년은 영어 평가로 배치해요.",
+      "knote": "학교 브로셔 기준 한국 국적 학생 비율은 9%예요(2026).",
+      "cutoff": "유치원~12학년은 9월 1일 기준 생년으로 학년을 정하고, 영유아 과정 지원은 생후 18개월 이상이어야 해요.",
+      "students": null,
+      "nationalities": "75개국 이상(2026 브로셔)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학생 수·개교 연도·AP 과목 목록 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Canadian International School Singapore",
+    "status": "ok",
+    "name_en": "Canadian International School (CIS)",
+    "name_ko": "캐나디안 국제학교 싱가포르",
+    "short": "CIS",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": null,
+    "website": "https://www.cis.edu.sg",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Nursery (18 months/2 years) – Grade 12",
+      "src": "https://www.cis.edu.sg/admissions/age-grade-placement-guidelines"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.cis.edu.sg/admissions/frequently-asked-questions"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "AP (courses from Grade 10)",
+        "Chinese–English Bilingual Programme"
+      ],
+      "src": [
+        "https://www.cis.edu.sg/about/accreditation",
+        "https://www.cis.edu.sg/admissions/consultation"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": "8월 (2026/2027 Semester One: 12 August 2026 – 15 January 2027)",
+      "src": "https://www.cis.edu.sg/admissions"
+    },
+    "age_cutoff": {
+      "v": "Grade placement according to age; children must be the age indicated by 31 August in the year of entry (e.g. 6 years old → Grade 1)",
+      "src": "https://www.cis.edu.sg/admissions/entry-requirements"
+    },
+    "admission_tests": {
+      "v": [
+        "No compulsory entrance exam for every applicant; assessments, interviews or placement tests may be required",
+        "English proficiency assessment (WIDA assessment interview for ELL Foundation)"
+      ],
+      "src": "https://www.cis.edu.sg/admissions/consultation"
+    },
+    "admission_steps": {
+      "v": [
+        "Submit online application + S$1,000 non-refundable fee",
+        "Submit last 3 years of transcripts, school reports, testimonials and recommendations",
+        "Review of prior school reports and student profile (behaviour, English level, learning support needs)"
+      ],
+      "src": "https://www.cis.edu.sg/admissions/application-process"
+    },
+    "application_fee": {
+      "v": "S$1,000.00 (non-refundable)",
+      "src": "https://www.cis.edu.sg/admissions/application-process"
+    },
+    "eal": {
+      "v": "ELL programme mandatory for English-programme students SK–Grade 10 if assessed as needed; secondary Phase 1/Phase 2 Foundation Programmes (Grades 7–9) and ELL support Grades 7–10.",
+      "src": "https://www.cis.edu.sg/learning/english-language-learning-programme"
+    },
+    "language_policy": {
+      "v": "English, Chinese, French; Chinese–English Bilingual Programme",
+      "src": "https://www.cis.edu.sg/admissions/frequently-asked-questions"
+    },
+    "students": {
+      "v": "approximately 3,000 students (연도 미표기)",
+      "src": "https://www.cis.edu.sg/admissions/faqs"
+    },
+    "nationalities": {
+      "v": "over 70 nations (FAQ) / over 60+ nations (Admissions page) - 페이지마다 다름",
+      "src": "https://www.cis.edu.sg/admissions/faqs"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School",
+        "EduTrust (valid until 2028)",
+        "CPE registration 199002243H",
+        "EARCOS member"
+      ],
+      "src": "https://www.cis.edu.sg/about/accreditation"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "K–Grade 8 연중 수시 입학, Grade 9–10은 매년 2월 마지막 월요일까지, Grade 11–12(IB DP)는 학년 시작 첫 2주에만 Grade 11 입학. 캐나다 교육과정 아님(IB 학교). 개교 연도·IB 결과 미확인.",
+    "k": {
+      "name_ko": "캐나다 국제학교 싱가포르",
+      "short": "CIS",
+      "city": "싱가포르",
+      "area": null,
+      "grades": "너서리(18개월~2세)~12학년",
+      "year_start": "8월",
+      "founded": null,
+      "system": "IB",
+      "tests": [
+        "필수 입학시험 없음",
+        "영어 능력 평가(ELL 기초 과정은 WIDA 면접 포함)",
+        "면접·배치 시험(필요 시)"
+      ],
+      "steps": [
+        "온라인 지원서 제출 및 S$1,000 지원비 납부(환불 불가)",
+        "최근 3년 성적표·학교 보고서·추천서 제출",
+        "이전 학교 기록으로 행동·영어 수준·학습 지원 필요 검토"
+      ],
+      "fee": "지원비 S$1,000(환불 불가)",
+      "eal": "영어 과정 학생은 SK~10학년까지 평가에 따라 ELL 수업이 필수예요. 7~9학년은 1·2단계 기초 과정이 있어요.",
+      "knote": null,
+      "cutoff": "입학 해당 연도 8월 31일 기준 나이로 학년을 정해요. 예: 6살이면 1학년이에요.",
+      "students": "약 3,000명(연도 미표기)",
+      "nationalities": "70개국 이상(연도 미표기)",
+      "results": null,
+      "langp": "영어, 중국어, 프랑스어를 가르치고 중국어·영어 이중언어 과정도 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "국적 수가 페이지마다 달라요(70개국 이상 / 60개국 이상)",
+        "캐나다 교육과정이 아니라 IB 학교예요",
+        "개교 연도·IB 결과 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Nexus International School Singapore",
+    "status": "ok",
+    "name_en": "Nexus International School (Singapore)",
+    "name_ko": "넥서스 국제학교 싱가포르",
+    "short": "넥서스",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": "Aljunied (1 Aljunied Walk)",
+    "website": "https://www.nexus.edu.sg",
+    "founded": {
+      "v": 2011,
+      "src": "https://www.nexus.edu.sg/our-story"
+    },
+    "grades": {
+      "v": "Nursery – Year 13 (ages 3 to 18)",
+      "src": "https://www.nexus.edu.sg/admissions"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.nexus.edu.sg/frequently-asked-questions"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IGCSE (Cambridge and Pearson Edexcel, Years 10–11)",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.nexus.edu.sg/frequently-asked-questions",
+        "https://www.nexus.edu.sg/research-thoughts/nexus-receives-myp-authorisation-from-the-ib"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "IGCSE English Literature",
+        "IGCSE Further Pure Mathematics",
+        "IGCSE Biology",
+        "IGCSE Chemistry",
+        "IGCSE Physics",
+        "IGCSE Chinese as a Foreign Language",
+        "IGCSE Geography"
+      ],
+      "src": "https://www.nexus.edu.sg/frequently-asked-questions"
+    },
+    "results": {
+      "v": "2026 IGCSE: 52% of Edexcel grades 9-7; 48% of Cambridge grades A*/A; overall 50% A*-A or 9-7",
+      "src": "https://www.nexus.edu.sg/frequently-asked-questions"
+    },
+    "year_start": {
+      "v": "8월 (Term 1 August – October)",
+      "src": "https://www.nexus.edu.sg/admissions"
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": "https://www.nexus.edu.sg/wp-content/uploads/2024/11/Admissions-Policy-v2.0-%40-31-May-2024-.pdf"
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "Complete online application form and pay application fee",
+        "Send confidential Learner Reference form to current school"
+      ],
+      "src": "https://www.nexus.edu.sg/admissions"
+    },
+    "application_fee": {
+      "v": "S$1,090.00 (application); Enrolment Fee S$5,123.00; Development Levy S$2,000.00",
+      "src": "https://www.nexus.edu.sg/fees"
+    },
+    "eal": {
+      "v": "EAL and Learning Support tailored to individual needs; enrolled families receive an agreement outlining support measures",
+      "src": "https://www.nexus.edu.sg/frequently-asked-questions"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "over 60 nationalities, none over 20% of school population",
+      "src": "https://www.nexus.edu.sg/a-truly-international-school"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School (PYP, MYP authorised June 2025, DP)"
+      ],
+      "src": "https://www.nexus.edu.sg/research-thoughts/nexus-receives-myp-authorisation-from-the-ib"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "Taylor's Schools가 2007년 말레이시아에서 설립, 2011년 Excelsior International School 인수·개명으로 싱가포르 진출(2019년까지 Ulu Pandan). 연중 수시 입학(rolling). 학년 배정 기준일·IB 평균점수 미확인. 언급된 IGCSE 과목은 결과 설명에 나온 것만 기재.",
+    "k": {
+      "name_ko": "넥서스 국제학교 싱가포르",
+      "short": "넥서스",
+      "city": "싱가포르",
+      "area": "알주니드",
+      "grades": "너서리~13학년 (만 3~18세)",
+      "year_start": "8월",
+      "founded": 2011,
+      "system": "IB",
+      "tests": [],
+      "steps": [
+        "온라인 지원서 작성 및 지원비 납부",
+        "현 학교에 학습자 추천서(Learner Reference) 발송"
+      ],
+      "fee": "지원비 S$1,090, 등록비 S$5,123, 개발 부담금 S$2,000",
+      "eal": "개인별 EAL과 학습 지원을 맞춤으로 제공하고, 등록 가정은 지원 내용을 담은 합의서를 받아요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": "60개국 이상(한 나라가 전체의 20%를 넘지 않음)",
+      "results": "2026 IGCSE: Edexcel 9~7 등급 52%, Cambridge A*/A 48%, 전체 A*~A 또는 9~7 50%.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "IGCSE English Literature",
+        "IGCSE Further Pure Mathematics",
+        "IGCSE Biology",
+        "IGCSE Chemistry",
+        "IGCSE Physics",
+        "IGCSE Chinese as a Foreign Language",
+        "IGCSE Geography"
+      ],
+      "flags": [
+        "학년 기준일·IB 평균 미확인",
+        "IGCSE 과목은 결과 설명에 나온 것만 기재"
+      ]
+    }
+  },
+  {
+    "q": "Australian International School Singapore",
+    "status": "ok",
+    "name_en": "Australian International School (AIS) Singapore",
+    "name_ko": "호주 국제학교 싱가포르",
+    "short": "AIS",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": null,
+    "website": "https://www.ais.com.sg",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Infant Care to Year 12 (ages 2 months to 18 years)",
+      "src": "https://www.ais.com.sg/curriculum"
+    },
+    "system": {
+      "v": "Australian",
+      "src": "https://www.ais.com.sg/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "Australian Curriculum",
+        "Cambridge IGCSE (Years 9–10)",
+        "IB DP",
+        "NSW Higher School Certificate (HSC)",
+        "IB Courses+"
+      ],
+      "src": [
+        "https://www.ais.com.sg/curriculum",
+        "https://www.ais.com.sg/about-us/our-accreditations"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": "https://www.ais.com.sg/secondary/overview"
+    },
+    "results": {
+      "v": "100% university placement (학교 공개 Quick Facts, 연도 미표기)",
+      "src": "https://www.ais.com.sg/curriculum"
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "Year levels by date of birth 1 May – 30 April (e.g. 2027 enrolment Year 1: born 1 May 2020 – 30 April 2021)",
+      "src": "https://www.ais.com.sg/admissions/year-listings"
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "Submit all required forms and documents online",
+        "Pay non-refundable application fee",
+        "Applications considered in chronological order of receipt"
+      ],
+      "src": "https://www.ais.com.sg/application-process"
+    },
+    "application_fee": {
+      "v": "$920.00 non-refundable; Enrolment Fee $4,450.00 (Fee Schedule 2026)",
+      "src": "https://www.ais.com.sg/wp-content/uploads/sites/17/2022/05/Fee-Schedule-2026.pdf"
+    },
+    "eal": {
+      "v": "EAL available from Prep onwards for students whose first language is not English (Beginning, Transitioning, Year 6–8 Co-Teaching programmes; extra fee e.g. $6,314 per semester Beginning); IGCSE modified programme options for EAL students",
+      "src": "https://www.ais.com.sg/english-language"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "2,500+ students (연도 미표기)",
+      "src": "https://www.ais.com.sg/curriculum"
+    },
+    "nationalities": {
+      "v": "50+ nationalities (연도 미표기)",
+      "src": "https://www.ais.com.sg/curriculum"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School (PYP, DP)",
+        "WASC",
+        "EduTrust (EDU-2-2037, 2024–2028)"
+      ],
+      "src": "https://www.ais.com.sg/about-us/our-accreditations"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "Years 6–8 standards-based 전환 과정, Years 9–10 IGCSE(25+ 과목), Years 11–12 IBDP/HSC/IB Courses+(55+ 과목). 연중 입학 가능하나 IGCSE·HSC·IBDP는 입학 시기 제한. 학년 시작 월(호주식 학사력 여부)과 개교 연도 공식 확인 못함.",
+    "k": {
+      "name_ko": "호주 국제학교 싱가포르",
+      "short": "AIS",
+      "city": "싱가포르",
+      "area": null,
+      "grades": "영아 과정~12학년 (생후 2개월~18세)",
+      "year_start": null,
+      "founded": null,
+      "system": "호주식",
+      "tests": [],
+      "steps": [
+        "모든 서류를 온라인으로 제출",
+        "지원비 납부(환불 불가)",
+        "접수 순서대로 검토"
+      ],
+      "fee": "지원비 S$920(환불 불가), 입학금 S$4,450 (2026 요금표)",
+      "eal": "첫 언어가 영어가 아닌 학생은 프렙(Prep)부터 EAL 지원을 받아요. 초급·전환·6~8학년 공동 교수 과정이 있고 추가 비용이 있어요.",
+      "knote": null,
+      "cutoff": "생년월일 기준 5월 1일~4월 30일로 학년을 나눠요. 예: 2027년 1학년은 2020년 5월 1일~2021년 4월 30일생이에요.",
+      "students": "2,500명 이상(연도 미표기)",
+      "nationalities": "50개국 이상(연도 미표기)",
+      "results": "대학 진학률 100%(학교 공개 자료, 연도 미표기).",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학년 시작 월·개교 연도 미확인",
+        "IGCSE·HSC·IBDP는 입학 시기에 제한이 있어요"
+      ]
+    }
+  },
+  {
+    "q": "Chatsworth International School",
+    "status": "ok",
+    "name_en": "Chatsworth International School",
+    "name_ko": "채스워스 국제학교",
+    "short": "채스워스",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": "Bukit Timah",
+    "website": "https://www.chatsworth.com.sg",
+    "founded": {
+      "v": 1995,
+      "src": "https://www.chatsworth.com.sg/about/accreditations-memberships-and-awards"
+    },
+    "grades": {
+      "v": "Kindergarten 1 – Year 13 (ages 3 to 18)",
+      "src": "https://www.chatsworth.com.sg/admissions/overview"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.chatsworth.com.sg/about/accreditations-memberships-and-awards"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP (Years 7–11)",
+        "IB DP",
+        "Chatsworth High School Diploma (WASC accredited)"
+      ],
+      "src": [
+        "https://www.chatsworth.com.sg/about/accreditations-memberships-and-awards",
+        "https://www.chatsworth.com.sg/academics/ib-diploma-programme"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": "8월 (first semester mid-August to mid-December)",
+      "src": "https://www.chatsworth.com.sg/admissions/overview"
+    },
+    "age_cutoff": {
+      "v": "Age as of Sep 1st of the Year of Entry (3 years → IBPYP Kindergarten 1, 5 years → Year 1)",
+      "src": "https://www.chatsworth.com.sg/admissions/overview"
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "Apply via online portal (applications open throughout the year)",
+        "Subject to approval and space availability"
+      ],
+      "src": "https://www.chatsworth.com.sg/admissions/application-process"
+    },
+    "application_fee": {
+      "v": "Application Fee S$325; Confirmation Fee S$3,250",
+      "src": "https://www.chatsworth.com.sg/admissions/tuition-and-fees"
+    },
+    "eal": {
+      "v": "EAL support Years 1 to 11; EAL fee S$5,050 per year (2026-27)",
+      "src": "https://www.chatsworth.com.sg/academics/english-additional-language"
+    },
+    "language_policy": {
+      "v": "Mandarin or French or EAL (Years 1 to 6)",
+      "src": "https://www.chatsworth.com.sg/about/ib-programmes"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "~55 student nationalities (homepage); school guide 30 March 2026: about 50+ nationalities",
+      "src": "https://www.chatsworth.com.sg/"
+    },
+    "accreditation": {
+      "v": [
+        "WASC (full since 2004)",
+        "IB World School (since 2004)",
+        "EARCOS",
+        "EduTrust"
+      ],
+      "src": "https://www.chatsworth.com.sg/about/accreditations-memberships-and-awards"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "비선발(non-selective) 학교로 명시. 1995년 Upper Serangoon에서 학생 6명으로 개교, 현재 Bukit Timah. 학생 수·IB 결과 미확인.",
+    "k": {
+      "name_ko": "채스워스 국제학교",
+      "short": "채스워스",
+      "city": "싱가포르",
+      "area": "부킷티마",
+      "grades": "K1~13학년 (만 3~18세)",
+      "year_start": "8월",
+      "founded": 1995,
+      "system": "IB",
+      "tests": [],
+      "steps": [
+        "온라인 포털로 지원(연중 접수)",
+        "승인과 자리 여부에 따라 결정"
+      ],
+      "fee": "지원비 S$325, 확정비 S$3,250",
+      "eal": "1~11학년 EAL 지원이 있어요. EAL 비용은 연 S$5,050(2026-27)이에요.",
+      "knote": "비선발(non-selective) 학교라고 명시돼 있어요.",
+      "cutoff": "입학 해당 연도 9월 1일 기준 나이로 학년을 정해요. 예: 3살은 IB PYP 유치원 1, 5살은 1학년이에요.",
+      "students": null,
+      "nationalities": "약 55개국(홈페이지), 50개국 이상(2026년 3월 학교 안내)",
+      "results": null,
+      "langp": "1~6학년은 중국어, 프랑스어 또는 EAL 중에서 선택해요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학생 수·IB 결과 미확인"
+      ]
+    }
+  },
+  {
+    "q": "ISS International School",
+    "status": "ok",
+    "name_en": "ISS International School",
+    "name_ko": "ISS 국제학교",
+    "short": "ISS",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": null,
+    "website": "https://www.iss.edu.sg",
+    "founded": {
+      "v": 1981,
+      "src": "https://www.iss.edu.sg/"
+    },
+    "grades": {
+      "v": "Kindergarten – Grade 12 (K1–K2, G1–G12)",
+      "src": "https://www.iss.edu.sg/admissions/faq"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.iss.edu.sg/admissions/faq"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "ISS High School Diploma (HSD)"
+      ],
+      "src": [
+        "https://www.iss.edu.sg/admissions/faq",
+        "https://www.iss.edu.sg/about-us/accreditations"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "IB Results 2026: highest 41; 94.1% obtained IB Diploma; 81.3% bilingual diploma; average 32 (global 30.88)",
+      "src": "https://www.iss.edu.sg/"
+    },
+    "year_start": {
+      "v": "8월 (Semester 1 August to December)",
+      "src": "https://www.iss.edu.sg/admissions/faq"
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "English proficiency test (G1–5 non-native speakers)",
+        "English placement assessment (G6–8 non-native)",
+        "G9–12: English, Mathematics, CAT4"
+      ],
+      "src": "https://www.iss.edu.sg/admissions/overview"
+    },
+    "admission_steps": {
+      "v": [
+        "Apply online with documents (Document Checklist)",
+        "Review (usually 5–7 working days)",
+        "Placement assessment where needed",
+        "Letter of Offer by email"
+      ],
+      "src": "https://www.iss.edu.sg/admissions/apply-online"
+    },
+    "application_fee": {
+      "v": "Placement Test Fee $510 (where applicable); Enrolment Fee $3,667 (AY2026/2027, incl. 9% GST)",
+      "src": "https://www.iss.edu.sg/admissions/school-fees"
+    },
+    "eal": {
+      "v": "EAL for selective students Grade 1 to Grade 10; fee per semester G1-5 $4,150, G6-10 $6,225",
+      "src": "https://www.iss.edu.sg/admissions/school-fees"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "Above 200 students (FAQ); class of 2025 had 23 students",
+      "src": "https://www.iss.edu.sg/admissions/faq"
+    },
+    "nationalities": {
+      "v": "more than 30 countries (FAQ); 24 nationalities (University profile PDF 2026)",
+      "src": "https://www.iss.edu.sg/wp-content/uploads/2026/01/ISS-Profile-Uni-Advisor.pdf"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School",
+        "WASC (since 1986)",
+        "CIS (2011)",
+        "EARCOS"
+      ],
+      "src": "https://www.iss.edu.sg/about-us/accreditations"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "입학은 비경쟁(non-competitive) 철학 명시. IB MYP 인가 2003년 6월. 학교 규모 작음(200명대). 별도 전형료 항목 대신 Placement Test Fee 표기.",
+    "k": {
+      "name_ko": "ISS 국제학교",
+      "short": "ISS",
+      "city": "싱가포르",
+      "area": null,
+      "grades": "유치원~12학년 (K1~K2, G1~G12)",
+      "year_start": "8월 (1학기 8월~12월)",
+      "founded": 1981,
+      "system": "IB",
+      "tests": [
+        "영어 능력 시험(비원어민 1~5학년)",
+        "영어 배치 평가(비원어민 6~8학년)",
+        "영어·수학·CAT4(9~12학년)"
+      ],
+      "steps": [
+        "온라인 지원서와 서류 제출",
+        "검토(보통 영업일 5~7일)",
+        "필요 시 배치 평가",
+        "이메일로 입학 제안서 발송"
+      ],
+      "fee": "배치 시험비 S$510(해당 시), 등록비 S$3,667 (2026/2027, 9% GST 포함)",
+      "eal": "1~10학년 중 선발된 학생에게 EAL 지원이 있어요. 1~5학년 학기당 S$4,150, 6~10학년 학기당 S$6,225예요.",
+      "knote": "입학은 경쟁 없는(non-competitive) 방식이 기본 철학이에요.",
+      "cutoff": null,
+      "students": "200명 이상(FAQ)",
+      "nationalities": "30개국 이상(FAQ)",
+      "results": "2026 IB 결과: 최고 41점, 디플로마 취득 94.1%, 바이링궐 디플로마 81.3%, 평균 32점(세계 평균 30.88점).",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "국적 수가 자료별로 달라요(30개국 이상 / 24개국, 2026 대학 안내 PDF)"
+      ]
+    }
+  },
+  {
+    "q": "Overseas Family School",
+    "status": "ok",
+    "name_en": "Overseas Family School (OFS)",
+    "name_ko": "오버시즈 패밀리 스쿨",
+    "short": "OFS",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": null,
+    "website": "https://www.ofs.edu.sg",
+    "founded": {
+      "v": 1991,
+      "src": "https://www.ofs.edu.sg/"
+    },
+    "grades": {
+      "v": "Pre-K1 (2 years old) – Grade 12",
+      "src": "https://www.ofs.edu.sg/courses/curriculum"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.ofs.edu.sg/about"
+    },
+    "programmes": {
+      "v": [
+        "International Early Years Curriculum (IEYC)",
+        "International Primary Curriculum (IPC)",
+        "IB MYP",
+        "IGCSE",
+        "IB DP",
+        "OFS High School Diploma"
+      ],
+      "src": [
+        "https://www.ofs.edu.sg/courses/curriculum"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "The school recommends placement within a grade level close to the child's chronological age and the last grade attended (case by case)",
+      "src": "https://www.ofs.edu.sg/about/policies/admissions"
+    },
+    "admission_tests": {
+      "v": [
+        "No entry tests/examinations (non-selective); language test after acceptance for SPP placement"
+      ],
+      "src": "https://www.ofs.edu.sg/admissions"
+    },
+    "admission_steps": {
+      "v": [
+        "Register online",
+        "Pay non-refundable application fee ($1,000)",
+        "Waitlist if no places",
+        "Admissions open year round (fees pro-rated)"
+      ],
+      "src": "https://www.ofs.edu.sg/admissions"
+    },
+    "application_fee": {
+      "v": "$1,000 non-refundable",
+      "src": "https://www.ofs.edu.sg/admissions/fees"
+    },
+    "eal": {
+      "v": "English proficiency not required; Study Preparation Program (SPP) ESL with Levels 1–3, no additional fee",
+      "src": "https://www.ofs.edu.sg/courses/spp"
+    },
+    "language_policy": {
+      "v": "SPP Level 3 students can elect extra English support or continue mother tongue during Language period",
+      "src": "https://www.ofs.edu.sg/courses/spp"
+    },
+    "students": {
+      "v": "around 3,000 students (Elementary ~750, High School ~900)",
+      "src": "https://www.ofs.edu.sg/help/faq"
+    },
+    "nationalities": {
+      "v": "over 70 countries",
+      "src": "https://www.ofs.edu.sg/help/faq"
+    },
+    "accreditation": {
+      "v": [
+        "IB authorised",
+        "WASC (K-12)",
+        "Cambridge International registered",
+        "EduTrust (EDU-2-2072, 2024–2028)",
+        "SWDA PEI 199104269R"
+      ],
+      "src": "https://www.ofs.edu.sg/about"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "Open entry, 영어 실력 불요, 입학시험 없음. 고교에서 full IB Diploma 또는 개별 IB 과목 선택. History 시작 September 1991. 학년 시작 월·IB 결과 미확인.",
+    "k": {
+      "name_ko": "오버시즈 패밀리 스쿨",
+      "short": "OFS",
+      "city": "싱가포르",
+      "area": null,
+      "grades": "Pre-K1(만 2세)~12학년",
+      "year_start": null,
+      "founded": 1991,
+      "system": "IB",
+      "tests": [
+        "입학 시험 없음(비선별)",
+        "합격 후 언어 시험(SPP 배치용)"
+      ],
+      "steps": [
+        "온라인 등록",
+        "지원비 납부(환불 불가)",
+        "자리가 없으면 대기 명단 등록",
+        "연중 접수(학비는 일할 계산)"
+      ],
+      "fee": "지원비 $1,000(환불 불가)",
+      "eal": "영어 실력 요건이 없어요. 학습 준비 프로그램(SPP) ESL 1~3단계가 있고 추가 비용은 없어요.",
+      "knote": "영어 실력 요건이 없고 입학시험도 없는 비선별 학교예요.",
+      "cutoff": "나이와 마지막으로 다닌 학년을 바탕으로 학년을 사례별로 정해요.",
+      "students": "약 3,000명(초등 약 750명, 고등 약 900명)",
+      "nationalities": "70개국 이상",
+      "results": null,
+      "langp": "SPP 3단계 학생은 추가 영어 지원을 선택하거나 언어 시간에 모국어를 계속 공부할 수 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학년 시작 월·IB 결과 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Dover Court International School",
+    "status": "ok",
+    "name_en": "Dover Court International School (DCIS)",
+    "name_ko": "도버 코트 국제학교",
+    "short": "도버코트",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": "Dover Road (301 Dover Road)",
+    "website": "https://dovercourt.edu.sg/",
+    "founded": {
+      "v": 1972,
+      "src": "https://www.nordangliaeducation.com/dcis-singapore/faqs"
+    },
+    "grades": {
+      "v": "Early Years – Sixth Form (ages 3-18)",
+      "src": "https://dovercourt.edu.sg/"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.nordangliaeducation.com/dcis-singapore/academic-excellence"
+    },
+    "programmes": {
+      "v": [
+        "National Curriculum for England",
+        "IGCSE/GCSE",
+        "IB DP",
+        "IB courses",
+        "BTEC International Level 2 & 3 in Business",
+        "ASDAN",
+        "ICDL",
+        "LAMDA"
+      ],
+      "src": [
+        "https://www.nordangliaeducation.com/dcis-singapore/academic-excellence",
+        "https://www.nordangliaeducation.com/dcis-singapore/academic-excellence/sixth-form"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "Class of 2025: average IBDP score 36 (global 30.5); 54% of I/GCSE grades A*/A; BTEC 100% pass. 2022 average IBDP 39/45",
+      "src": "https://dovercourt.edu.sg/"
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "age-appropriate assessment"
+      ],
+      "src": "https://dovercourt.edu.sg/"
+    },
+    "admission_steps": {
+      "v": [
+        "Tour or virtual discovery meeting",
+        "Online application + supporting documents + SGD 920 fee",
+        "Age-appropriate assessment when a place becomes available",
+        "Offer"
+      ],
+      "src": "https://www.nordangliaeducation.com/dcis-singapore/admissions/entry-requirements"
+    },
+    "application_fee": {
+      "v": "SGD 920 (including GST) per child, non-refundable",
+      "src": "https://www.nordangliaeducation.com/dcis-singapore/admissions/tuition-fees"
+    },
+    "eal": {
+      "v": "EAL Year 1 to Year 8 (option to extend to Year 9); Partial EAL 1.5–2 hrs/week, Full EAL 5–6 hrs/week; from Year 9 students expected to access curriculum independently",
+      "src": "https://www.nordangliaeducation.com/dcis-singapore/academic-excellence/eal"
+    },
+    "language_policy": {
+      "v": "English, Mandarin, Spanish, French",
+      "src": "https://www.nordangliaeducation.com/dcis-singapore/academic-excellence"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "CIS",
+        "WASC",
+        "IB World School",
+        "Nord Anglia Education"
+      ],
+      "src": "https://www.nordangliaeducation.com/dcis-singapore/faqs"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "Nord Anglia Education 소속. 3개 pathway(지원 수준별, Supportive Education 포함). 형제·Nord Anglia 전학생 우선. Year 12 IB 장학 프로그램. 공식 사이트는 dovercourt.edu.sg → nordangliaeducation.com/dcis-singapore. 학년 기준일·학생 수 미확인.",
+    "k": {
+      "name_ko": "도버 코트 국제학교",
+      "short": "도버코트",
+      "city": "싱가포르",
+      "area": "도버 로드(301 Dover Road)",
+      "grades": "얼리 이어스~식스폼 (만 3~18세)",
+      "year_start": null,
+      "founded": 1972,
+      "system": "영국식",
+      "tests": [
+        "나이별 평가"
+      ],
+      "steps": [
+        "방문 또는 온라인 상담",
+        "온라인 지원·서류 제출 및 지원비 납부",
+        "자리가 나면 나이별 평가",
+        "합격 제안"
+      ],
+      "fee": "지원비 S$920(부가세 포함, 환불 불가)",
+      "eal": "1~8학년 EAL 지원이 있고 9학년까지 연장할 수 있어요. 부분 EAL은 주 1.5~2시간, 전체 EAL은 주 5~6시간이에요. 9학년부터는 독립적으로 교육과정을 따라야 해요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": "2025년 졸업반 IB 평균 36점(세계 평균 30.5점), I/GCSE A*/A 54%, BTEC 100% 합격.",
+      "langp": "영어, 중국어, 스페인어, 프랑스어 수업이 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학년 기준일·학생 수 미확인",
+        "Nord Anglia 소속 학교이며 공식 사이트는 nordangliaeducation.com/dcis-singapore 안내"
+      ]
+    }
+  },
+  {
+    "q": "GEMS World Academy Singapore",
+    "status": "ok",
+    "name_en": "XCL World Academy (XWA)",
+    "name_ko": "XCL 월드 아카데미",
+    "short": "XWA",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": "Yishun (2 Yishun Street 42)",
+    "website": "https://www.xwa.edu.sg",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Nursery (18 months) – Grade 12",
+      "src": "https://xwa.edu.sg/admissions/application-criteria"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.xwa.edu.sg/learning"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "AP courses (Grades 11–12)",
+        "WASC-accredited High School Diploma"
+      ],
+      "src": [
+        "http://xwa.edu.sg/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "IBDP 2026: average 34 points, highest 44, 79% scored 30+, 11% 40+, average subject grade 5.26, 18% bilingual diploma",
+      "src": "https://www.xwa.edu.sg/news-and-updates/xwa-ibdp-results-2026"
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "Students must be of an appropriate grade age by 1st September (e.g. 2026–2027 Grade 1: born 02.09.2019 – 01.09.2020)",
+      "src": "https://xwa.edu.sg/admissions/application-criteria"
+    },
+    "admission_tests": {
+      "v": [
+        "English proficiency assessment (Grades 1–12 if English not first language; does not affect admission decision)",
+        "CAT4 (Grades 3–12)"
+      ],
+      "src": "https://www.xwa.edu.sg/admissions/apply-online"
+    },
+    "admission_steps": {
+      "v": [
+        "Submit application via XWA Application Portal with birth certificate/passport and academic records",
+        "Pay application fee",
+        "Required assessments",
+        "Decision (mostly within 2–4 weeks)",
+        "Confirm enrolment (enrolment fee)"
+      ],
+      "src": "https://www.xwa.edu.sg/admissions/admissions-process"
+    },
+    "application_fee": {
+      "v": "SGD 288 (incl. GST, non-refundable); Enrolment Fee SGD 6,355 (valid as of 1 February 2026)",
+      "src": "https://xwa.edu.sg/admissions/school-fees"
+    },
+    "eal": {
+      "v": "EAL programme: small-group lessons + in-class assistance; Primary Years EAL Programme (Grades 1–5) for \"Entering\" level or below",
+      "src": "https://www.xwa.edu.sg/programmes/eal"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "approximately 50 nationalities, no single dominant group",
+      "src": "https://www.xwa.edu.sg/admissions/faq"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School",
+        "CIS",
+        "WASC",
+        "EduTrust",
+        "PEI 200803726H (2025–2029)"
+      ],
+      "src": "https://xwa.edu.sg/about-us/our-accreditations"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "현재 이름은 XCL World Academy. 학교 공식 사이트에 \"Formerly known as GEMS World Academy (Singapore)\" 명시. XCL World Academy 항목과 같은 학교(중복). 2025년 8월 XCL American Academy와 통합. 옛 페이지에 전형료 SGD 975로 적힌 것도 있으나 2026-02-01 기준 공식 수수료표는 SGD 288. 개교 연도 공식 페이지 미확인.",
+    "k": {
+      "name_ko": "XCL 월드 아카데미",
+      "short": "XWA",
+      "city": "싱가포르",
+      "area": "얀쉰(Yishun)",
+      "grades": "너서리(18개월)~12학년",
+      "year_start": null,
+      "founded": null,
+      "system": "IB",
+      "tests": [
+        "영어 능력 평가(영어가 모국어가 아닌 1~12학년, 합격 결정에는 영향 없음)",
+        "CAT4(3~12학년)"
+      ],
+      "steps": [
+        "지원 포털로 출생증명서·여권과 학업 기록 제출",
+        "지원비 납부",
+        "필수 평가",
+        "결정(보통 2~4주 내)",
+        "등록 확정(등록비 납부)"
+      ],
+      "fee": "지원비 SGD 288(부가세 포함, 환불 불가), 등록비 SGD 6,355(2026-02-01 기준)",
+      "eal": "소그룹 수업과 교실 내 보조 지원이 있어요. 1~5학년은 초급 단계 이하 학생을 위한 EAL 과정이 있어요.",
+      "knote": null,
+      "cutoff": "학년은 9월 1일 기준 나이로 맞춰요. 예: 2026~2027년 1학년은 2019년 9월 2일~2020년 9월 1일생이에요.",
+      "students": null,
+      "nationalities": "약 50개국(특정 국가 쏠림 없음)",
+      "results": "2026 IBDP 평균 34점, 최고 44점, 30점 이상 79%, 40점 이상 11%, 바이링궐 디플로마 18%.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "목록에 중복 등록된 항목(XWA)",
+        "옛 이름 GEMS World Academy (Singapore), 2025년 8월 XCL American Academy와 통합",
+        "옛 페이지 전형료 SGD 975 표기, 2026-02-01 기준 수수료표는 SGD 288",
+        "개교 연도 미확인"
+      ]
+    }
+  },
+  {
+    "q": "XCL World Academy",
+    "status": "ok",
+    "name_en": "XCL World Academy (XWA)",
+    "name_ko": "XCL 월드 아카데미",
+    "short": "XWA",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": "Yishun (2 Yishun Street 42)",
+    "website": "https://www.xwa.edu.sg",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Nursery (18 months) – Grade 12",
+      "src": "https://xwa.edu.sg/admissions/application-criteria"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.xwa.edu.sg/learning"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "AP courses (Grades 11–12)",
+        "WASC-accredited High School Diploma"
+      ],
+      "src": [
+        "http://xwa.edu.sg/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "IBDP 2026: average 34 points, highest 44, 79% scored 30+, 11% 40+, average subject grade 5.26, 18% bilingual diploma",
+      "src": "https://www.xwa.edu.sg/news-and-updates/xwa-ibdp-results-2026"
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "Students must be of an appropriate grade age by 1st September (e.g. 2026–2027 Grade 1: born 02.09.2019 – 01.09.2020)",
+      "src": "https://xwa.edu.sg/admissions/application-criteria"
+    },
+    "admission_tests": {
+      "v": [
+        "English proficiency assessment (Grades 1–12 if English not first language; does not affect admission decision)",
+        "CAT4 (Grades 3–12)"
+      ],
+      "src": "https://www.xwa.edu.sg/admissions/apply-online"
+    },
+    "admission_steps": {
+      "v": [
+        "Submit application via XWA Application Portal with birth certificate/passport and academic records",
+        "Pay application fee",
+        "Required assessments",
+        "Decision (mostly within 2–4 weeks)",
+        "Confirm enrolment (enrolment fee)"
+      ],
+      "src": "https://www.xwa.edu.sg/admissions/admissions-process"
+    },
+    "application_fee": {
+      "v": "SGD 288 (incl. GST, non-refundable); Enrolment Fee SGD 6,355 (valid as of 1 February 2026)",
+      "src": "https://xwa.edu.sg/admissions/school-fees"
+    },
+    "eal": {
+      "v": "EAL programme: small-group lessons + in-class assistance; Primary Years EAL Programme (Grades 1–5) for \"Entering\" level or below",
+      "src": "https://www.xwa.edu.sg/programmes/eal"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "approximately 50 nationalities, no single dominant group",
+      "src": "https://www.xwa.edu.sg/admissions/faq"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School",
+        "CIS",
+        "WASC",
+        "EduTrust",
+        "PEI 200803726H (2025–2029)"
+      ],
+      "src": "https://xwa.edu.sg/about-us/our-accreditations"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "옛 GEMS World Academy (Singapore). 2025년 8월 XCL American Academy와 통합. 옛 페이지 전형료 SGD 975 표기 있으나 2026-02-01 기준 수수료표는 SGD 288. 개교 연도 공식 페이지 미확인.",
+    "k": {
+      "name_ko": "XCL 월드 아카데미",
+      "short": "XWA",
+      "city": "싱가포르",
+      "area": "얀쉰(Yishun)",
+      "grades": "너서리(18개월)~12학년",
+      "year_start": null,
+      "founded": null,
+      "system": "IB",
+      "tests": [
+        "영어 능력 평가(영어가 모국어가 아닌 1~12학년, 합격 결정에는 영향 없음)",
+        "CAT4(3~12학년)"
+      ],
+      "steps": [
+        "지원 포털로 출생증명서·여권과 학업 기록 제출",
+        "지원비 납부",
+        "필수 평가",
+        "결정(보통 2~4주 내)",
+        "등록 확정(등록비 납부)"
+      ],
+      "fee": "지원비 SGD 288(부가세 포함, 환불 불가), 등록비 SGD 6,355(2026-02-01 기준)",
+      "eal": "소그룹 수업과 교실 내 보조 지원이 있어요. 1~5학년은 초급 단계 이하 학생을 위한 EAL 과정이 있어요.",
+      "knote": null,
+      "cutoff": "학년은 9월 1일 기준 나이로 맞춰요. 예: 2026~2027년 1학년은 2019년 9월 2일~2020년 9월 1일생이에요.",
+      "students": null,
+      "nationalities": "약 50개국(특정 국가 쏠림 없음)",
+      "results": "2026 IBDP 평균 34점, 최고 44점, 30점 이상 79%, 40점 이상 11%, 바이링궐 디플로마 18%.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "목록에 중복 등록된 항목(위 XWA와 같은 학교)",
+        "옛 이름 GEMS World Academy (Singapore), 2025년 8월 XCL American Academy와 통합",
+        "개교 연도 미확인"
+      ]
+    }
+  },
+  {
+    "q": "ACS (International) Singapore",
+    "status": "ok",
+    "name_en": "ACS (International)",
+    "name_ko": "ACS 인터내셔널 (앵글로 차이니즈 스쿨 인터내셔널)",
+    "short": "ACS 인터",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": "61 Jalan Hitam Manis",
+    "website": "https://www.acsinternational.edu.sg",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Year 1 – Year 6 (Grade 7–12): Year 1–2 ACS Intl Curriculum, Year 3–4 Cambridge IGCSE, Year 5–6 IB DP",
+      "src": "https://www.acsinternational.edu.sg/wp-content/uploads/2025/09/School-Profile-2025.pdf"
+    },
+    "system": {
+      "v": "Mixed (Singapore/IGCSE + IB)",
+      "src": "https://www.acsinternational.edu.sg/en/life-at-acs/life-at-acs-curriculum"
+    },
+    "programmes": {
+      "v": [
+        "Cambridge IGCSE",
+        "IB DP",
+        "Foundation IB",
+        "Pre-IGCSE / Pre-IB Bridging (EAL)",
+        "Cambridge O Level (mother tongue)"
+      ],
+      "src": [
+        "https://www.acsinternational.edu.sg/en/life-at-acs/life-at-acs-curriculum"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "Group 1 Language & Literature: English, Chinese",
+        "Group 1 Literature: Japanese, Korean",
+        "SL Thai",
+        "School-Supported Self-Taught Literature"
+      ],
+      "src": "https://www.acsinternational.edu.sg/wp-content/uploads/2025/09/School-Profile-2025.pdf"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "English Literature",
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Business Studies",
+        "Economics",
+        "Geography",
+        "Additional Mathematics",
+        "Music",
+        "Art",
+        "Drama",
+        "IGCSE PE",
+        "French or Spanish (3rd language)"
+      ],
+      "src": "https://www.acsinternational.edu.sg/en/enrolment-faqs"
+    },
+    "results": {
+      "v": "IBDP 2026 (November): pass rate 99.5%, average 37.5, 33.68% scored 40+, 3 perfect scores; 2024: average 39, 184 candidates, 100% pass",
+      "src": "https://www.acsinternational.edu.sg/wp-content/uploads/2026/12/IBDP-2026-Results-Website.pdf"
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "Admission in accordance with MOE age limit; up to 1 year over the normal age for each level",
+      "src": "https://www.acsinternational.edu.sg/en/admissions-process"
+    },
+    "admission_tests": {
+      "v": [
+        "School Entrance Assessment: English, Mathematics (+Science for Year 3/Year 5)",
+        "Oral short interview",
+        "PSLE/O Level/IGCSE results route (no written test, interview only)"
+      ],
+      "src": "https://www.acsinternational.edu.sg/en/admissions-requirements"
+    },
+    "admission_steps": {
+      "v": [
+        "Online application via acs.openapply.com with birth certificate, passport, transcripts (last 3 years), results slips",
+        "Entrance test (every Monday 9:30am–2:30pm)",
+        "Oral interview with senior staff same day"
+      ],
+      "src": "https://www.acsinternational.edu.sg/en/admissions-process"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "One-year EAL Bridging programme (Years 1, 2, 4: Bridging 1B / Pre-IGCSE / Pre-IB) before joining mainstream",
+      "src": "https://www.acsinternational.edu.sg/en/life-at-acs/life-at-acs-curriculum"
+    },
+    "language_policy": {
+      "v": "All students take a second language - most take their mother tongue",
+      "src": "https://www.acsinternational.edu.sg/wp-content/uploads/2025/09/School-Profile-2025.pdf"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "50% Singaporean, remainder from 27 countries (School Profile 2025); also \"more than 28 countries\"",
+      "src": "https://www.acsinternational.edu.sg/wp-content/uploads/2025/09/School-Profile-2025.pdf"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School (IBO centre 3071)",
+        "CEEB 687199"
+      ],
+      "src": "https://www.acsinternational.edu.sg/wp-content/uploads/2025/09/School-Profile-2025.pdf"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.acsinternational.edu.sg/en/boarding"
+    },
+    "korean_note": {
+      "v": "IB Group 1에 Korean Literature 개설(School Profile 2025). 부모 없이 싱가포르 거주하는 신입 국제학생은 최소 1년 Oldham Hall 또는 ACS (Independent) Boarding School 기숙 의무(2018년부터).",
+      "src": "https://www.acsinternational.edu.sg/en/boarding"
+    },
+    "notes": "싱가포르 내국인·외국인 모두 받는 3개 국제학교 중 하나(내국인 50%). 국적이 입학 기준 중 하나. Year 1 입학은 PSLE AL 20 이내, Year 5 IBDP는 O Level L1R5 18 이내 또는 IGCSE 3A/8+3B/7 이상. IB 시험 11월(학년 시작 월 공식 확인 못함). 전형료 미확인.",
+    "k": {
+      "name_ko": "ACS 인터내셔널",
+      "short": "ACS 인터",
+      "city": "싱가포르",
+      "area": "잘란 히탐 마니스 61",
+      "grades": "1~6학년",
+      "year_start": null,
+      "founded": null,
+      "system": "복합(싱가포르·IGCSE + IB)",
+      "tests": [
+        "입학 평가(영어·수학, 3·5학년은 과학 추가)",
+        "짧은 구두 면접",
+        "PSLE/O Level/IGCSE 결과 경로(필기 없이 면접만)"
+      ],
+      "steps": [
+        "acs.openapply.com 온라인 지원(출생증명서·여권·최근 3년 성적표·결과 용지)",
+        "입학 평가(매주 월요일 9:30~14:30)",
+        "같은 날 고위 교직원과 구두 면접"
+      ],
+      "fee": null,
+      "eal": "1·2·4학년은 1년짜리 EAL 브리징 과정(Bridging 1B, Pre-IGCSE, Pre-IB)을 거친 뒤 정규 반에 들어가요.",
+      "knote": "싱가포르 내국인과 외국인을 모두 받고, 내국인 비율은 50%예요. 부모 없이 혼자 거주하는 신입 국제학생은 최소 1년 기숙해야 해요(2018년부터).",
+      "cutoff": "MOE 연령 기준을 따르고, 각 학년에서 정상 연령보다 최대 1년까지 높을 수 있어요.",
+      "students": null,
+      "nationalities": "학생의 50%가 싱가포르인이고 나머지는 27개국 출신(2025 학교 프로필). 28개국 이상이라는 표기도 있어요.",
+      "results": "IBDP 2026(11월): 합격률 99.5%, 평균 37.5점, 40점 이상 33.68%, 만점 3명.",
+      "langp": "모든 학생이 제2언어를 배우며, 대부분 모국어를 선택해요. Korean Literature도 IB Group 1에 개설돼 있어요(2025 학교 프로필).",
+      "dp": [
+        "English A Language and Literature",
+        "Chinese A Language and Literature",
+        "Japanese A Literature",
+        "Korean A Literature",
+        "Thai (SL)",
+        "School-Supported Self-Taught Literature"
+      ],
+      "ap": [],
+      "uk": [
+        "English Literature",
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Business Studies",
+        "Economics",
+        "Geography",
+        "Additional Mathematics",
+        "Music",
+        "Art",
+        "Drama",
+        "Physical Education",
+        "French",
+        "Spanish"
+      ],
+      "flags": [
+        "학년 표기가 원문상 불명확(Year 1~6, Grade 7~12)",
+        "학년 시작 월·개교 연도 미확인",
+        "전형료 미확인"
+      ]
+    }
+  },
+  {
+    "q": "St. Joseph's Institution International",
+    "status": "ok",
+    "name_en": "St. Joseph's Institution International (SJI International)",
+    "name_ko": "세인트조셉 인스티튜션 인터내셔널",
+    "short": "SJII",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": "Thomson",
+    "website": "https://www.sji-international.com.sg",
+    "founded": {
+      "v": 2007,
+      "src": "https://www.sji-international.com.sg/uploaded/pdf/HS-Prospectus-2027.pdf"
+    },
+    "grades": {
+      "v": "Elementary Kindergarten 1-2 & Grades 1-6 (ages 4-12); High School Grades 7-12 (ages 12-18)",
+      "src": "https://www.sji-international.com.sg/admissions/faq?post_category_id=101"
+    },
+    "system": {
+      "v": "Mixed (IPC + Singapore maths in Elementary; IGCSE + IB DP in High School)",
+      "src": "https://www.sji-international.com.sg/admissions/faq?post_category_id=101"
+    },
+    "programmes": {
+      "v": [
+        "International Primary Curriculum (IPC)",
+        "IGCSE (Grades 9–10)",
+        "Grade 10 Foundation Course",
+        "IB DP",
+        "SJI International High School Diploma (WASC-accredited)"
+      ],
+      "src": [
+        "https://www.sji-international.com.sg/learning/high-school-learning-experience",
+        "https://www.sji-international.com.sg/admissions/high-school"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "IB 2026: 236 full diplomas, 100% pass, average 38.5, 49% 40+, 30% 42+, highest 45. IGCSE 2025: 39.6% A*/9, 70.1% A*–A/7–9",
+      "src": "https://www.sji-international.com.sg/learning/high-school-learning-experience"
+    },
+    "year_start": {
+      "v": "1월 (High School academic year begins in January)",
+      "src": "https://www.sji-international.com.sg/admissions"
+    },
+    "age_cutoff": {
+      "v": "By year of birth: e.g. Grade 7 in 2027 → born 2014 (permissible one year earlier or later) and completed Grade 6/Year 7/Primary 6 by December 2026",
+      "src": "https://www.sji-international.com.sg/admissions/high-school"
+    },
+    "admission_tests": {
+      "v": [
+        "standardised English assessments at admission (use of English, reading/listening comprehension, vocabulary)"
+      ],
+      "src": "https://www.sji-international.com.sg/academics/high-school-curriculum/languages"
+    },
+    "admission_steps": {
+      "v": [
+        "High School: annual cycle opening ~10 months before January start; entry points Grade 7, 8, 9 (IGCSE), 10 Foundation Course, 11 (IBDP)",
+        "Elementary: applications year-round (up to 2 years before start), subject to places",
+        "Pay application fee by credit card on submission"
+      ],
+      "src": "https://www.sji-international.com.sg/admissions/high-school"
+    },
+    "application_fee": {
+      "v": "Elementary $1,635.00; High School Grade 7 $2,725.00, Grade 8-12 $1,635.00 (non-refundable, incl. 9% GST); Elementary Enrolment fee $3,815.00",
+      "src": "https://www.sji-international.com.sg/admissions/tuition-and-fees?sa=X"
+    },
+    "eal": {
+      "v": "Parent-funded EAL Programme and English Language Acquisition (ELA) Programme in High School; minimum one year; Grade 9 and Grade 11 EAL entrants stay 2 years",
+      "src": "https://www.sji-international.com.sg/academics/high-school-curriculum/languages"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": ">2100 students (homepage); High School 1,300; Elementary 848 (May 2026)",
+      "src": "https://www.sji-international.com.sg/"
+    },
+    "nationalities": {
+      "v": ">40 nationalities; Elementary 37 (May 2026)",
+      "src": "https://www.sji-international.com.sg/"
+    },
+    "accreditation": {
+      "v": [
+        "WASC (High School Diploma)",
+        "IB World School"
+      ],
+      "src": "https://www.sji-international.com.sg/learning/high-school-learning-experience"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "라살 가톨릭 학교. High School은 싱가포르인과 외국인 모두 받는 3개 local international school 중 하나. Elementary는 외국인(expatriate)만. Elementary 학년 시작 월은 페이지에서 따로 확인 못함.",
+    "k": {
+      "name_ko": "세인트조셉 인스티튜션 인터내셔널",
+      "short": "SJII",
+      "city": "싱가포르",
+      "area": "톰슨",
+      "grades": "유치원 1~2 및 1~6학년(만 4~12세), 고등부 7~12학년(만 12~18세)",
+      "year_start": "1월 (고등부 기준)",
+      "founded": 2007,
+      "system": "복합(IPC + 싱가포르 수학 / IGCSE + IB DP)",
+      "tests": [
+        "입학 시 표준 영어 평가(사용, 읽기·듣기 이해, 어휘)"
+      ],
+      "steps": [
+        "고등부는 연 1회 모집하고 1월 학기 시작 약 10개월 전에 접수 시작",
+        "고등부 입학 지점은 7·8·9(IGCSE)·10(기초 과정)·11(IBDP)학년",
+        "초등부는 연중 접수하며 자리가 있을 때 입학",
+        "지원비를 제출 시 신용카드로 납부"
+      ],
+      "fee": "초등 $1,635, 고등 7학년 $2,725, 8~12학년 $1,635(환불 불가, 9% GST 포함), 초등 입학금 $3,815",
+      "eal": "부모 부담 EAL 프로그램과 고등부 영어 습득(ELA) 프로그램이 있어요. 최소 1년이고, 9·11학년 EAL 입학생은 2년 머물러요.",
+      "knote": "고등부는 싱가포르인과 외국인을 모두 받고, 초등부는 외국인(expatriate) 학생만 받아요.",
+      "cutoff": "출생 연도 기준이에요. 예: 2027년 7학년은 2014년생이 기본이며 1년 앞뒤 차이가 허용돼요.",
+      "students": "2,100명 이상(홈페이지): 고등부 1,300명, 초등부 848명(2026년 5월)",
+      "nationalities": "40개국 이상(초등부 37개국, 2026년 5월)",
+      "results": "2026 IB: 완전 디플로마 236명, 취득률 100%, 평균 38.5점, 40점 이상 49%, 42점 이상 30%, 최고 45점. 2025 IGCSE: A*/9 39.6%, A*~A/7~9 70.1%.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "초등부 학년 시작 월 미확인"
+      ]
+    }
+  },
+  {
+    "q": "One World International School Singapore",
+    "status": "ok",
+    "name_en": "One World International School (OWIS) Singapore",
+    "name_ko": "원 월드 국제학교 싱가포르",
+    "short": "OWIS",
+    "country": "싱가포르",
+    "city": "싱가포르",
+    "area": "Nanyang (Jurong) / Digital Campus Punggol / Newton",
+    "website": "https://owis.org/sg",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Early Childhood (from age 3) – Grade 12",
+      "src": "https://owis.org/sg/learning-and-curricula/ib-pyp"
+    },
+    "system": {
+      "v": "Mixed (IB + Cambridge)",
+      "src": "https://owis.org/sg"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "Modified Cambridge Curriculum (Grades 6–8)",
+        "Cambridge IGCSE (Grades 9–10)",
+        "IB DP",
+        "Cambridge International A Levels (Digital Campus only)"
+      ],
+      "src": [
+        "https://owis.org/sg",
+        "https://owis.org/sg/about/awards-accreditations"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "53% of students scored 35 points or above in the 2026 IBDP",
+      "src": "https://owis.org/sg"
+    },
+    "year_start": {
+      "v": "8월 (academic year begins in August and ends in late June)",
+      "src": "https://owis.org/sg/admissions"
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "English assessment / PTE scores for EAL placement"
+      ],
+      "src": "https://owis.org/sg/wp-content/uploads/2026/12/OWIS_SG_AdmissionsGuide_2026_Booklet_A4_compressed.pdf"
+    },
+    "admission_steps": {
+      "v": [
+        "Online application form",
+        "Application fee per child (non-refundable, upfront)",
+        "Soft copies of school reports for current and previous year"
+      ],
+      "src": "https://owis.org/sg/wp-content/uploads/2026/12/OWIS_SG_AdmissionsGuide_2026_Booklet_A4_compressed.pdf"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "Additional English Language Support (Grades 1–8), Enhanced English Language Support (Grades 4–8), Academic English Prep Programme (AEPP, six-month full-time, Grades 6–8)",
+      "src": "https://owis.org/sg/learning-and-curricula/additional-programmes/eal"
+    },
+    "language_policy": {
+      "v": "Japanese Language and Mandarin listed in IB PYP registered modules",
+      "src": "https://owis.org/sg/wp-content/uploads/2026/12/AY2026_27-SWDA-Registered-courses-modules-OWIS-v4-OWIS-Courses-Offered-1.pdf"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "70+ nationalities",
+      "src": "https://owis.org/sg"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School (PYP, DP) - Nanyang and Digital Campus",
+        "Cambridge International School"
+      ],
+      "src": "https://owis.org/sg/about/awards-accreditations"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "캠퍼스 3곳(Nanyang, Digital Campus Punggol, Newton - Newton은 IB 후보 추진 중). A Level은 Digital Campus만, Nanyang은 IBDP. 연중 입학. 전형료 금액·개교 연도·학년 기준일 미확인.",
+    "k": {
+      "name_ko": "원 월드 국제학교 싱가포르",
+      "short": "OWIS",
+      "city": "싱가포르",
+      "area": "난양(주롱), 디지털 캠퍼스(푼골), 뉴턴",
+      "grades": "유아기(만 3세)~12학년",
+      "year_start": "8월 (8월 시작, 6월 말 종료)",
+      "founded": null,
+      "system": "복합(IB + 케임브리지)",
+      "tests": [
+        "영어 평가 또는 PTE 점수(EAL 배치용)"
+      ],
+      "steps": [
+        "온라인 지원서 작성",
+        "지원비 납부(환불 불가, 선불)",
+        "현재·이전 학년 학교 성적표 사본 제출"
+      ],
+      "fee": null,
+      "eal": "1~8학년 추가 영어 지원, 4~8학년 강화 영어 지원, 6~8학년 6개월 풀타임 학술 영어 준비 과정(AEPP)이 있어요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": "70개국 이상",
+      "results": "2026 IBDP: 학생의 53%가 35점 이상을 받았어요.",
+      "langp": "IB PYP 등록 과목에 일본어와 중국어(만다린)가 포함돼 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "A Level은 디지털 캠퍼스만 개설, 난양 캠퍼스는 IBDP",
+        "지원비 금액·개교 연도·학년 기준일 미확인"
+      ]
+    }
+  }
+]

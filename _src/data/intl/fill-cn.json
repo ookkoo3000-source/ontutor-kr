@@ -1,0 +1,754 @@
+[
+ {
+  "q": "Dulwich College Shanghai Pudong",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENGLISH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "THEATRE",
+    "HISTORY",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "JAPANES A LIT",
+    "CHINESE B",
+    "CHINESE A LAL",
+    "TURKISH A LIT"
+   ],
+   "src": "https://www.ibo.org/school/003057/"
+  },
+  "founded": {
+   "v": 2003,
+   "src": "https://shanghai-pudong.dulwich.org/our-college/school-heritage"
+  }
+ },
+ {
+  "q": "Dulwich College Shanghai Puxi",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "CHEMISTRY",
+    "THEATRE",
+    "HISTORY",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "CHINESE B",
+    "CHINESE A LAL"
+   ],
+   "src": "https://www.ibo.org/school/060390/"
+  },
+  "founded": {
+   "v": 2016,
+   "src": "https://assets.dulwich.org/dulwich/blocks/97938/p/1/download-select/2526-dcspx-school-profile-1.pdf"
+  }
+ },
+ {
+  "q": "British International School Shanghai Puxi",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH A LIT",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "THEATRE",
+    "HISTORY",
+    "SPANISH A LAL",
+    "GERMAN B",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "CHINESE B",
+    "GERMAN A LIT",
+    "CHINESE A LAL",
+    "PORTUGU A LIT",
+    "DUTCH A LAL",
+    "KOREAN A LAL"
+   ],
+   "src": "https://www.ibo.org/school/003359/"
+  }
+ },
+ {
+  "q": "Wellington College International Shanghai",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "MANDARIN AB.",
+    "ARABIC B",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "ITALIAN B",
+    "GERMAN B",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "CHINESE B",
+    "CHINESE A LAL"
+   ],
+   "src": "https://www.ibo.org/school/050582/"
+  }
+ },
+ {
+  "q": "Dulwich College Beijing",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "GLOB. POL",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "CHINESE B",
+    "CHINESE A LAL"
+   ],
+   "src": "https://www.ibo.org/school/003434/"
+  }
+ },
+ {
+  "q": "Yew Chung International School of Beijing",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "HISTORY",
+    "PHILOSOPHY",
+    "KOREAN A LIT",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "JAPANES A LIT",
+    "CHINESE B",
+    "CHINESE A LAL"
+   ],
+   "src": "https://www.ibo.org/school/002761/"
+  },
+  "founded": {
+   "v": 1995,
+   "src": "https://www.ycis-bj.com/en/about-ycis/overview"
+  }
+ },
+ {
+  "q": "Keystone Academy Beijing",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "ENGLISH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "PHILOSOPHY",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "CHINESE B",
+    "CHINESE A LIT",
+    "CHINESE A LAL"
+   ],
+   "src": "https://www.ibo.org/school/050427/"
+  },
+  "founded": {
+   "v": 2014,
+   "src": "https://www.keystoneacademy.cn/en/about-keystone"
+  }
+ },
+ {
+  "q": "Qingdao Amerasia International School",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "FILM",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "ENGLISH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "DESIGN TECH.",
+    "GERMAN B",
+    "THEORY KNOWL.",
+    "ITALIAN AB.",
+    "CHINESE B",
+    "CHINESE A LIT",
+    "DUTCH B",
+    "KOREAN A LAL",
+    "DIGITAL SOC."
+   ],
+   "src": "https://www.ibo.org/school/049419/"
+  },
+  "founded": {
+   "v": 2011,
+   "src": "https://www.qingdaoamerasia.org/"
+  },
+  "grades": {
+   "v": "Ages 18 months – 18 years",
+   "src": "https://www.qingdaoamerasia.org/about"
+  }
+ },
+ {
+  "q": "Suzhou Singapore International School",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "GERMAN A LAL",
+    "FRENCH AB.",
+    "MANDARIN AB.",
+    "FRENCH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "CHINESE B",
+    "CHINESE A LAL",
+    "JAPANES A LAL",
+    "KOREAN A LAL"
+   ],
+   "src": "https://www.ibo.org/school/001459/"
+  },
+  "founded": {
+   "v": 1996,
+   "src": "https://www.suzhousinternationalschool.com/uploaded/file/Academic_profile_2025.pdf"
+  },
+  "grades": {
+   "v": "Early Years (ages 2–6), Elementary Grades 1–5 (PYP), Secondary Grades 6–10 (MYP), DP",
+   "src": "https://www.suzhousinternationalschool.com/"
+  }
+ },
+ {
+  "q": "Dulwich College Suzhou",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "THEATRE",
+    "HISTORY",
+    "KOREAN A LIT",
+    "GERMAN B",
+    "THEORY KNOWL.",
+    "CHINESE B",
+    "CHINESE A LAL",
+    "REF PROJECT"
+   ],
+   "src": "https://www.ibo.org/school/006455/"
+  },
+  "founded": {
+   "v": 2007,
+   "src": "https://suzhou.dulwich.org/admissions/admissions-overview"
+  },
+  "grades": {
+   "v": "Ages 2 – 18",
+   "src": "https://suzhou.dulwich.org/admissions/admissions-overview"
+  }
+ },
+ {
+  "q": "International School of Beijing",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "KOREAN A LIT",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "CHINESE B",
+    "GERMAN A LIT",
+    "CHINESE A LAL",
+    "POLISH A LIT"
+   ],
+   "src": "https://www.ibo.org/school/000615/"
+  },
+  "programmes": {
+   "v": [
+    "IB DP",
+    "AP",
+    "ISB High School Diploma (Pathways Program)"
+   ],
+   "src": [
+    "https://www.ibo.org/school/000615/",
+    "https://resources.finalsite.net/images/v1693461892/isbeijing/gkbppqxoos7y4hwkxdcj/China-InternationalSchoolofBeijing-TeamEvalReport2023.pdf",
+    "https://www.isb.cn/learn/highschool"
+   ]
+  },
+  "grades": {
+   "v": "EY2–G12",
+   "src": "https://resources.finalsite.net/images/v1700012065/isbeijing/pj8ql4ipezdlehlpqj7z/School_Profile.pdf"
+  },
+  "founded": {
+   "v": 1980,
+   "src": "https://resources.finalsite.net/images/v1700012065/isbeijing/pj8ql4ipezdlehlpqj7z/School_Profile.pdf"
+  }
+ },
+ {
+  "q": "Western Academy of Beijing",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH A LIT",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "MANDARIN AB.",
+    "GLOB. POL",
+    "SPANISH B",
+    "FRENCH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "KOREAN A LIT",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "JAPANES A LIT",
+    "ITALIAN A LIT",
+    "CHINESE B",
+    "CHINESE A LIT",
+    "GERMAN A LIT",
+    "HEBREW A LIT",
+    "DUTCH A LIT",
+    "CHINESE A LAL",
+    "DANISH A LIT"
+   ],
+   "src": "https://www.ibo.org/school/002162/"
+  },
+  "programmes": {
+   "v": [
+    "IB PYP",
+    "IB MYP",
+    "IB DP",
+    "WAB High School Diploma"
+   ],
+   "src": [
+    "https://www.ibo.org/school/002162/",
+    "https://learn.wab.edu/curriculum",
+    "https://www.wab-edu.cn/uploaded/2025-26/Website_things/WABHS_Profile_2025-2026.pdf"
+   ]
+  },
+  "grades": {
+   "v": "Early Years – Grade 12 (PYP EY–G5, MYP G6–10, DP G11–12)",
+   "src": "https://learn.wab.edu/curriculum"
+  },
+  "founded": {
+   "v": 1994,
+   "src": "https://www.wab-edu.cn/uploaded/2025-26/Website_things/WABHS_Profile_2025-2026.pdf"
+  }
+ },
+ {
+  "q": "British School of Beijing Shunyi",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "ARABIC A LIT",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "GERMAN A LAL",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "ENGLISH B",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "DESIGN TECH.",
+    "HISTORY",
+    "THEORY KNOWL.",
+    "GEOGRAPHY",
+    "JAPANES A LIT",
+    "MACEDON A LIT",
+    "ITALIAN A LIT",
+    "CHINESE B",
+    "CHINESE A LAL",
+    "KOREAN A LAL",
+    "FILIPIN A LIT",
+    "KISWAHI A LIT"
+   ],
+   "src": "https://www.ibo.org/school/006636/"
+  },
+  "programmes": {
+   "v": [
+    "English National Curriculum",
+    "German curriculum (Deutsche Grundschule Peking stream, primary)",
+    "IGCSE",
+    "IB DP",
+    "A Level"
+   ],
+   "src": [
+    "https://www.nordangliaeducation.com/bsb-shunyi/academic-excellence",
+    "https://www.nordangliaeducation.com/bsb-shunyi/faqs",
+    "https://www.ibo.org/school/006636/"
+   ]
+  },
+  "grades": {
+   "v": "Ages 18 months – 18 years (Primary, KS3 Years 7–9, IGCSE Years 10–11, IB DP/A Level Years 12–13)",
+   "src": "https://www.nordangliaeducation.com/bsb-shunyi/admissions/entry-requirements"
+  },
+  "founded": {
+   "v": 2009,
+   "src": "https://www.nordangliaeducation.com/bsb-shunyi/faqs"
+  },
+  "igcse_alevel_subjects": {
+   "v": [
+    "IGCSE compulsory: English",
+    "Mathematics",
+    "Biology",
+    "Chemistry",
+    "Physics",
+    "Global Perspectives"
+   ],
+   "src": "https://www.nordangliaeducation.com/bsb-shunyi/academic-excellence/igcse"
+  }
+ },
+ {
+  "q": "Dalian American International School",
+  "programmes": {
+   "v": [
+    "American curriculum (High School Diploma)",
+    "AP",
+    "Cambridge International A Level",
+    "Syracuse University dual enrollment (SUPA)"
+   ],
+   "src": [
+    "https://www.daischina.org/academic-excellence",
+    "https://www.daischina.org/academic-excellence/curricula-guide/high-school-curriculum",
+    "https://www.daischina.org/news/2026/02/05/a-levels"
+   ]
+  },
+  "founded": {
+   "v": 2006,
+   "src": "https://www.daischina.org/about-us"
+  },
+  "ap_courses": {
+   "v": [
+    "AP Calculus AB",
+    "AP Calculus BC",
+    "AP Statistics",
+    "AP Pre-Calculus",
+    "AP Computer Science Principles",
+    "AP Computer Science A",
+    "AP Biology",
+    "AP Chemistry",
+    "AP Physics C – Electricity & Magnetism",
+    "AP Physics C - Mechanics",
+    "AP Physics 1",
+    "AP Physics 2",
+    "AP Human Geography",
+    "AP World History",
+    "AP US History",
+    "AP Macro-Economics",
+    "AP Micro-Economics",
+    "AP Psychology",
+    "AP Business and Personal Finance",
+    "AP English Language",
+    "AP English Literature",
+    "AP Music Theory",
+    "AP Studio Art 2D",
+    "AP Chinese Language and Culture"
+   ],
+   "src": "http://www.daischina.org/-/media/dais-dalian/academics/curricula/dais-catalog-new.pdf?rev=da78e72ccaf74f8481218dcc9ba19ce2"
+  },
+  "igcse_alevel_subjects": {
+   "v": [
+    "A Level Mathematics",
+    "A Level Further Mathematics",
+    "A Level Physics",
+    "A Level Economics",
+    "A Level Business",
+    "A Level Chinese"
+   ],
+   "src": "https://www.daischina.org/academic-excellence/curricula-guide/high-school-curriculum"
+  }
+ },
+ {
+  "q": "Shanghai Community International School",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "MANDARIN AB.",
+    "GLOB. POL",
+    "SPANISH B",
+    "FRENCH B",
+    "ENGLISH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "DESIGN TECH.",
+    "THEATRE",
+    "KOREAN A LIT",
+    "THEORY KNOWL.",
+    "JAPANES A LIT",
+    "FRENCH A LIT",
+    "CHINESE B",
+    "CHINESE A LIT",
+    "INDONES A LIT",
+    "SWEDISH A LIT",
+    "FINNISH A LIT"
+   ],
+   "src": "https://www.ibo.org/school/003565/"
+  }
+ },
+ {
+  "q": "Shanghai American School",
+  "founded": {
+   "v": 1912,
+   "src": "https://www.saschina.org/sites/default/files/2026-10/SAS_Pudong_College_Profile_2627.pdf"
+  },
+  "ap_courses": {
+   "v": [
+    "AP English Language & Composition",
+    "AP English Literature & Composition",
+    "AP Economics",
+    "AP Human Geography",
+    "AP Psychology",
+    "AP Seminar",
+    "AP US Government and Politics",
+    "AP US History",
+    "AP World History",
+    "AP Calculus AB",
+    "AP Calculus BC",
+    "AP Statistics",
+    "AP Biology",
+    "AP Chemistry",
+    "AP Environmental Science",
+    "AP Physics C: Electricity & Magnetism",
+    "AP Physics C: Mechanics",
+    "AP Research",
+    "AP Computer Science A"
+   ],
+   "src": "https://www.saschina.org/sites/default/files/2026-10/SAS_Pudong_College_Profile_2627.pdf"
+  }
+ },
+ {
+  "q": "Concordia International School Shanghai",
+  "founded": {
+   "v": 1998,
+   "src": "https://www.concordiashanghai.org/about"
+  },
+  "ap_courses": {
+   "v": [
+    "AP Language and Composition",
+    "AP Literature and Composition",
+    "AP Spanish Language and Culture",
+    "AP Chinese Language and Culture",
+    "AP Music Theory",
+    "AP Art and Design"
+   ],
+   "src": "https://doc.concordiashanghai.cn/ciss-website/prod/Public/ACADEMICS/HS/High%20School%20Course%20Guide%20%E2%80%93%202026-2027%20Final.pdf"
+  }
+ },
+ {
+  "q": "Tianjin International School",
+  "founded": {
+   "v": 1986,
+   "src": "https://tis-web-assets.oss-cn-hangzhou.aliyuncs.com/tianjin-hsp-2025-26-(final).pdf"
+  },
+  "grades": {
+   "v": "Pre K – Grade 12",
+   "src": "http://www.tiseagles.com/"
+  }
+ }
+]

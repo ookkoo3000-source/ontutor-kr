@@ -1,0 +1,2845 @@
+[
+  {
+    "q": "International School Manila",
+    "status": "ok",
+    "name_en": "International School Manila",
+    "name_ko": "마닐라 국제학교",
+    "short": "ISM",
+    "country": "필리핀",
+    "city": "마닐라(타기그)",
+    "area": "보니파시오 글로벌시티(BGC)",
+    "website": "https://www.ismanila.org/",
+    "founded": {
+      "v": 1920,
+      "src": "https://www.ismanila.org/about-us/history"
+    },
+    "grades": {
+      "v": "Preschool to Grade 12",
+      "src": "https://www.ismanila.org/about-us/accreditation"
+    },
+    "system": {
+      "v": "Mixed (American-style school with IB Diploma and limited AP)",
+      "src": "https://www.ismanila.org/high-school/academic-program"
+    },
+    "programmes": {
+      "v": [
+        "IB DP",
+        "AP"
+      ],
+      "src": [
+        "https://www.ismanila.org/high-school/academic-program"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (The first semester at ISM generally starts in the first or second week in August and ends mid-December; the second semester begins in the second week in January and ends in the first week in June.)",
+      "src": "https://www.ismanila.org/admissions/admissions-process"
+    },
+    "age_cutoff": {
+      "v": "The age cut-off date is September 1st as per our Age Placement Policy. High School students should graduate no later than the age of 20.",
+      "src": "https://www.ismanila.org/admissions/admissions-process"
+    },
+    "admission_tests": {
+      "v": [
+        "entrance tests on site (English language skills and Mathematics)",
+        "foreign/modern language test for older candidates (French, Japanese, Spanish, Mandarin) if studied",
+        "interview with School Counselor (students and parents)"
+      ],
+      "src": "https://www.ismanila.org/admissions/admissions-process"
+    },
+    "admission_steps": {
+      "v": [
+        "Review Admissions Guidelines",
+        "PowerSchool Registration",
+        "Online Application Requirements",
+        "Confirmation of a Seat",
+        "Enrollment Process",
+        "Testing",
+        "Interview",
+        "성적표/Transcript: previous two to three years plus current year (Grade 12 entry: TOR for three previous years)",
+        "Teacher recommendations (Grades 7-8: Math+English; Grades 9-12: Math, English, Modern Language)"
+      ],
+      "src": "https://www.ismanila.org/admissions/application-file-forms-requirements"
+    },
+    "application_fee": {
+      "v": "USD $700/child, non-refundable processing fee valid for two academic years",
+      "src": "https://www.ismanila.org/admissions/application-file-forms-requirements"
+    },
+    "eal": {
+      "v": "The EAL program serves students from Grades 1-10 who require additional language support; EAP classes in Middle School and High School. Students are expected to meet ISM admission and minimum language competency requirements for their grade level.",
+      "src": "https://www.ismanila.org/learning-at-ism/english-as-an-additional-language"
+    },
+    "language_policy": null,
+    "students": {
+      "v": "over 2,200 students (history page, as of 100th anniversary context; year not stated)",
+      "src": "https://www.ismanila.org/about-us/history"
+    },
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "ACS WASC",
+        "IB"
+      ],
+      "src": "https://www.ismanila.org/about-us/accreditation"
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://www.ismanila.org/about-us/accreditation"
+    },
+    "korean_note": {
+      "v": "Admissions Priority Policy: primary mission is to educate expatriate students temporarily residing in the Philippines; students must reside with their parent(s) in the Philippines.",
+      "src": "https://www.ismanila.org/admissions/admissions-process"
+    },
+    "notes": "boarding=false 근거는 \"non-profit day school\" 문구. 첫 IB 도입 1976년(history). DP 과목표·AP 과목 목록은 HS Course Offerings 문서(링크 미확인)에 있어 null. 국적 수 미공개 확인 못 함.",
+    "k": {
+      "name_ko": "마닐라 국제학교",
+      "short": "ISM",
+      "city": "마닐라(타기그)",
+      "area": "보니파시오 글로벌시티(BGC)",
+      "grades": "Preschool~Grade 12",
+      "year_start": "8월",
+      "founded": 1920,
+      "system": "복합",
+      "tests": [
+        "영어 평가",
+        "수학 평가",
+        "외국어 시험(고학년 지원자)",
+        "면접"
+      ],
+      "steps": [
+        "입학 안내 확인",
+        "PowerSchool 등록",
+        "온라인 지원서 제출",
+        "좌석 확보",
+        "입학 평가",
+        "면접",
+        "성적표 제출",
+        "교사 추천서 제출"
+      ],
+      "fee": "USD $700/child",
+      "eal": "1~10학년 대상 추가 언어 지원(EAL)이 있고, 중·고등부에는 EAP 수업이 있어요.",
+      "knote": "입학 우선순위는 필리핀에 일시 거주하는 외국인 주재원 자녀예요. 학생은 필리핀에서 부모와 함께 살아야 해요.",
+      "cutoff": "나이 기준일은 9월 1일이에요. 고등부 학생은 20세 이전에 졸업해야 해요.",
+      "students": "2,200명 이상(기준연도 미표기)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Brent International School Manila",
+    "status": "ok",
+    "name_en": "Brent International School Manila",
+    "name_ko": "브렌트 국제학교 마닐라",
+    "short": "Brent",
+    "country": "필리핀",
+    "city": "비냔(라구나)",
+    "area": "마닐라 남부 Brentville Subdivision",
+    "website": "https://brent.edu.ph/",
+    "founded": {
+      "v": 1984,
+      "src": "https://brent.edu.ph/about/history/"
+    },
+    "grades": {
+      "v": "Nursery to Grade 12",
+      "src": "https://brent.edu.ph/"
+    },
+    "system": {
+      "v": "IB (college preparatory, IB Diploma)",
+      "src": "https://brent.edu.ph/academics/international-baccalaureate/"
+    },
+    "programmes": {
+      "v": [
+        "IB DP"
+      ],
+      "src": [
+        "https://brent.edu.ph/academics/international-baccalaureate/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (Classes begin each August)",
+      "src": "https://brent.edu.ph/admissions/application-process/"
+    },
+    "age_cutoff": {
+      "v": "Nursery: turn age 3 by October 1; Pre-Kindergarten: turn age 4 by October 1; Kindergarten: turn age 5 by October 1",
+      "src": "https://brent.edu.ph/admissions/application-process/"
+    },
+    "admission_tests": {
+      "v": [
+        "on-campus entrance tests",
+        "interview",
+        "English language proficiency"
+      ],
+      "src": "https://brent.edu.ph/admissions/admissions-criteria/"
+    },
+    "admission_steps": {
+      "v": [
+        "Application with academic records/report cards, birth certificate, immunization record, photo, passport bio page",
+        "Confidential Evaluation forms from current school",
+        "Application Fee per child",
+        "On-campus tests and interviews",
+        "Admissions Committee decision",
+        "Seat Reservation Fee / Wait Pool Fee / Tuition within five business days"
+      ],
+      "src": "https://brent.edu.ph/admissions/application-process/"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "EAL support is available in grades 1-8. Beginners in English (EAL 1) accepted only into grades 5 and below; grades 6-7 require intermediate English (EAL 2); grade 8 advanced (EAL 3); Upper School applicants must be fluent in English.",
+      "src": "https://brent.edu.ph/admissions/admissions-criteria/"
+    },
+    "language_policy": {
+      "v": "EAL students do not take a Modern Language class in Middle School but take a second English class instead.",
+      "src": "https://brent.edu.ph/admissions/admissions-criteria/"
+    },
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "ACS WASC",
+        "IB",
+        "EARCOS (affiliation)",
+        "DepEd (recognition)"
+      ],
+      "src": "https://brent.edu.ph/about/accreditation/"
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://brent.edu.ph/"
+    },
+    "korean_note": null,
+    "notes": "IB 학교코드 000432, IBDP 인가 1986년 10월. 모체 Brent School Baguio는 1909년 설립, 마닐라 캠퍼스는 1984년 이사회가 설립. 홈페이지에 \"co-educational college preparatory day school\"이라 boarding=false. 원서비 금액은 페이지에 숫자 없음. AP 개설 여부 확인 못함.",
+    "k": {
+      "name_ko": "브렌트 국제학교 마닐라",
+      "short": "Brent",
+      "city": "비냔(라구나)",
+      "area": "마닐라 남부 Brentville Subdivision",
+      "grades": "Nursery~Grade 12",
+      "year_start": "8월",
+      "founded": 1984,
+      "system": "IB",
+      "tests": [
+        "캠퍼스 입학 시험",
+        "면접",
+        "영어 능력 평가"
+      ],
+      "steps": [
+        "지원서와 학교 기록 제출",
+        "이전 학교 평가서 제출",
+        "지원비 납부",
+        "캠퍼스 시험 및 면접",
+        "입학위원회 결정",
+        "좌석 예약금 등 납부"
+      ],
+      "fee": null,
+      "eal": "1~8학년 EAL 지원이 있고, 상급 학년 지원자는 영어가 유창해야 해요.",
+      "knote": null,
+      "cutoff": "Nursery는 10월 1일까지 만 3세, Pre-K는 만 4세, Kindergarten은 만 5세가 되어야 해요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "EAL 학생은 중학교에서 현대외국어 수업 대신 영어 수업을 추가로 들어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "British School Manila",
+    "status": "ok",
+    "name_en": "The British School Manila",
+    "name_ko": "브리티시 스쿨 마닐라",
+    "short": "BSM",
+    "country": "필리핀",
+    "city": "마닐라(타기그)",
+    "area": "보니파시오 글로벌시티(BGC)",
+    "website": "https://www.britishschoolmanila.org/",
+    "founded": {
+      "v": 1976,
+      "src": "https://www.britishschoolmanila.org/about-us/history"
+    },
+    "grades": {
+      "v": "Nursery (age 3) up to Year 13 (age 18)",
+      "src": "https://www.britishschoolmanila.org/about-us/introduction"
+    },
+    "system": {
+      "v": "British (adapted British curriculum + IB Diploma in Years 12-13)",
+      "src": "https://www.britishschoolmanila.org/admissions"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE",
+        "GCSE",
+        "IB DP",
+        "IB Courses (Certificate)"
+      ],
+      "src": [
+        "https://www.britishschoolmanila.org/about-us/introduction"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "English assessment relevant to age",
+        "entrance assessment (Nursery-Reception 1 hour; Year 1-2 1-2 hours; Year 3-6 1.5 days; Year 7-13 1 full morning)",
+        "interview 15 mins (Year 7-13)"
+      ],
+      "src": "https://www.britishschoolmanila.org/admissions/how-to-apply"
+    },
+    "admission_steps": {
+      "v": [
+        "Submit an Enquiry",
+        "Admissions Briefing/School Visit",
+        "Submission of Application Requirements (application form, health record, school reports past two years, headteacher and class teacher recommendation forms, birth certificate, passports, photos)",
+        "Review of Application Requirements",
+        "Invitation for Assessment (application fee payable prior)",
+        "Assessment",
+        "Decision (accepted / wait pool / declined)"
+      ],
+      "src": "https://www.britishschoolmanila.org/admissions/how-to-apply"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "Students are expected to have at least an age-appropriate level of English. All candidates will go through an English assessment on application.",
+      "src": "https://www.britishschoolmanila.org/admissions"
+    },
+    "language_policy": null,
+    "students": {
+      "v": "Each year we welcome more than 950 students (year not stated)",
+      "src": "https://www.britishschoolmanila.org/about-us/introduction"
+    },
+    "nationalities": {
+      "v": "over 52 nationalities (admissions page, year not stated)",
+      "src": "https://www.britishschoolmanila.org/admissions"
+    },
+    "accreditation": {
+      "v": [
+        "CIS",
+        "IB World School",
+        "COBIS",
+        "FOBISIA (founding member)",
+        "EARCOS",
+        "Cambridge International School"
+      ],
+      "src": "https://www.britishschoolmanila.org/about-us/accreditations"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "Admissions priority categories: Category 1 British/Commonwealth/foreign diplomats and British expatriates; Category 2 Commonwealth nationals and other expatriates; Category 3 siblings and other expatriates (Korean families fall under non-British categories).",
+      "src": "https://www.britishschoolmanila.org/admissions"
+    },
+    "notes": "Cloudflare 때문에 브라우저로 열람. IB 결과는 숫자가 이미지/카운터라 미확인. 원서비 금액은 페이지에 숫자 없음. 기숙사 언급 없음(null).",
+    "k": {
+      "name_ko": "브리티시 스쿨 마닐라",
+      "short": "BSM",
+      "city": "마닐라(타기그)",
+      "area": "보니파시오 글로벌시티(BGC)",
+      "grades": "Nursery(만 3세)~Year 13",
+      "year_start": null,
+      "founded": 1976,
+      "system": "영국식",
+      "tests": [
+        "나이에 맞는 영어 평가",
+        "입학 평가(학년별 1~1.5일)",
+        "면접(7~13학년)"
+      ],
+      "steps": [
+        "학교 문의",
+        "입학 설명회 또는 학교 방문",
+        "지원 서류 제출",
+        "지원 서류 검토",
+        "입학 평가(지원비 선납)",
+        "결정(합격·대기자·불합격)"
+      ],
+      "fee": null,
+      "eal": "나이에 맞는 수준의 영어가 있어야 하고, 지원 시 영어 평가를 받아요.",
+      "knote": "입학 우선순위는 영국·영연방 및 외교관 자녀, 그다음 영연방 국적과 기타 외국인 자녀 순이에요. 한국 가정은 비영국계 분류에 들어가요.",
+      "cutoff": null,
+      "students": "매년 950명 이상 학생을 맞이해요(기준연도 미표기)",
+      "nationalities": "52개국 이상(기준연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Cebu International School",
+    "status": "ok",
+    "name_en": "Cebu International School",
+    "name_ko": "세부 국제학교",
+    "short": "CIS",
+    "country": "필리핀",
+    "city": "세부",
+    "area": null,
+    "website": "https://cis.edu.ph/",
+    "founded": null,
+    "grades": {
+      "v": "Early Years (ages 3-4) – Grade 12",
+      "src": "https://cis.edu.ph/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://cis.edu.ph/join/admissions/faq/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "CIS High School Diploma"
+      ],
+      "src": [
+        "https://cis.edu.ph/",
+        "https://cis.edu.ph/join/admissions/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "100% PASS RATE FOR IBDP (homepage banner, year not stated)",
+      "src": "https://cis.edu.ph/"
+    },
+    "year_start": {
+      "v": "8월 (Our school year starts in August and end in June the following year.)",
+      "src": "https://cis.edu.ph/join/admissions/faq/"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "recognized standardized tests or the School's own admission test",
+        "interview (depending on records)"
+      ],
+      "src": "https://cis.edu.ph/join/admissions/"
+    },
+    "admission_steps": {
+      "v": [
+        "Application (accepted throughout the year)",
+        "Previous school records and recommendations",
+        "Standardized test or CIS admission test",
+        "Interview if needed",
+        "Special Study Permit (SSP) via Bureau of Immigration for foreign students"
+      ],
+      "src": "https://cis.edu.ph/join/admissions/"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "Students with limited English proficiency must attend an EAL class (pull-out plus in-class support) until ready to mainstream; EAL students are charged an additional fee. All EAL students need to meet mainstream English requirements for Grade 11 entry.",
+      "src": "https://cis.edu.ph/join/admissions/"
+    },
+    "language_policy": {
+      "v": "DP subjects can be studied and examined in English, French or Spanish (IB general statement on curriculum page)",
+      "src": "https://cis.edu.ph/learn/diploma-programme/curriculum/"
+    },
+    "students": null,
+    "nationalities": {
+      "v": "20+ NATIONALITIES REPRESENTED (homepage, year not stated)",
+      "src": "https://cis.edu.ph/"
+    },
+    "accreditation": {
+      "v": [
+        "CIS (Council of International Schools)",
+        "ACS WASC",
+        "IB"
+      ],
+      "src": "https://cis.edu.ph/"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://cis.edu.ph/join/admissions/faq/"
+    },
+    "korean_note": {
+      "v": "Republic Act 9190: no single alien nationality shall consist more than thirty percent (30%) of the entire student population in a given school year.",
+      "src": "https://cis.edu.ph/join/admissions/"
+    },
+    "notes": "홈페이지에 \"100 YEARS OF EXPERIENCE\"만 있고 설립 연도 숫자는 확인 못함(history 페이지 본문 비어 있음). 기숙사: Grades 7-12, 남녀 각 20명. 인증: 홈페이지 푸터에 ACS WASC·CIS 인증 링크. 원서비·나이 기준표는 이미지/별도 문서라 null.",
+    "k": {
+      "name_ko": "세부 국제학교",
+      "short": "CIS",
+      "city": "세부",
+      "area": null,
+      "grades": "Early Years(3~4세)~Grade 12",
+      "year_start": "8월",
+      "founded": null,
+      "system": "IB",
+      "tests": [
+        "공인 표준화 시험 또는 학교 입학 시험",
+        "면접(필요 시)"
+      ],
+      "steps": [
+        "온라인 지원(연중 접수)",
+        "이전 학교 기록과 추천서 제출",
+        "표준화 시험 또는 학교 입학 시험",
+        "필요 시 면접",
+        "외국인 학생은 이민국 특별 학업 허가(SSP) 준비"
+      ],
+      "fee": null,
+      "eal": "영어가 부족한 학생은 정규 수업에 들어가기 전까지 EAL 수업을 들어야 하며, EAL 수업은 추가 요금이 있어요.",
+      "knote": "한 나라 국적 학생이 전체의 30%를 넘지 않도록 하는 공화국법 9190의 적용을 받아요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": "20개국 이상(기준연도 미표기)",
+      "results": "홈페이지에 IB 디플로마 합격률 100%가 표시되어 있어요(연도 미기재).",
+      "langp": "DP 과목은 영어, 프랑스어, 스페인어로 배우고 시험 볼 수 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Faith Academy Manila",
+    "status": "ok",
+    "name_en": "Faith Academy",
+    "name_ko": "페이스 아카데미 (마닐라)",
+    "short": "Faith Academy",
+    "country": "필리핀",
+    "city": "마닐라 동부(리잘/카인타)",
+    "area": "Valley Golf Subdivision",
+    "website": "https://faith.edu.ph/",
+    "founded": {
+      "v": 1957,
+      "src": "https://faith.edu.ph/about/history/"
+    },
+    "grades": {
+      "v": "preschool, elementary, middle or high school (정확한 학년 범위 표기 미확인)",
+      "src": "https://faith.edu.ph/about/faq/"
+    },
+    "system": {
+      "v": "American (Christian school for children of missionaries; IGCSE also offered)",
+      "src": "https://faith.edu.ph/about/history/"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE (University of Cambridge, offered since 1981)"
+      ],
+      "src": [
+        "https://faith.edu.ph/about/history/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "ELL entrance exam (written and oral) for students from homes/countries where English is not the main language"
+      ],
+      "src": "https://faith.edu.ph/about/faq/"
+    },
+    "admission_steps": {
+      "v": [
+        "Visit",
+        "Online application (pay application fees same day)",
+        "Enroll after acceptance via registration site",
+        "Apply for boarding if needed"
+      ],
+      "src": "https://faith.edu.ph/admissions/apply/"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "Only students who pass the ELL entry level testing are admitted; each division handles ELL students differently. English speaking, reading and writing proficiency is required for admission.",
+      "src": "https://faith.edu.ph/about/faq/"
+    },
+    "language_policy": {
+      "v": "Korean Studies course for high school students (developed 2004)",
+      "src": "https://faith.edu.ph/about/history/"
+    },
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "WASC (since 1972)"
+      ],
+      "src": "https://faith.edu.ph/about/history/"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://faith.edu.ph/admissions/boarding/"
+    },
+    "korean_note": {
+      "v": "1979: welcomed the first of many Korean students; 1999 first Korean teacher; 2004 Korean Studies course for high school students. Boarding priority to missionary families.",
+      "src": "https://faith.edu.ph/about/history/"
+    },
+    "notes": "선교사 자녀 우선 학교(mission statement). 기숙사 3개 boarding home, 선교사 자녀 우선. AP 개설·원서비 금액·학생 수는 확인 못함.",
+    "k": {
+      "name_ko": "페이스 아카데미 마닐라",
+      "short": "Faith Academy",
+      "city": "마닐라 동부(리잘/카인타)",
+      "area": "Valley Golf Subdivision",
+      "grades": null,
+      "year_start": null,
+      "founded": 1957,
+      "system": "미국식",
+      "tests": [
+        "영어 능력 시험(구두·필기)"
+      ],
+      "steps": [
+        "방문",
+        "온라인 지원서 제출(지원비 당일 납부)",
+        "합격 후 등록 사이트에서 등록",
+        "기숙 신청(필요 시)"
+      ],
+      "fee": null,
+      "eal": "ELL 입학 시험에 합격한 학생만 입학할 수 있어요. 학년별로 ELL 학생을 돕는 방식이 달라요.",
+      "knote": "1979년부터 한국 학생을 받아 왔고, 고등부에는 2004년 개설된 한국학 과정이 있어요. 기숙은 선교사 가정을 우선해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "고등부 학생을 위한 한국학(Korean Studies) 과정이 2004년에 개설됐어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "International School Bangkok",
+    "status": "ok",
+    "name_en": "International School Bangkok",
+    "name_ko": "방콕 국제학교",
+    "short": "ISB",
+    "country": "태국",
+    "city": "방콕(논타부리)",
+    "area": "Nichada Thani",
+    "website": "https://www.isb.ac.th/",
+    "founded": {
+      "v": 1951,
+      "src": "https://www.isb.ac.th/about-isb/a-long-and-successful-history"
+    },
+    "grades": {
+      "v": "Pre-K1 – Grade 12",
+      "src": "https://www.isb.ac.th/admissions/application-requirements"
+    },
+    "system": {
+      "v": "American (US curriculum with IB Diploma and AP options)",
+      "src": "https://www.isb.ac.th/curriculum-academics-learning/high-school"
+    },
+    "programmes": {
+      "v": [
+        "IB DP",
+        "AP",
+        "US High School Diploma"
+      ],
+      "src": [
+        "https://www.isb.ac.th/curriculum-academics-learning/high-school",
+        "https://www.isb.ac.th/about-isb/our-performance"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "Class of 2026: 94 students earned the full IB Diploma, average score of 35 points; 12% earned 40 points or more; highest score 43.",
+      "src": "https://www.isb.ac.th/about-isb/our-performance"
+    },
+    "year_start": {
+      "v": "8월 (Our school year generally begins in mid-August and finishes in mid-June.)",
+      "src": "https://www.isb.ac.th/admissions/frequently-asked-questions"
+    },
+    "age_cutoff": {
+      "v": "Grade placement based on age as of September 1 of the academic year (Pre-K1 3, Pre-K2 4, Kindergarten 5, Grade 1 6 ...).",
+      "src": "https://www.isb.ac.th/admissions/application-requirements"
+    },
+    "admission_tests": {
+      "v": [
+        "English language proficiency assessment for all non-native speakers applying for Kindergarten through Grade 12"
+      ],
+      "src": "https://www.isb.ac.th/admissions/application-requirements"
+    },
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": {
+      "v": "EAL support program with limited availability per grade level. No minimum English proficiency for Pre-K through Grade 4; minimum English proficiency level for Grades 5-12 which increases by division.",
+      "src": "https://www.isb.ac.th/admissions/application-requirements"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": {
+      "v": false,
+      "src": "https://www.isb.ac.th/admissions/application-requirements"
+    },
+    "korean_note": {
+      "v": "Students cannot attend schools in Thailand on a Tourist or Elite visa as per Thai law; students must be in full-time residence with a parent/legal guardian (ISB does not offer boarding).",
+      "src": "https://www.isb.ac.th/admissions/application-requirements"
+    },
+    "notes": "Cloudflare 때문에 브라우저로 열람. 1951년 미국대사관 내 International Children's Center로 개교. AP 결과 수치·과목 목록, 원서비, 학생·국적 수, 인증기관은 확인 못함.",
+    "k": {
+      "name_ko": "방콕 국제학교",
+      "short": "ISB",
+      "city": "방콕(논타부리)",
+      "area": "Nichada Thani",
+      "grades": "Pre-K1~Grade 12",
+      "year_start": "8월",
+      "founded": 1951,
+      "system": "미국식",
+      "tests": [
+        "영어 능력 평가(비원어민 지원자)"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": "EAL 지원은 학년별 자리가 제한적이에요. Pre-K~4학년은 최소 영어 수준이 없고, 5~12학년은 학년이 올라갈수록 최소 영어 수준이 높아져요.",
+      "knote": "태국에서는 관광 비자나 엘리트 비자로 학교를 다닐 수 없어요. 학생은 부모 또는 법적 보호자와 함께 태국에 실제로 거주해야 하고, ISB는 기숙을 운영하지 않아요.",
+      "cutoff": "9월 1일 기준 나이로 학년을 배정해요. 예: Pre-K1은 만 3세, Pre-K2는 만 4세, 유치원은 만 5세, 1학년은 만 6세예요.",
+      "students": null,
+      "nationalities": null,
+      "results": "2026년 졸업생 94명이 IB 디플로마를 받았고, 평균 35점, 40점 이상 12%, 최고 43점이에요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "NIST International School",
+    "status": "ok",
+    "name_en": "NIST International School",
+    "name_ko": "NIST 국제학교 (방콕)",
+    "short": "NIST",
+    "country": "태국",
+    "city": "방콕",
+    "area": "수쿰윗(Sukhumvit Soi 15)",
+    "website": "https://www.nist.ac.th/",
+    "founded": {
+      "v": 1992,
+      "src": "https://www.nist.ac.th/about-nist/our-history"
+    },
+    "grades": null,
+    "system": {
+      "v": "IB",
+      "src": "https://www.nist.ac.th/about-nist/our-history"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.nist.ac.th/about-nist/our-history"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "NIST students have traditionally excelled in these exams, posting scores well above the global averages (구체 수치 미기재)",
+      "src": "https://www.nist.ac.th/about-nist/academic-performance"
+    },
+    "year_start": {
+      "v": "8월 (school year in August)",
+      "src": "https://www.nist.ac.th/admissions/faqs"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "Elementary: one-on-one or small group assessment",
+        "Secondary: test relevant to grade level",
+        "interview (as needed)"
+      ],
+      "src": "https://www.nist.ac.th/admissions/admissions-process"
+    },
+    "admission_steps": {
+      "v": [
+        "Step 1: Pre-Application Form",
+        "Step 2: Full Application (documents)",
+        "Step 3: Admissions Review by Admissions Committee",
+        "Step 4: Admission Assessment",
+        "Step 5: Acceptance Letter"
+      ],
+      "src": "https://www.nist.ac.th/admissions/admissions-process"
+    },
+    "application_fee": {
+      "v": "THB 6,000 non-refundable application fee + THB 2,500 non-refundable assessment fee",
+      "src": "https://www.nist.ac.th/admissions/admissions-process"
+    },
+    "eal": {
+      "v": "Elementary school can accept beginner English language learners; secondary supports only intermediate and advanced English learners through the English Language Acquisition (ELA) programme; numbers of EAL/ELA students per year level are limited.",
+      "src": "https://www.nist.ac.th/admissions/faqs"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": {
+      "v": "25% Thai nationals; remaining 75% from families representing over 90 nationalities (currently, year not stated)",
+      "src": "https://www.nist.ac.th/admissions/faqs"
+    },
+    "accreditation": null,
+    "boarding": {
+      "v": false,
+      "src": "https://www.nist.ac.th/admissions/faqs"
+    },
+    "korean_note": null,
+    "notes": "Cloudflare로 브라우저 열람. 1992년 태국 최초 full IB World School, 1999년부터 IB 3개 프로그램 모두 운영. 학년 표기(Year 체계)·나이 기준은 year-level-conversions 페이지에 있을 것으로 보이나 미확인. 학교 프로필 PDF 미확인.",
+    "k": {
+      "name_ko": "NIST 국제학교 방콕",
+      "short": "NIST",
+      "city": "방콕",
+      "area": "수쿰윗(Sukhumvit Soi 15)",
+      "grades": null,
+      "year_start": "8월",
+      "founded": 1992,
+      "system": "IB",
+      "tests": [
+        "초등: 1:1 또는 소그룹 평가",
+        "중등: 학년별 시험",
+        "면접(필요 시)"
+      ],
+      "steps": [
+        "사전 신청서 제출",
+        "정식 지원서(서류) 제출",
+        "입학위원회 검토",
+        "입학 평가",
+        "합격 통지"
+      ],
+      "fee": "THB 6,000(입학 신청비, 환불 불가) + THB 2,500(평가비, 환불 불가)",
+      "eal": "초등은 영어 초보 학습자도 받아요. 중등은 중급 이상 학습자만 ELA 프로그램으로 받고, 학년별 인원이 제한돼요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": "태국 국적 25%, 나머지 75%는 90개국 이상 가정(기준연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Bangkok Patana School",
+    "status": "ok",
+    "name_en": "Bangkok Patana School",
+    "name_ko": "방콕 파타나 스쿨",
+    "short": "Patana",
+    "country": "태국",
+    "city": "방콕",
+    "area": "방나(Bang Na)",
+    "website": "https://www.patana.ac.th/",
+    "founded": null,
+    "grades": {
+      "v": "students from 2 to 18 years; Foundation Stage to Senior Studies (Year 13)",
+      "src": "https://www.patana.ac.th/life-at-patana/about/"
+    },
+    "system": {
+      "v": "British (modified English National curriculum up to Year 11, IB in Years 12-13)",
+      "src": "https://www.patana.ac.th/life-at-patana/about/"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE (Key Stage 4)",
+        "IB DP",
+        "IB CP",
+        "Bangkok Patana School Academic Diploma"
+      ],
+      "src": [
+        "https://www.patana.ac.th/life-at-patana/about/",
+        "https://www.patana.ac.th/learning-at-patana/secondary-school/senior-studies-ib-programme/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (Cut off dates for any given year are September 1st to August 31st inclusive)",
+      "src": "https://www.patana.ac.th/admissions/policies-and-placement/"
+    },
+    "age_cutoff": {
+      "v": "Year group placements by age; cut off dates for any given year are September 1st to August 31st inclusive.",
+      "src": "https://www.patana.ac.th/admissions/policies-and-placement/"
+    },
+    "admission_tests": {
+      "v": [
+        "EAL Specialist English assessment for non-native/multilingual applicants",
+        "in-person assessment for all Foundation Stage (Nursery, FS1, FS2) applicants",
+        "further assessments for Learning Support needs"
+      ],
+      "src": "https://www.patana.ac.th/admissions/online-application/non-thai-students-applications/"
+    },
+    "admission_steps": {
+      "v": [
+        "Step 1: Prepare Documents (school recommendation, school reports, passports, forms, application fee)",
+        "Step 2: Submit Online Application",
+        "Step 3: Application Review and Assessments",
+        "Step 4: Admissions Decision (offer letter from Head of School)",
+        "Step 5: Enrolment (non-refundable initial fee THB 50,000 to hold place)"
+      ],
+      "src": "https://www.patana.ac.th/admissions/online-application/non-thai-students-applications/"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "Availability of EAL support is an admissions criterion; non-native speakers are assessed by an EAL Specialist before a place is confirmed.",
+      "src": "https://www.patana.ac.th/admissions/policies-and-placement/"
+    },
+    "language_policy": null,
+    "students": {
+      "v": "over 2,200 students (year not stated)",
+      "src": "https://www.patana.ac.th/life-at-patana/about/"
+    },
+    "nationalities": {
+      "v": "around 60 countries (year not stated)",
+      "src": "https://www.patana.ac.th/life-at-patana/about/"
+    },
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "No single nationality will exceed 20% of the total student population. Thai nationals follow a separate application process.",
+      "src": "https://www.patana.ac.th/admissions/policies-and-placement/"
+    },
+    "notes": "\"Thailand's original/first and largest British international school\", not-for-profit. 설립 연도·인증기관·IB 결과 수치는 텍스트로 확인 못함(성과 페이지 비텍스트). 원서비 금액은 별도 문서. 기숙사 언급 없음.",
+    "k": {
+      "name_ko": "방콕 파타나 스쿨",
+      "short": "Patana",
+      "city": "방콕",
+      "area": "방나(Bang Na)",
+      "grades": "2~18세, Foundation Stage~Year 13",
+      "year_start": "8월",
+      "founded": null,
+      "system": "영국식",
+      "tests": [
+        "EAL 전문가 영어 평가(비원어민 지원자)",
+        "Foundation Stage 대면 평가",
+        "학습 지원 필요 시 추가 평가"
+      ],
+      "steps": [
+        "필요 서류 준비(추천서, 성적표, 여권, 지원비)",
+        "온라인 지원서 제출",
+        "지원서 검토 및 평가",
+        "입학 결정(입학 허가서)",
+        "등록(초기 등록금 THB 50,000, 환불 불가)"
+      ],
+      "fee": null,
+      "eal": "EAL 지원 가능 여부가 입학 기준이에요. 비원어민 지원자는 EAL 전문가 평가를 받은 뒤 자리가 확정돼요.",
+      "knote": "한 국적이 전체 학생의 20%를 넘지 않아요. 태국 국적 학생은 별도 절차로 지원해요.",
+      "cutoff": "9월 1일부터 다음 해 8월 31일까지 출생자를 기준으로 학년을 배정해요.",
+      "students": "2,200명 이상(기준연도 미표기)",
+      "nationalities": "약 60개국(기준연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Shrewsbury International School Bangkok",
+    "status": "ok",
+    "name_en": "Shrewsbury International School Bangkok",
+    "name_ko": "슈루즈베리 국제학교 방콕",
+    "short": "Shrewsbury",
+    "country": "태국",
+    "city": "방콕",
+    "area": "리버사이드 캠퍼스(차오프라야 강변) / 시티 캠퍼스",
+    "website": "https://www.shrewsbury.ac.th/",
+    "founded": null,
+    "grades": {
+      "v": "Nursery (City Campus) / Early Years 1 – Year 13 (Riverside)",
+      "src": "https://www.shrewsbury.ac.th/admissions/admission-process/entry-age/"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.shrewsbury.ac.th/our-school/mission-and-values/"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE",
+        "GCSE",
+        "AS Level",
+        "A Level",
+        "EPQ (Extended Project Qualification)"
+      ],
+      "src": [
+        "https://www.shrewsbury.ac.th/academic/senior/igcse-and-a-levels/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "2026 Riverside: IGCSE 54% of grades A*, 80% A*/A; AS Level 85% A/B; A Level 65% A*/A",
+      "src": "https://www.shrewsbury.ac.th/academic/igcse-and-a-level-exam-results-2024/"
+    },
+    "year_start": {
+      "v": "8월 (age ranges by date of birth 1 Sept – 31 Aug)",
+      "src": "https://www.shrewsbury.ac.th/admissions/admission-process/entry-age/"
+    },
+    "age_cutoff": {
+      "v": "Age range by date of birth 1 September – 31 August (2026-27 예: Nursery 2+ born 1 Sept 23 – 31 Aug 24; Early Years 1 3+ born 1 Sept 22 – 31 Aug 23; Year 1 5+ born 1 Sept 20 – 31 Aug 21)",
+      "src": "https://www.shrewsbury.ac.th/admissions/admission-process/entry-age/"
+    },
+    "admission_tests": {
+      "v": [
+        "age-appropriate entrance assessments",
+        "Maths and English proficiency tests",
+        "cognitive tests from Year 3 upwards"
+      ],
+      "src": "https://www.shrewsbury.ac.th/admissions/how-to-apply/admission-process/"
+    },
+    "admission_steps": {
+      "v": [
+        "Step 1 Enquiry, School Visit and Campus Selection",
+        "Step 2 Applying (form + school reports; apply ~12 months ahead)",
+        "Step 3 Pay the Application Fee",
+        "Step 4 Assessment",
+        "Step 5 The Decision",
+        "Step 6 Accepting a Place / Enrolment"
+      ],
+      "src": "https://www.shrewsbury.ac.th/admissions/how-to-apply/admission-process/"
+    },
+    "application_fee": {
+      "v": "5,000thb per applicant",
+      "src": "https://www.shrewsbury.ac.th/admissions/how-to-apply/admission-process/"
+    },
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "Sixth Form Centre is the base for 200 students (Sixth Form only)",
+      "src": "https://www.shrewsbury.ac.th/academic/sixth-form/"
+    },
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "선발제(selective) 학교. 영국 Shrewsbury School(1552) 자매교. 설립 연도 숫자 미확인(\"two decades\"만 기재). 입학은 IGCSE·A Level 과정 중간 편입은 예외적으로만 가능. EAL 상세·인증기관·기숙사 확인 못함.",
+    "k": {
+      "name_ko": "슈루즈베리 국제학교 방콕",
+      "short": "Shrewsbury",
+      "city": "방콕",
+      "area": "리버사이드 캠퍼스(차오프라야 강변) / 시티 캠퍼스",
+      "grades": "Nursery(시티 캠퍼스)~Year 13(리버사이드)",
+      "year_start": "8월",
+      "founded": null,
+      "system": "영국식",
+      "tests": [
+        "나이별 입학 평가",
+        "수학·영어 능력 평가",
+        "3학년 이상 인지 능력 검사"
+      ],
+      "steps": [
+        "문의·학교 방문·캠퍼스 선택",
+        "지원서와 학교 보고서 제출(약 12개월 전 지원)",
+        "지원비 납부",
+        "입학 평가",
+        "합격 결정",
+        "입학 수락 및 등록"
+      ],
+      "fee": "5,000 THB/지원자",
+      "eal": null,
+      "knote": null,
+      "cutoff": "생일 기준 9월 1일~8월 31일 출생자로 나이 범위를 정해요. 예: Year 1은 2020년 9월 1일~2021년 8월 31일 출생(2026-27 기준)이에요.",
+      "students": "Sixth Form 센터 200명(Sixth Form 학생만)",
+      "nationalities": null,
+      "results": "2026년 리버사이드 캠퍼스 결과: IGCSE 54%가 A*, A*/A 80%. AS Level A/B 85%. A Level A*/A 65%예요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Harrow International School Bangkok",
+    "status": "ok",
+    "name_en": "Harrow International School Bangkok",
+    "name_ko": "해로우 국제학교 방콕",
+    "short": "Harrow Bangkok",
+    "country": "태국",
+    "city": "방콕",
+    "area": "돈므앙(Don Mueang)",
+    "website": "https://www.harrowschool.ac.th/",
+    "founded": {
+      "v": 1998,
+      "src": "https://www.harrowschool.ac.th/about-us/our-history"
+    },
+    "grades": {
+      "v": "18 months to 18 years (Lion Cubs/Little Lions – Upper Sixth, Year 13)",
+      "src": "https://www.harrowschool.ac.th/about-us"
+    },
+    "system": {
+      "v": "British (England & Wales) with IB Program track (PYP, MYP certificate, IB Diploma)",
+      "src": "https://www.harrowschool.ac.th/admissions/age-guidelines-for-entry"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE",
+        "A Level",
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.harrowschool.ac.th/admissions/age-guidelines-for-entry",
+        "https://www.harrowschool.ac.th/about-us"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "About-us 통계(연도 미기재): 72% students achieved A*/A grades IGCSE; 68% students achieved A*/A grades at A level",
+      "src": "https://www.harrowschool.ac.th/about-us"
+    },
+    "year_start": {
+      "v": "8월 (age ranges 1 Sep – 31 Aug)",
+      "src": "https://www.harrowschool.ac.th/admissions/age-guidelines-for-entry"
+    },
+    "age_cutoff": {
+      "v": "Date of birth 1 Sep – 31 Aug per year group (2026-27 예: Reception 4+ 1 Sep 2021 - 31 Aug 2022; Year 1 5+ 1 Sep 2020 - 31 Aug 2021). Children can join Lion Cubs at 18 months within the academic year they turn 2.",
+      "src": "https://www.harrowschool.ac.th/admissions/age-guidelines-for-entry"
+    },
+    "admission_tests": {
+      "v": [
+        "onsite or online academic assessment",
+        "interview with Head of Phase or Senior Leadership member",
+        "interview with House Master if Boarding chosen"
+      ],
+      "src": "https://www.harrowschool.ac.th/admissions/schedule-assessment"
+    },
+    "admission_steps": {
+      "v": [
+        "Book an Online Consultation",
+        "Application Form (one per child, with supporting documents)",
+        "Schedule assessment (application fee before assessment)",
+        "Assessment and online interview",
+        "Offer by telephone and letter; return Parent-School Agreement, Terms and Conditions, Medical Form"
+      ],
+      "src": "https://www.harrowschool.ac.th/admissions"
+    },
+    "application_fee": {
+      "v": "non-refundable application fee of THB 5,000 charged prior to assessment date",
+      "src": "https://www.harrowschool.ac.th/admissions/schedule-assessment"
+    },
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": {
+      "v": "35 STUDENT NATIONALITIES (about-us 통계, year not stated)",
+      "src": "https://www.harrowschool.ac.th/about-us"
+    },
+    "accreditation": null,
+    "boarding": {
+      "v": true,
+      "src": "https://www.harrowschool.ac.th/about-us"
+    },
+    "korean_note": null,
+    "notes": "Cloudflare로 브라우저 열람. 1998년 아시아 최초 Harrow 개교(모교 Harrow School London 1572). 4개 기숙 House, day and boarding. 결과 통계는 about-us 카운터(연도 미기재)라 results에 넣지 않음. EAL·인증기관 미확인(푸터에 ONESQA 인증서 PDF 링크).",
+    "k": {
+      "name_ko": "해로우 국제학교 방콕",
+      "short": "Harrow Bangkok",
+      "city": "방콕",
+      "area": "돈므앙(Don Mueang)",
+      "grades": "18개월~Year 13(18세)",
+      "year_start": "8월",
+      "founded": 1998,
+      "system": "복합",
+      "tests": [
+        "온라인 또는 현장 학업 평가",
+        "담당 교사·학교 리더 면접",
+        "기숙 선택 시 사감 면접"
+      ],
+      "steps": [
+        "온라인 상담 예약",
+        "지원서 제출(자녀당 1부)",
+        "지원비 납부 후 평가 일정 잡기",
+        "평가 및 온라인 면접",
+        "합격 통보 후 학교 계약서·약관·건강 양식 제출"
+      ],
+      "fee": "THB 5,000(평가 전 납부, 환불 불가)",
+      "eal": null,
+      "knote": null,
+      "cutoff": "학년별 9월 1일~8월 31일 출생자 기준이에요. 예: 2026-27 Reception 4세는 2021년 9월 1일~2022년 8월 31일 출생이에요.",
+      "students": null,
+      "nationalities": "35개국(기준연도 미표기)",
+      "results": "학교 소개 통계로 IGCSE A*/A 72%, A Level A*/A 68%예요(연도 미기재).",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "KIS International School Bangkok",
+    "status": "ok",
+    "name_en": "KIS International School Bangkok",
+    "name_ko": "KIS 국제학교 방콕",
+    "short": "KIS",
+    "country": "태국",
+    "city": "방콕",
+    "area": "후아이쾅(Huay Kwang) 방콕 캠퍼스 / 리그우드파크 캠퍼스(빠툼타니)",
+    "website": "https://kis.ac.th/",
+    "founded": {
+      "v": 1998,
+      "src": "https://kis.ac.th/bkk/curriculum/school-profile/"
+    },
+    "grades": {
+      "v": "Early Years Center (Ages 2-6) – Secondary School (Ages 11-18), Grade 12",
+      "src": "https://kis.ac.th/bkk/curriculum/school-profile/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://kis.ac.th/bkk/curriculum/school-profile/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "IB CP"
+      ],
+      "src": [
+        "https://kis.ac.th/bkk/curriculum/school-profile/",
+        "https://kis.ac.th/bkk/curriculum/secondary-school/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "Class of 2026: 97% of our graduates have been admitted to their first-choice university (IB 평균 점수 텍스트 미기재)",
+      "src": "https://kis.ac.th/bkk/curriculum/academic-results/"
+    },
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": {
+      "v": "Students receive EAL support according to individual needs; students entering from Grade 6 and up who need English support enter an EAL programme by proficiency and must complete it by the end of Grade 9 to be prepared for the DP; Early Years via language immersion.",
+      "src": "https://kis.ac.th/bkk/curriculum/languages-at-kis/"
+    },
+    "language_policy": {
+      "v": "Thai language programme required by law for all Thai students; 2-5 years of instruction typically needed to continue Language B or Literature in IB DP.",
+      "src": "https://kis.ac.th/bkk/curriculum/languages-at-kis/"
+    },
+    "students": {
+      "v": "over 800 students (Bangkok campus); over 1,000 students across Bangkok and Reignwood Park campuses (year not stated)",
+      "src": "https://kis.ac.th/bkk/curriculum/school-profile/"
+    },
+    "nationalities": {
+      "v": "nearly 50 countries (Bangkok campus, year not stated)",
+      "src": "https://kis.ac.th/bkk/curriculum/school-profile/"
+    },
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "MYP는 8개 과목군(Language and Literature, Individuals and Societies, Mathematics, Design, Arts, Sciences, PHE, Language Acquisition). 입학 절차·원서비·나이 기준은 텍스트로 확인 못함(admissions 페이지 비텍스트). High School Profile PDF 미확인.",
+    "k": {
+      "name_ko": "KIS 국제학교 방콕",
+      "short": "KIS",
+      "city": "방콕",
+      "area": "후아이쾅(방콕 캠퍼스)",
+      "grades": "Early Years(2~6세)~Grade 12",
+      "year_start": null,
+      "founded": 1998,
+      "system": "IB",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": "필요에 따라 EAL 지원을 받아요. 6학년 이상으로 들어와 영어 지원이 필요한 학생은 9학년까지 EAL 과정을 마쳐야 DP를 준비할 수 있어요. 유아 과정은 언어 몰입으로 배워요.",
+      "knote": null,
+      "cutoff": null,
+      "students": "800명 이상(방콕 캠퍼스, 기준연도 미표기)",
+      "nationalities": "약 50개국(방콕 캠퍼스, 기준연도 미표기)",
+      "results": "2026년 졸업생 97%가 첫 번째 희망 대학에 합격했어요.",
+      "langp": "태국 법에 따라 태국 학생은 태국어 수업을 들어야 해요. IB DP에서 Language B나 Literature를 하려면 보통 2~5년 학습이 필요해요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Ruamrudee International School",
+    "status": "ok",
+    "name_en": "Ruamrudee International School",
+    "name_ko": "루암루디 국제학교",
+    "short": "RIS",
+    "country": "태국",
+    "city": "방콕",
+    "area": "민부리(Minburi)",
+    "website": "https://www.rism.ac.th/",
+    "founded": {
+      "v": 1957,
+      "src": "https://www.rism.ac.th/about/history/"
+    },
+    "grades": {
+      "v": "Pre-K 2 – Grade 12",
+      "src": "https://www.rism.ac.th/admissions/how-to-apply/"
+    },
+    "system": {
+      "v": "American college-preparatory with IB Diploma and AP",
+      "src": "https://www.rism.ac.th/academics/high-school/"
+    },
+    "programmes": {
+      "v": [
+        "IB DP",
+        "AP"
+      ],
+      "src": [
+        "https://www.rism.ac.th/about/history/",
+        "https://www.rism.ac.th/academics/high-school/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "RIS students continue to achieve top IB and AP results ... far exceeding world averages (수치 미기재). Grades 11-12: currently 22 IB classes and 19 AP classes.",
+      "src": "https://www.rism.ac.th/academics/high-school/"
+    },
+    "year_start": {
+      "v": "8월 (ages by August 31 of the school year)",
+      "src": "https://www.rism.ac.th/admissions/how-to-apply/"
+    },
+    "age_cutoff": {
+      "v": "Children must reach these ages by August 31: Pre-K 2 2 years, Pre-K 3 3 years, Pre-K 4 4 years, Kindergarten 5 years, Grade 1 6 years",
+      "src": "https://www.rism.ac.th/admissions/how-to-apply/"
+    },
+    "admission_tests": {
+      "v": [
+        "Kindergarten readiness assessment with School Psychologist",
+        "Grade 1: school readiness assessment + Kindergarten W-APT",
+        "Grades 2-12: MAP Screening in Reading and Mathematics + admissions writing assessment",
+        "WIDA Screener for ELD applicants"
+      ],
+      "src": "https://www.rism.ac.th/admissions/how-to-apply/"
+    },
+    "admission_steps": {
+      "v": [
+        "Apply online via OpenApply, upload documents (birth certificate, school reports last three academic years), pay fee",
+        "Complete assessments (arranged by Student Support Office)",
+        "Receive a decision"
+      ],
+      "src": "https://www.rism.ac.th/admissions/how-to-apply/"
+    },
+    "application_fee": {
+      "v": "non-refundable application fee of THB 5,000",
+      "src": "https://www.rism.ac.th/admissions/how-to-apply/"
+    },
+    "eal": {
+      "v": "English Language Development (ELD) Program from beginner to advanced, push-in support; MAP, NWEA and WIDA MODEL testing track progress; IB English B support classes for grades 11-12 as needed.",
+      "src": "https://www.rism.ac.th/about/curriculum/student-support/"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "WASC",
+        "Thai Ministry of Education",
+        "IB World School (since 1998)"
+      ],
+      "src": "https://www.rism.ac.th/about/history/"
+    },
+    "boarding": null,
+    "korean_note": null,
+    "notes": "1957년 5월 17일 Foundation Day, 1992년 민부리 캠퍼스로 이전. 가톨릭(Redemptorist) 계열 학교. 학생·국적 수, 기숙사 확인 못함.",
+    "k": {
+      "name_ko": "루암루디 국제학교",
+      "short": "RIS",
+      "city": "방콕",
+      "area": "민부리(Minburi)",
+      "grades": "Pre-K 2~Grade 12",
+      "year_start": "8월",
+      "founded": 1957,
+      "system": "미국식",
+      "tests": [
+        "유치원 준비도 평가(학교 심리사)",
+        "1학년: 학교 준비도 평가와 Kindergarten W-APT",
+        "2~12학년: 읽기·수학 MAP 선별 검사와 입학 작문 평가",
+        "ELD 지원자: WIDA 선별 검사"
+      ],
+      "steps": [
+        "OpenApply로 온라인 지원, 서류 업로드, 지원비 납부",
+        "지정된 평가 완료(학생지원실 일정 안내)",
+        "입학 결정 통보"
+      ],
+      "fee": "THB 5,000(환불 불가)",
+      "eal": "초급부터 고급까지 ELD(영어 발달) 프로그램이 있고, 통합 수업 방식으로 지원해요. MAP·NWEA·WIDA 검사로 진도를 확인해요. 11~12학년은 필요 시 IB 영어 B 지원 수업도 받아요.",
+      "knote": null,
+      "cutoff": "8월 31일까지 Pre-K 2는 만 2세, Pre-K 3은 만 3세, Pre-K 4는 만 4세, 유치원은 만 5세, 1학년은 만 6세가 되어야 해요.",
+      "students": null,
+      "nationalities": null,
+      "results": "IB와 AP 결과가 세계 평균을 크게 웃돈다고 소개해요(수치 미기재). 현재 11~12학년 IB 22개 반, AP 19개 반이 있어요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Prem Tinsulanonda International School",
+    "status": "ok",
+    "name_en": "Prem Tinsulanonda International School",
+    "name_ko": "프렘 틴술라논다 국제학교",
+    "short": "Prem",
+    "country": "태국",
+    "city": "치앙마이",
+    "area": "매림(Mae Rim)",
+    "website": "https://ptis.ac.th/",
+    "founded": {
+      "v": 2001,
+      "src": "https://ptis.ac.th/"
+    },
+    "grades": {
+      "v": "students aged 3 to 18; Early Years through Grade 12",
+      "src": "https://ptis.ac.th/admissions/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://ptis.ac.th/admissions/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "IB CP"
+      ],
+      "src": [
+        "https://ptis.ac.th/",
+        "https://ptis.ac.th/academics/senior-school/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "interview & assessment (on campus or virtual)",
+        "tailored English-language assessment for every applicant"
+      ],
+      "src": "https://ptis.ac.th/admissions/"
+    },
+    "admission_steps": {
+      "v": [
+        "Step 1 Enquire",
+        "Step 2 Visit campus",
+        "Step 3 Apply online (application form and documents)",
+        "Step 4 Interview & assessment (decision in 3-5 business days)",
+        "Step 5 Confirm your place (pay invoice)"
+      ],
+      "src": "https://ptis.ac.th/admissions/"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "Intensive English Programme (IEP) for Grade 3-8 students who need to strengthen English before joining mainstream IB classes.",
+      "src": "https://ptis.ac.th/academics/intensive-english-programme/"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": {
+      "v": "over 30 nationalities (year not stated)",
+      "src": "https://ptis.ac.th/admissions/"
+    },
+    "accreditation": null,
+    "boarding": {
+      "v": true,
+      "src": "https://ptis.ac.th/admissions/"
+    },
+    "korean_note": null,
+    "notes": "홈페이지: 2001년, \"Thailand's first school offering all four IB programmes\", 태국 최초 IBCP 개설. 주중·전일 기숙(Weekly and Full-time boarding). 원서비·나이 기준·학생 수·인증 확인 못함.",
+    "k": {
+      "name_ko": "프렘 틴술라논다 국제학교",
+      "short": "Prem",
+      "city": "치앙마이",
+      "area": "매림(Mae Rim)",
+      "grades": "3~18세, Early Years~Grade 12",
+      "year_start": null,
+      "founded": 2001,
+      "system": "IB",
+      "tests": [
+        "면접과 평가(캠퍼스 또는 화상)",
+        "학생별 맞춤 영어 평가"
+      ],
+      "steps": [
+        "문의",
+        "캠퍼스 방문",
+        "온라인 지원서와 서류 제출",
+        "면접 및 평가(3~5 영업일 내 결정)",
+        "입학 확정 및 청구서 납부"
+      ],
+      "fee": null,
+      "eal": "IB 본 수업에 들어가기 전 영어를 강화해야 하는 3~8학년 학생을 위한 집중 영어 프로그램(IEP)이 있어요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": "30개국 이상(기준연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Lanna International School Thailand",
+    "status": "ok",
+    "name_en": "Lanna International School Thailand",
+    "name_ko": "란나 국제학교 (치앙마이)",
+    "short": "LANNA",
+    "country": "태국",
+    "city": "치앙마이",
+    "area": null,
+    "website": "https://www.lannaist.ac.th/",
+    "founded": null,
+    "grades": {
+      "v": "Early Years to Year 13 (students aged 2-18)",
+      "src": "https://www.lannaist.ac.th/admissions/faqs/"
+    },
+    "system": {
+      "v": "British (National Curriculum of England and Wales adapted; Cambridge IGCSE and A Level)",
+      "src": "https://www.lannaist.ac.th/admissions/faqs/"
+    },
+    "programmes": {
+      "v": [
+        "IEYC",
+        "IPC (Primary)",
+        "IGCSE (Cambridge)",
+        "A Level (Cambridge International and Edexcel)"
+      ],
+      "src": [
+        "https://www.lannaist.ac.th/admissions/faqs/",
+        "https://www.lannaist.ac.th/academics/secondary-school/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "A Level: best results in LANNA history, 95% pass rate and half of A Level results at A* or A; IGCSE: 100% pass rate and half at A* or A (연도 미기재)",
+      "src": "https://www.lannaist.ac.th/about-us/academic-achievement/"
+    },
+    "year_start": null,
+    "age_cutoff": {
+      "v": "All students must meet the appropriate age by September 1st.",
+      "src": "https://www.lannaist.ac.th/admissions/faqs/"
+    },
+    "admission_tests": {
+      "v": [
+        "interview (student and parents)",
+        "Year 1-2: ~30-minute interview and assessment",
+        "Year 3: 2 hours incl. essay writing, cognitive abilities test, interview",
+        "Year 4+: ~3 hours incl. essay writing, reading comprehension test, cognitive abilities test, interview"
+      ],
+      "src": "https://www.lannaist.ac.th/admissions/admissions-process/"
+    },
+    "admission_steps": {
+      "v": [
+        "Step 1: Register interest (enquiry or school tour)",
+        "Step 2: Complete online application form (official school report mandatory)",
+        "Step 3: Interview and Assessment"
+      ],
+      "src": "https://www.lannaist.ac.th/admissions/admissions-process/"
+    },
+    "application_fee": {
+      "v": "interview/assessment fee 6,000THB payable before the assessment",
+      "src": "https://www.lannaist.ac.th/admissions/faqs/"
+    },
+    "eal": {
+      "v": "Intensive English Support (IES), After School English Teaching (ASET), Academic English Class Programme (AEC: Primary Years 3-6, Secondary Years 7-9); Extra English Support in Secondary.",
+      "src": "https://www.lannaist.ac.th/academics/english-support/"
+    },
+    "language_policy": {
+      "v": "foreign language options French, Thai, Chinese (after IES no longer required)",
+      "src": "https://www.lannaist.ac.th/academics/english-support/"
+    },
+    "students": {
+      "v": "more than 900 students aged 2-18; nearly 200 educators (year not stated)",
+      "src": "https://www.lannaist.ac.th/about-us/history-and-guiding-statements/"
+    },
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "선발제(selective). \"over 30 years\", 북부 태국 최초 영국식 국제학교라고 소개하나 설립 연도 숫자는 확인 못함. A Level 외에 SAT·IELTS 준비과정 제공. 인증·기숙사 미확인.",
+    "k": {
+      "name_ko": "란나 국제학교 치앙마이",
+      "short": "LANNA",
+      "city": "치앙마이",
+      "area": null,
+      "grades": "Early Years~Year 13(2~18세)",
+      "year_start": null,
+      "founded": null,
+      "system": "영국식",
+      "tests": [
+        "학부모·학생 면접",
+        "1~2학년: 약 30분 면접과 평가",
+        "3학년: 2시간(에세이, 인지 능력 검사, 면접)",
+        "4학년 이상: 약 3시간(에세이, 독해 시험, 인지 능력 검사, 면접)"
+      ],
+      "steps": [
+        "입학 관심 등록(문의 또는 학교 투어)",
+        "온라인 지원서 작성(공식 성적표 필수)",
+        "면접 및 평가"
+      ],
+      "fee": "면접·평가비 THB 6,000(평가 전 납부)",
+      "eal": "집중 영어 지원(IES), 방과 후 영어 수업(ASET), 학술 영어 수업(AEC: 초등 3~6학년, 중등 7~9학년), 중등 추가 영어 지원이 있어요.",
+      "knote": null,
+      "cutoff": "모든 학생은 9월 1일까지 해당 나이에 도달해야 해요.",
+      "students": "900명 이상(2~18세), 교직원 약 200명(기준연도 미표기)",
+      "nationalities": null,
+      "results": "A Level 결과는 학교 역사상 최고 수준이에요. 95% 합격, 절반이 A* 또는 A예요(연도 미기재).",
+      "langp": "외국어 선택 과목은 프랑스어, 태국어, 중국어예요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Grace International School Chiang Mai",
+    "status": "ok",
+    "name_en": "Grace International School",
+    "name_ko": "그레이스 국제학교 (치앙마이)",
+    "short": "GIS",
+    "country": "태국",
+    "city": "치앙마이",
+    "area": "항동(Hang Dong)",
+    "website": "https://gisthailand.org/",
+    "founded": {
+      "v": 1999,
+      "src": "https://gisthailand.org/about-us/history/"
+    },
+    "grades": {
+      "v": "Kindergarten – Grade 12",
+      "src": "https://gisthailand.org/admissions/how-to-apply/"
+    },
+    "system": {
+      "v": "American (American-style, college preparatory Christian school)",
+      "src": "https://gisthailand.org/academics/high-school/"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "AP Capstone Diploma"
+      ],
+      "src": [
+        "https://gisthailand.org/academics/high-school/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": [
+        "AP 2-D Art and Design",
+        "AP Biology",
+        "AP Calculus",
+        "AP Chemistry",
+        "AP Chinese Language and Culture",
+        "AP Computer Science Principles",
+        "AP Drawing",
+        "AP English Literature and Composition",
+        "AP European History",
+        "AP Physics 1",
+        "AP Physics 2",
+        "AP Psychology",
+        "AP Research",
+        "AP Seminar",
+        "AP Statistics",
+        "AP US History",
+        "AP World History: Modern"
+      ],
+      "src": "https://gisthailand.org/academics/high-school/"
+    },
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": {
+      "v": "Your child must be five years old before September 1st to qualify as a student to apply for Kindergarten.",
+      "src": "https://gisthailand.org/admissions/how-to-apply/"
+    },
+    "admission_tests": {
+      "v": [
+        "Pre-screening interview with Admissions (15-20 minutes)",
+        "Interview with Principal (behavior, listening, speaking, comprehension in English)",
+        "writing sample in English (except Kindergarten)",
+        "English Proficiency Exam for all non-native English-speaking students"
+      ],
+      "src": "https://gisthailand.org/admissions/how-to-apply/"
+    },
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": {
+      "v": "EAL/Academic Language Development (ALD) support for Multilingual Learners in Elementary, Middle and High School; English Proficiency Exam required for non-native speakers; EAL provided at no additional cost.",
+      "src": "https://gisthailand.org/academics/eal/"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "ACSI",
+        "WASC",
+        "ONESQA"
+      ],
+      "src": "https://gisthailand.org/admissions/"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "Mission: affordable education for children of international Christian workers; campus visits limited to families who qualify for the upcoming school year.",
+      "src": "https://gisthailand.org/about-us/school-profile/"
+    },
+    "notes": "페이지 본문에 \"nine AP classes\"라고 적혀 있으나 같은 페이지 AP 목록에는 17개가 있고 \"해마다 일부 미개설 가능\" 단서가 붙어 있어 목록 그대로 수록. 2026-27 입학은 마감 상태로 표시. 학생 수·원서비·학년 시작월 미확인. 기숙사 언급 없음.",
+    "k": {
+      "name_ko": "그레이스 국제학교 치앙마이",
+      "short": "GIS",
+      "city": "치앙마이",
+      "area": "항동(Hang Dong)",
+      "grades": null,
+      "year_start": null,
+      "founded": 1999,
+      "system": "미국식",
+      "tests": [
+        "입학 사전 면접(15~20분)",
+        "교장 면접(영어 행동·듣기·말하기·이해력)",
+        "영어 작문 샘플(유치원 제외)",
+        "비원어민 대상 영어 능력 시험"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": "다국어 학습자를 위한 EAL/ALD 지원이 초·중·고 전 과정에 있고, 추가 비용은 없어요. 비원어민은 영어 능력 시험을 봐야 해요.",
+      "knote": "국제 기독교 사역자 자녀를 위한 저렴한 교육이 목적이에요. 캠퍼스 방문은 다음 학년 입학 자격이 있는 가정으로 제한돼요.",
+      "cutoff": "유치원은 9월 1일 전에 만 5세가 되어야 지원할 수 있어요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [
+        "AP 2-D Art and Design",
+        "AP Biology",
+        "AP Calculus",
+        "AP Chemistry",
+        "AP Chinese Language and Culture",
+        "AP Computer Science Principles",
+        "AP Drawing",
+        "AP English Literature and Composition",
+        "AP European History",
+        "AP Physics 1",
+        "AP Physics 2",
+        "AP Psychology",
+        "AP Research",
+        "AP Seminar",
+        "AP Statistics",
+        "AP US History",
+        "AP World History: Modern"
+      ],
+      "uk": [],
+      "flags": [
+        "AP 과목 수가 본문(9개)과 목록(17개)이 달라요. 일부 과목은 해마다 개설되지 않을 수 있어요."
+      ]
+    }
+  },
+  {
+    "q": "Chiang Mai International School",
+    "status": "ok",
+    "name_en": "Chiang Mai International School",
+    "name_ko": "치앙마이 국제학교",
+    "short": "CMIS",
+    "country": "태국",
+    "city": "치앙마이",
+    "area": null,
+    "website": "https://cmis.ac.th/",
+    "founded": {
+      "v": 1954,
+      "src": "https://cmis.ac.th/"
+    },
+    "grades": {
+      "v": "Kindergarten through Grade 12",
+      "src": "https://cmis.ac.th/"
+    },
+    "system": {
+      "v": "American (standards-based American program, AP)",
+      "src": "https://cmis.ac.th/highschool"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "US High School Diploma"
+      ],
+      "src": [
+        "https://cmis.ac.th/highschool"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": [
+        "AP 2D Art & Design",
+        "AP 3D Art & Design",
+        "AP Biology",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Chemistry",
+        "AP Computer Science",
+        "AP Environmental Science",
+        "AP French",
+        "AP Human Geography",
+        "AP Macroeconomics",
+        "AP Microeconomics",
+        "AP Physics C - Mechanics",
+        "AP Precalculus",
+        "AP Psychology",
+        "AP World History"
+      ],
+      "src": "https://cmis.ac.th/highschool"
+    },
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "98% of the Class of 2024-25 accepted by 77 universities worldwide",
+      "src": "https://cmis.ac.th/"
+    },
+    "year_start": {
+      "v": "8월 (start of the school year in August)",
+      "src": "https://cmis.ac.th/apply"
+    },
+    "age_cutoff": {
+      "v": "Applicants must meet the applicable age requirements for their intended grade level by the start of the school year in August.",
+      "src": "https://cmis.ac.th/apply"
+    },
+    "admission_tests": {
+      "v": [
+        "in-person standardized entrance assessment",
+        "English-language proficiency per CMIS ELD guidelines"
+      ],
+      "src": "https://cmis.ac.th/apply"
+    },
+    "admission_steps": {
+      "v": [
+        "Create PowerSchool account and submit required information",
+        "Assessment (in-person, scheduled by Admissions Team)",
+        "Decision letter",
+        "2027-28: Application Period Nov 10, 2026 – Jan 15, 2027; Assessment from Feb 2027; Enrollment confirmation by April 2027"
+      ],
+      "src": "https://cmis.ac.th/apply"
+    },
+    "application_fee": {
+      "v": "non-refundable application fee of THB 5,000",
+      "src": "https://cmis.ac.th/apply"
+    },
+    "eal": {
+      "v": "Accepts a limited number of academically qualified non-native English speakers whose proficiency falls within CMIS English Language Development (ELD) guidelines, subject to space.",
+      "src": "https://cmis.ac.th/apply"
+    },
+    "language_policy": null,
+    "students": {
+      "v": "550 Current Students (homepage, current)",
+      "src": "https://cmis.ac.th/"
+    },
+    "nationalities": {
+      "v": "22+ Nationality Representatives (homepage, current)",
+      "src": "https://cmis.ac.th/"
+    },
+    "accreditation": {
+      "v": [
+        "WASC (since 1987)",
+        "College Board-authorized AP"
+      ],
+      "src": "https://cmis.ac.th/"
+    },
+    "boarding": null,
+    "korean_note": null,
+    "notes": "1954년 태국 그리스도교회 선교사들이 Chiang Mai Children's Center로 시작, 1985년 Chiang Mai International School로 정식 설립. HS Profile PDF(2024-25, 2025-26) 있음(미열람). 기숙사 언급 없음.",
+    "k": {
+      "name_ko": "치앙마이 국제학교",
+      "short": "CMIS",
+      "city": "치앙마이",
+      "area": null,
+      "grades": "Kindergarten~Grade 12",
+      "year_start": "8월",
+      "founded": 1954,
+      "system": "미국식",
+      "tests": [
+        "표준화 입학 평가(대면)",
+        "CMIS ELD 기준에 따른 영어 능력 평가"
+      ],
+      "steps": [
+        "PowerSchool 계정 생성 및 정보 입력",
+        "대면 평가(입학팀 일정 안내)",
+        "결정 통지서 발송",
+        "2027-28 지원 기간: 2026년 11월 10일~2027년 1월 15일, 평가 2027년 2월부터, 등록 확정 2027년 4월까지"
+      ],
+      "fee": "THB 5,000(환불 불가)",
+      "eal": "CMIS 영어 발달(ELD) 기준에 맞는 학업 능력이 있는 비원어민 학생을 자리가 있을 때 제한적으로 받아요.",
+      "knote": null,
+      "cutoff": "입학 학년의 나이 조건을 8월 학년 시작일까지 맞춰야 해요.",
+      "students": "재학생 550명(홈페이지, 현재 기준)",
+      "nationalities": "22개국 이상(홈페이지, 현재 기준)",
+      "results": "2024-25 졸업생 98%가 전 세계 77개 대학에 합격했어요.",
+      "langp": null,
+      "dp": [],
+      "ap": [
+        "AP 2D Art & Design",
+        "AP 3D Art & Design",
+        "AP Biology",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Chemistry",
+        "AP Computer Science",
+        "AP Environmental Science",
+        "AP French",
+        "AP Human Geography",
+        "AP Macroeconomics",
+        "AP Microeconomics",
+        "AP Physics C - Mechanics",
+        "AP Precalculus",
+        "AP Psychology",
+        "AP World History"
+      ],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Jakarta Intercultural School",
+    "status": "ok",
+    "name_en": "Jakarta Intercultural School",
+    "name_ko": "자카르타 인터컬처럴 스쿨",
+    "short": "JIS",
+    "country": "인도네시아",
+    "city": "자카르타",
+    "area": "Cilandak 등 캠퍼스",
+    "website": "https://www.jisedu.or.id/",
+    "founded": {
+      "v": 1951,
+      "src": "https://www.jisedu.or.id/about/75-birthday"
+    },
+    "grades": {
+      "v": "Early Years – Grade 12",
+      "src": "https://www.jisedu.or.id/admissions/guidelines"
+    },
+    "system": {
+      "v": "Mixed (JIS courses + IB Diploma + AP + IB CP)",
+      "src": "https://www.jisedu.or.id/admissions/guidelines"
+    },
+    "programmes": {
+      "v": [
+        "IB DP",
+        "IB CP",
+        "AP",
+        "AP Capstone Diploma",
+        "AP International Diploma"
+      ],
+      "src": [
+        "https://www.jisedu.or.id/admissions/guidelines",
+        "https://www.jisedu.or.id/academics/ib-ap-pathways"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (Lane 3 applications are for August enrollment only; EY placement age as of September 1)",
+      "src": "https://www.jisedu.or.id/admissions/guidelines"
+    },
+    "age_cutoff": {
+      "v": "In the Early Years Program, placement is based on the student's age as of September 1 of the intended school year. From Grade 1 onward, placement is based on grade levels already completed at an accredited school.",
+      "src": "https://www.jisedu.or.id/admissions/guidelines"
+    },
+    "admission_tests": {
+      "v": [
+        "online entrance test for Grades 3-10 (English and math)",
+        "English proficiency test for students whose first language is not English",
+        "interview in some cases"
+      ],
+      "src": "https://www.jisedu.or.id/admissions/faq"
+    },
+    "admission_steps": {
+      "v": [
+        "Inquire",
+        "Visit",
+        "Apply online (application fee due on submission)",
+        "Entrance/English tests",
+        "Admissions Committee review and grade placement"
+      ],
+      "src": "https://www.jisedu.or.id/admissions/guidelines"
+    },
+    "application_fee": {
+      "v": "IDR 5,543,800 per student, non-transferable and non-refundable, due upon submission (2026-27 fee schedule)",
+      "src": "https://www.jisedu.or.id/admissions/fees"
+    },
+    "eal": {
+      "v": "EAL support offered; admission of students with language needs decided case-by-case; EAL program capacity can be full. One-time EAL fee IDR 89,148,000 for students requiring EAL support (2026-27).",
+      "src": "https://www.jisedu.or.id/admissions/fees"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": {
+      "v": "over 70 nationalities (year not stated)",
+      "src": "https://www.jisedu.or.id/about"
+    },
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "Application Lane 1: dependents of employees of founding embassies (US, UK, Australia) and JIS faculty; Lane 2: expatriate or host country students from overseas; Lane 3: students transferring from Greater Jakarta schools (August enrollment only). Legal status: yayasan operating as SPK (Satuan Pendidikan Kerjasama).",
+      "src": "https://www.jisedu.or.id/admissions/guidelines"
+    },
+    "notes": "Cloudflare로 브라우저 열람. 1951년 9월 1일 International School of Djakarta로 개교. 인증기관 이름은 about 페이지 텍스트에 나열되지 않아 null. 기숙사 언급 없음.",
+    "k": {
+      "name_ko": "자카르타 인터컬처럴 스쿨",
+      "short": "JIS",
+      "city": "자카르타",
+      "area": "칠란닥(Cilandak) 등 캠퍼스",
+      "grades": "Early Years~Grade 12",
+      "year_start": "8월",
+      "founded": 1951,
+      "system": "복합",
+      "tests": [
+        "온라인 입학 시험(3~10학년, 영어·수학)",
+        "영어 능력 시험(모국어가 영어가 아닌 학생)",
+        "경우에 따라 면접"
+      ],
+      "steps": [
+        "문의",
+        "학교 방문",
+        "온라인 지원(지원비는 제출 시 납부)",
+        "입학·영어 시험",
+        "입학위원회 검토 및 학년 배정"
+      ],
+      "fee": "IDR 5,543,800/학생(2026-27 기준, 양도·환불 불가)",
+      "eal": "EAL 지원이 있고, 언어 지원이 필요한 학생은 개별로 검토해요. EAL 프로그램은 정원이 찰 수 있어요. 2026-27 EAL 일회성 비용은 IDR 89,148,000이에요.",
+      "knote": "지원 방식은 3가지예요. 1순위는 설립 대사관(미국·영국·호주) 직원 자녀와 JIS 교직원, 2순위는 해외에서 온 외국인 또는 현지 학생, 3순위는 대자카르타 학교에서 전학 오는 학생이에요(8월 입학만 가능).",
+      "cutoff": "유치원 과정은 9월 1일 기준 나이로 배정하고, 1학년부터는 이미 마친 학년에 따라 배정해요.",
+      "students": null,
+      "nationalities": "70개국 이상(기준연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "British School Jakarta",
+    "status": "ok",
+    "name_en": "British School Jakarta",
+    "name_ko": "브리티시 스쿨 자카르타",
+    "short": "BSJ",
+    "country": "인도네시아",
+    "city": "자카르타 남부(탕그랑 슬라탄)",
+    "area": "빈타로(Bintaro)",
+    "website": "https://www.bsj.sch.id/",
+    "founded": null,
+    "grades": {
+      "v": "Kindergarten – Year 13",
+      "src": "https://www.bsj.sch.id/about"
+    },
+    "system": {
+      "v": "Mixed (British primary; IB MYP and IB DP/CP in secondary)",
+      "src": "https://www.bsj.sch.id/learning/ib-dp"
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "IB DP",
+        "IB CP"
+      ],
+      "src": [
+        "https://www.bsj.sch.id/learning/ib-myp",
+        "https://www.bsj.sch.id/learning/ib-dp"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "Class of 2024 IB DP: average score 35 points (global average 30), 97% pass rate, average grade 5.53; IB CP: 100% pass rate, average grade 5.5",
+      "src": "https://www.bsj.sch.id/learning/ib-dp"
+    },
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "Kindergarten: \"Getting to know you\" meeting",
+        "Years 1-2: PLT meeting (speaking, listening, numeracy)",
+        "Years 3-6: CAT4 (또는 NGMT), writing sample, PLT meeting",
+        "Years 7-11: CAT4, NGRT and SLT interview",
+        "Years 12-13: CAT4 and SLT interview",
+        "WIDA English proficiency test if applicable"
+      ],
+      "src": "https://www.bsj.sch.id/admissions/apply"
+    },
+    "admission_steps": {
+      "v": [
+        "Begin Your Application (form + non-refundable application fee)",
+        "Submit Supporting Documents (reports, references, learning support records if any)",
+        "Entry Assessment",
+        "Application Decision (Head of Primary or Head of Secondary)"
+      ],
+      "src": "https://www.bsj.sch.id/admissions/apply"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "Students may be required to complete a WIDA English proficiency test to determine appropriate support levels.",
+      "src": "https://www.bsj.sch.id/admissions/apply"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "CIS",
+        "IB",
+        "WASC (joint reaccreditation July 2023, until 2028)"
+      ],
+      "src": "https://www.bsj.sch.id/about"
+    },
+    "boarding": null,
+    "korean_note": null,
+    "notes": "Cloudflare로 브라우저 열람. admissions 페이지는 Years 3-6에 NGMT, apply 페이지는 CAT4로 표기가 서로 다름. 설립 연도·학생 수·원서비 금액 텍스트 확인 못함. School Profile 2025-2026 문서 있음(미열람).",
+    "k": {
+      "name_ko": "브리티시 스쿨 자카르타",
+      "short": "BSJ",
+      "city": "자카르타 남부(탕그랑 슬라탄)",
+      "area": "빈타로(Bintaro)",
+      "grades": "Kindergarten~Year 13",
+      "year_start": null,
+      "founded": null,
+      "system": "복합",
+      "tests": [
+        "유치원: 면담(Getting to know you)",
+        "1~2학년: PLT 면담(말하기·듣기·수 감각)",
+        "3~6학년: CAT4 또는 NGMT, 쓰기 샘플, PLT 면담",
+        "7~11학년: CAT4, NGRT, SLT 면접",
+        "12~13학년: CAT4, SLT 면접",
+        "필요 시 WIDA 영어 능력 시험"
+      ],
+      "steps": [
+        "지원서 작성 및 지원비 납부(환불 불가)",
+        "서류 제출(성적표, 추천서, 학습 지원 기록 등)",
+        "입학 평가",
+        "지원 결정(초등부 또는 중등부 책임자)"
+      ],
+      "fee": null,
+      "eal": "영어 지원 수준을 정하기 위해 WIDA 영어 능력 시험을 치를 수 있어요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": "2024년 졸업생 IB DP 평균 35점(세계 평균 30점), 합격률 97%, 평균 등급 5.53이에요. IB CP는 합격률 100%, 평균 등급 5.5예요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "3~6학년 시험이 CAT4와 NGMT로 다르게 적혀 있어요. 원문 확인이 필요해요."
+      ]
+    }
+  },
+  {
+    "q": "ACG School Jakarta",
+    "status": "ok",
+    "name_en": "ACG School Jakarta",
+    "name_ko": "ACG 스쿨 자카르타",
+    "short": "ACG Jakarta",
+    "country": "인도네시아",
+    "city": "자카르타 남부",
+    "area": "Pasar Minggu (Jati Padang)",
+    "website": "https://www.jakarta.acgedu.com/",
+    "founded": null,
+    "grades": {
+      "v": "Kindergarten; Primary School Ages 5-10; Secondary School Ages 11-16 (Cambridge IGCSE Ages 14-16); IB Diploma Programme Ages 16-18",
+      "src": "https://www.jakarta.acgedu.com/"
+    },
+    "system": {
+      "v": "Mixed (IB PYP in Kindergarten/Primary, Cambridge IGCSE Years 7-11, IB DP)",
+      "src": "https://www.jakarta.acgedu.com/our-school/about-us"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IGCSE (Cambridge)",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.jakarta.acgedu.com/ib-international-baccalaureate",
+        "https://www.jakarta.acgedu.com/cambridge-IGCSE",
+        "https://www.jakarta.acgedu.com/our-school/about-us"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "2025 IB Exam Results: 34 Average Point Score (homepage); over 400 Cambridge and IB Awards since 1994",
+      "src": "https://www.jakarta.acgedu.com/"
+    },
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "interview with Principal or senior Administration Team member (~30 minutes)",
+        "English language assessment (may be asked)"
+      ],
+      "src": "https://www.jakarta.acgedu.com/admissions/admissions-process"
+    },
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": {
+      "v": "English language learner (ELL) support; English ability assessed via formal interview and previous academic records.",
+      "src": "https://www.acgedu.com/our-schools/jakarta"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": {
+      "v": "students from more than 30 different countries (year not stated)",
+      "src": "https://www.jakarta.acgedu.com/admissions/faqs"
+    },
+    "accreditation": {
+      "v": [
+        "IB (authorised)",
+        "Cambridge International School",
+        "Indonesian education authorities",
+        "CIS Member (not accredited)"
+      ],
+      "src": "https://www.jakarta.acgedu.com/our-school/about-us"
+    },
+    "boarding": null,
+    "korean_note": null,
+    "notes": "Inspired 교육그룹 소속. ACG 그룹 사이트(acgedu.com)와 별도의 학교 사이트 jakarta.acgedu.com 사용. 연혁 연도 숫자가 페이지 텍스트에 없어 founded null(홈페이지 \"since 1994\"는 수상 집계 기준). IB 페이지에는 PYP·MYP·DP를, about 페이지에는 Years 7-11 Cambridge를 적어 MYP 운영 범위는 불명확. 원서비·나이 기준 미확인.",
+    "k": {
+      "name_ko": "ACG 스쿨 자카르타",
+      "short": "ACG Jakarta",
+      "city": "자카르타 남부",
+      "area": "파사르 밍구(Jati Padang)",
+      "grades": "Kindergarten~IB DP(5~18세)",
+      "year_start": null,
+      "founded": null,
+      "system": "복합",
+      "tests": [
+        "교장 또는 행정팀 면접(약 30분)",
+        "영어 능력 평가(요청 시)"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": "영어 학습자(ELL) 지원이 있어요. 영어 능력은 공식 면접과 이전 학업 기록으로 확인해요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": "30개국 이상(기준연도 미표기)",
+      "results": "2025년 IB 시험 평균 점수 34점이에요. 1994년 이후 케임브리지와 IB 수상이 400건 이상이에요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "IB MYP 운영 범위가 페이지마다 달라요(IB 페이지는 MYP 포함, 소개 페이지는 Years 7-11 케임브리지). 확인이 필요해요."
+      ]
+    }
+  },
+  {
+    "q": "Sinarmas World Academy",
+    "status": "ok",
+    "name_en": "Sinarmas World Academy",
+    "name_ko": "시나르마스 월드 아카데미",
+    "short": "SWA",
+    "country": "인도네시아",
+    "city": "탕그랑 슬라탄(자카르타 근교)",
+    "area": "BSD City",
+    "website": "https://www.swa-jkt.com/en",
+    "founded": {
+      "v": 2008,
+      "src": "https://www.swa-jkt.com/en/about-us"
+    },
+    "grades": {
+      "v": "Early Years, Elementary School, Middle Years, IB Diploma (Grade 12)",
+      "src": "https://www.swa-jkt.com/en/admissions/faq"
+    },
+    "system": {
+      "v": "Mixed (EYFS, Cambridge, IB)",
+      "src": "https://www.swa-jkt.com/en/admissions/faq"
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "IB DP",
+        "IGCSE",
+        "EYFS"
+      ],
+      "src": [
+        "https://www.swa-jkt.com/en/academics/ib-diploma-programme",
+        "https://www.swa-jkt.com/en/admissions/faq"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": {
+      "v": [
+        "Online application (Begin Your Application)",
+        "Admission requests accommodated at any time"
+      ],
+      "src": "https://www.swa-jkt.com/en/admissions/faq"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": {
+      "v": "While English is the primary language, Bahasa Indonesia, Chinese and Korean are all supported at language and literature as well as language acquisition levels.",
+      "src": "https://www.swa-jkt.com/en/admissions/faq"
+    },
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "Korean is supported at Language and Literature and Language Acquisition levels.",
+      "src": "https://www.swa-jkt.com/en/admissions/faq"
+    },
+    "notes": "사이트가 JS 렌더링이라 브라우저로 열람. 설립 2008은 about-us 페이지 제목(\"IB School Since 2008\")에서 확인. 입학 시험·원서비·나이 기준·학생 수·인증기관 텍스트 확인 못함. 2025 IB 결과는 홈페이지 이미지라 미확인.",
+    "k": {
+      "name_ko": "시나르마스 월드 아카데미",
+      "short": "SWA",
+      "city": "탕그랑 슬라탄(자카르타 근교)",
+      "area": "BSD시티",
+      "grades": "Early Years~Grade 12",
+      "year_start": null,
+      "founded": 2008,
+      "system": "복합",
+      "tests": [],
+      "steps": [
+        "온라인 지원(Begin Your Application)",
+        "입학 요청은 연중 언제든 접수"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "영어가 기본 언어이고, 인도네시아어, 중국어, 한국어를 언어·문학과 언어 습득 수준에서 지원해요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Mentari Intercultural School Jakarta",
+    "status": "ok",
+    "name_en": "Mentari Intercultural School Jakarta",
+    "name_ko": "멘타리 인터컬처럴 스쿨 자카르타",
+    "short": "MISJ",
+    "country": "인도네시아",
+    "city": "자카르타",
+    "area": null,
+    "website": "https://www.mentarischool.com/mis-jakarta",
+    "founded": {
+      "v": "1994 (운영 재단 YPAI 설립 연도)",
+      "src": "https://www.mentarischool.com/mis-story"
+    },
+    "grades": null,
+    "system": {
+      "v": "IB + Indonesian National Curriculum (blended)",
+      "src": "https://www.mentarischool.com/mis-jakarta"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "Indonesian National Curriculum"
+      ],
+      "src": [
+        "https://www.mentarischool.com/mis-jakarta"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "공식 사이트 mentarischool.com(그룹 사이트, 자카르타·빈타로·그랜드 수랴 캠퍼스). MIS Jakarta는 \"full IB World School\"로 PYP·MYP·DP와 국가교육과정 병행. 1994년은 재단(YPAI) 설립 연도로 학교 캠퍼스 개교 연도와 다를 수 있음. 입학 절차·시험·원서비·나이 기준·EAL·학생 수·인증은 사이트 텍스트에 없어 null. 온라인 입학 페이지에는 High School(Grades 7-11) 등록 양식 링크만 있음(그랜드 수랴 캠퍼스 표기).",
+    "k": {
+      "name_ko": "멘타리 인터컬처럴 스쿨 자카르타",
+      "short": "MISJ",
+      "city": "자카르타",
+      "area": null,
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": "복합",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "1994년은 운영 재단(YPAI) 설립 연도라 학교 개교 연도로 쓰지 않았어요."
+      ]
+    }
+  },
+  {
+    "q": "Green School Bali",
+    "status": "ok",
+    "name_en": "Green School Bali",
+    "name_ko": "그린스쿨 발리",
+    "short": "Green School",
+    "country": "인도네시아",
+    "city": "발리",
+    "area": "바둥 아비안세말(Sibang Kaja, Ayung River)",
+    "website": "https://bali.greenschool.org/",
+    "founded": {
+      "v": 2008,
+      "src": "https://bali.greenschool.org/about-us/"
+    },
+    "grades": {
+      "v": "Pre-K to Grade 12 (ages 3 to 18)",
+      "src": "https://bali.greenschool.org/admissions/"
+    },
+    "system": {
+      "v": "Mixed (home-grown Green Literacies Framework; WASC-accredited U.S. High School Diploma)",
+      "src": "https://bali.greenschool.org/learning-program/"
+    },
+    "programmes": {
+      "v": [
+        "US High School Diploma (WASC accredited)"
+      ],
+      "src": [
+        "https://bali.greenschool.org/learning-program/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (application for August 2026-27)",
+      "src": "https://bali.greenschool.org/admissions/"
+    },
+    "age_cutoff": {
+      "v": "Online application has a built-in grade calculator based on the child's age and intended time of enrollment (구체 기준일 미기재).",
+      "src": "https://bali.greenschool.org/admissions/"
+    },
+    "admission_tests": null,
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": {
+      "v": "Early Years (ages 3-5) may enter with limited or no English; Primary (ages 6-10) with limited English may benefit from the Green School English Programme before entering; Middle/High School (ages 11-16) need intermediate to advanced English.",
+      "src": "https://bali.greenschool.org/admissions/"
+    },
+    "language_policy": null,
+    "students": {
+      "v": "Nearly 500 students, 290 graduates since 2013 (about-us); over 500 full-time students (admissions page) (year not stated)",
+      "src": "https://bali.greenschool.org/about-us/"
+    },
+    "nationalities": {
+      "v": "40 nationalities (year not stated)",
+      "src": "https://bali.greenschool.org/about-us/"
+    },
+    "accreditation": {
+      "v": [
+        "WASC"
+      ],
+      "src": "https://bali.greenschool.org/high-school/"
+    },
+    "boarding": null,
+    "korean_note": null,
+    "notes": "2008년 9월 90명으로 개교. 운영법인 Yayasan Kul Kul. IB·AP 개설 언급 없음. 입학 절차 상세·원서비는 별도 Application Process/Prospectus 문서(미열람). 학생 수가 페이지마다 다름(nearly 500 / over 500).",
+    "k": {
+      "name_ko": "그린스쿨 발리",
+      "short": "Green School",
+      "city": "발리",
+      "area": "바둥 아비안세말(Sibang Kaja)",
+      "grades": "Pre-K~Grade 12(3~18세)",
+      "year_start": "8월",
+      "founded": 2008,
+      "system": "복합",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": "3~5세는 영어가 적어도 입학할 수 있어요. 6~10세는 영어가 조금 부족하면 입학 전 Green School 영어 프로그램을 들을 수 있어요. 11~16세 중·고등부는 중급 이상 영어가 필요해요.",
+      "knote": null,
+      "cutoff": null,
+      "students": "500명 안팎(기준연도 미표기)",
+      "nationalities": "40개국(기준연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학년 배정 기준일이 원문에 없어요(온라인 지원서 계산기만 안내).",
+        "학생 수 표기가 페이지마다 달라요(nearly 500, over 500)."
+      ]
+    }
+  },
+  {
+    "q": "International School of Phnom Penh",
+    "status": "ok",
+    "name_en": "International School of Phnom Penh",
+    "name_ko": "프놈펜 국제학교",
+    "short": "ISPP",
+    "country": "캄보디아",
+    "city": "프놈펜",
+    "area": null,
+    "website": "https://www.ispp.edu.kh/",
+    "founded": {
+      "v": 1989,
+      "src": "https://www.ispp.edu.kh/about/"
+    },
+    "grades": {
+      "v": "From 3 years old to Grade 12 (Early Years 1 – Grade 12)",
+      "src": "https://www.ispp.edu.kh/about/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.ispp.edu.kh/about/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "IB Certificates",
+        "ISPP High School Diploma"
+      ],
+      "src": [
+        "https://www.ispp.edu.kh/about/school-history/",
+        "https://www.ispp.edu.kh/learning/ib-diploma-programme/"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "Our graduates consistently achieve Diploma results above global and regional averages (수치 미기재)",
+      "src": "https://www.ispp.edu.kh/learning/ib-diploma-programme/"
+    },
+    "year_start": null,
+    "age_cutoff": {
+      "v": "Children should be the corresponding age by September 1st: Early Years 1: 3; Early Years 2: 4; Kindergarten: 5; Grade 1: 6; ... Grade 6: 11 ... Grade 12: 17. Limited Pre-Early Years spaces for children turning three between September 1st and December 31st.",
+      "src": "https://www.ispp.edu.kh/join-ispp/admissions-overview/"
+    },
+    "admission_tests": {
+      "v": [
+        "no entrance exam stated; review of previous academic reports and school recommendations",
+        "English language test for some students"
+      ],
+      "src": "https://www.ispp.edu.kh/join-ispp/admissions-overview/"
+    },
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": {
+      "v": "Depending on grade level, students still building English may spend time in the EAL programme until they show grade-level confidence in listening, speaking, reading and writing.",
+      "src": "https://www.ispp.edu.kh/join-ispp/admissions-overview/"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": {
+      "v": "more than 50 nationalities (year not stated)",
+      "src": "https://www.ispp.edu.kh/about/"
+    },
+    "accreditation": {
+      "v": [
+        "WASC",
+        "CIS",
+        "IB"
+      ],
+      "src": "https://www.ispp.edu.kh/about/school-history/"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "Nationality balance policy: Cambodian students capped at 30% of total enrolment; any other individual nationality limited to 15%. Students must live with a parent or legal guardian. Principals review placement for students relocating from different calendars such as South Korea.",
+      "src": "https://www.ispp.edu.kh/join-ispp/admissions-overview/"
+    },
+    "notes": "캄보디아 최초 국제학교(1989), 학부모 소유 비영리. DP 인가 후 2001 MYP, 2004 PYP 인가. year_start는 학사력 페이지에서 직접 확인 못해 추정 문구 포함 — 사용 시 주의. 원서비 금액은 School Fees 페이지(미열람).",
+    "k": {
+      "name_ko": "프놈펜 국제학교",
+      "short": "ISPP",
+      "city": "프놈펜",
+      "area": null,
+      "grades": "Early Years 1(3세)~Grade 12",
+      "year_start": null,
+      "founded": 1989,
+      "system": "IB",
+      "tests": [
+        "이전 학교 성적과 추천서 검토(입학 시험 없음)",
+        "일부 학생 영어 능력 시험"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": "학년에 따라 영어 실력을 쌓는 중인 학생은 듣기·말하기·읽기·쓰기에 자신이 붙을 때까지 EAL 프로그램을 들을 수 있어요.",
+      "knote": "캄보디아 학생은 전체 정원의 30%를 넘지 않고, 그 밖의 개별 국적은 15%를 넘지 않아요. 학생은 부모 또는 법적 보호자와 함께 살아야 해요. 한국 등 다른 학사력에서 옮기는 학생은 교장이 배정을 검토해요.",
+      "cutoff": "9월 1일 기준 나이로 배정해요. 예: Early Years 1은 3세, 유치원은 5세, 1학년은 6세, Grade 12는 17세예요.",
+      "students": null,
+      "nationalities": "50개국 이상(기준연도 미표기)",
+      "results": "졸업 DP 성적이 세계 및 지역 평균보다 높다고 소개해요(수치 미기재).",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Northbridge International School Cambodia",
+    "status": "ok",
+    "name_en": "Northbridge International School Cambodia",
+    "name_ko": "노스브리지 국제학교 캄보디아",
+    "short": "NISC",
+    "country": "캄보디아",
+    "city": "프놈펜",
+    "area": "프놈펜 서부",
+    "website": "https://www.nordangliaeducation.com/nisc-cambodia",
+    "founded": {
+      "v": 1997,
+      "src": "https://www.nordangliaeducation.com/nisc-cambodia/about-us"
+    },
+    "grades": {
+      "v": "Early Years – Grade 12 (IB Diploma)",
+      "src": "https://www.nordangliaeducation.com/nisc-cambodia"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.nordangliaeducation.com/nisc-cambodia"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.nordangliaeducation.com/nisc-cambodia",
+        "https://www.nordangliaeducation.com/nisc-cambodia/academic-excellence/secondary"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "Early Years: in-class assessment with peers",
+        "meeting with school head (Primary and Secondary)"
+      ],
+      "src": "https://www.nordangliaeducation.com/nisc-cambodia/admissions"
+    },
+    "admission_steps": {
+      "v": [
+        "Make an enquiry",
+        "Visit us (school tour on campus or virtual)",
+        "Submit an application (accepted all year round)",
+        "Placement offer"
+      ],
+      "src": "https://www.nordangliaeducation.com/nisc-cambodia/admissions"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "Specialist support through an English as an Additional Language (EAL) programme that accelerates language development.",
+      "src": "https://www.nordangliaeducation.com/nisc-cambodia/admissions"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": {
+      "v": "more than 40 different nationalities (year not stated)",
+      "src": "https://www.nordangliaeducation.com/nisc-cambodia/about-us"
+    },
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "Nord Anglia Education 소속, 공식 사이트는 nordangliaeducation.com/nisc-cambodia(nisc.edu.kh 리디렉트). 8헥타르 캠퍼스. 입학팀 영어·크메르어·중국어 지원. IB 결과 수치·원서비·나이 기준·인증 텍스트 확인 못함. 기숙사 언급 없음.",
+    "k": {
+      "name_ko": "노스브리지 국제학교 캄보디아",
+      "short": "NISC",
+      "city": "프놈펜",
+      "area": "프놈펜 서부",
+      "grades": "Early Years~Grade 12(IB 디플로마)",
+      "year_start": null,
+      "founded": 1997,
+      "system": "IB",
+      "tests": [
+        "유아 과정: 또래와 함께하는 교실 평가",
+        "초등·중등: 교장 면담"
+      ],
+      "steps": [
+        "문의",
+        "방문(캠퍼스 또는 화상 투어)",
+        "지원서 제출(연중 접수)",
+        "배정 제안"
+      ],
+      "fee": null,
+      "eal": "EAL(추가 언어로서의 영어) 프로그램으로 언어 발달을 돕는 전문 지원이 있어요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": "40개국 이상(기준연도 미표기)",
+      "results": null,
+      "langp": "입학팀이 영어, 크메르어, 중국어로 응대해요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "International School of Ulaanbaatar",
+    "status": "ok",
+    "name_en": "International School of Ulaanbaatar",
+    "name_ko": "울란바토르 국제학교",
+    "short": "ISU",
+    "country": "몽골",
+    "city": "울란바토르",
+    "area": null,
+    "website": "https://isumongolia.edu.mn/",
+    "founded": {
+      "v": 1992,
+      "src": "https://isumongolia.edu.mn/p/history"
+    },
+    "grades": {
+      "v": "Pre-School to Grade 12",
+      "src": "https://isumongolia.edu.mn/p/about-isu"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://isumongolia.edu.mn/p/accreditation"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://isumongolia.edu.mn/p/accreditation"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "placement test",
+        "interview with parents and student (after admissions test result)"
+      ],
+      "src": "https://isumongolia.edu.mn/p/admission-faqs"
+    },
+    "admission_steps": {
+      "v": [
+        "1 Application (online account, Parent Portal forms)",
+        "2 Documents & Placement Test",
+        "3 Evaluation & Acceptance",
+        "4 Enrolment & Fees (security deposit within 10 business days of acceptance)"
+      ],
+      "src": "https://isumongolia.edu.mn/p/admissions"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "IB (full authorization 2004, IB Continuum School)",
+        "CIS",
+        "NEASC",
+        "Mongolian Ministry of Education (certified 1997)"
+      ],
+      "src": "https://isumongolia.edu.mn/p/accreditation"
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://isumongolia.edu.mn/p/about-isu"
+    },
+    "korean_note": null,
+    "notes": "\"independent, non-profit, co-educational day school\". DP 과목 페이지는 과목군 설명만 있고 개별 과목명 없음. 인증 페이지 문구가 오래됨(\"last re-accredited in 2016\"). 원서비·나이 기준·EAL·학생/국적 수 미확인. year_start 값은 개교 월이라 참고용.",
+    "k": {
+      "name_ko": "울란바토르 국제학교",
+      "short": "ISU",
+      "city": "울란바토르",
+      "area": null,
+      "grades": "Pre-School~Grade 12",
+      "year_start": null,
+      "founded": 1992,
+      "system": "IB",
+      "tests": [
+        "배치 시험",
+        "부모·학생 면접(입학 시험 결과 후)"
+      ],
+      "steps": [
+        "온라인 계정으로 신청(학부모 포털 양식)",
+        "서류 제출과 배치 시험",
+        "평가 및 합격 통보",
+        "등록 및 수업료(합격 후 10영업일 내 보증금)"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "DP 과목 페이지에 개별 과목명이 없어 dp를 비웠어요."
+      ]
+    }
+  }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "q": "Busan International Foreign School|부산",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH A LIT",
+    "MUSIC",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "GLOB. POL",
+    "SPANISH B",
+    "ENGLISH B",
+    "CHEMISTRY",
+    "DESIGN TECH.",
+    "THEATRE",
+    "THEORY KNOWL.",
+    "JAPANES A LIT",
+    "RUSSIAN A LIT",
+    "CHINESE A LIT",
+    "NORWEGI A LIT",
+    "PORTUGU A LIT",
+    "MONGOLI A LIT",
+    "KOREAN A LAL",
+    "KOREAN B"
+   ],
+   "src": "https://www.ibo.org/en/school/002751"
+  },
+  "founded": {
+   "v": "1983 (International School of Pusan으로 1983년 9월 개교; 2010-08-23 BIFS로 기장 캠퍼스 개교)",
+   "src": "https://www.isbusan.org/the-bifs-story"
+  }
+ },
+ {
+  "q": "Busan Foreign School|부산",
+  "ap_courses": {
+   "v": [
+    "AP Seminar",
+    "AP Research",
+    "AP English Language & Composition",
+    "AP Calculus AB",
+    "AP Calculus BC",
+    "AP Statistic",
+    "AP World History: Modern",
+    "AP Psychology",
+    "AP Macroeconomics",
+    "AP Physics 2: Algebra-based",
+    "AP Biology",
+    "AP Computer Science Principles",
+    "AP Computer Science A",
+    "AP Drawing",
+    "AP 2-D Art and Design",
+    "AP Spanish"
+   ],
+   "src": "https://busanforeignschool.org/mshs"
+  }
+ },
+ {
+  "q": "Gwangju Foreign School|광주",
+  "programmes": {
+   "v": [
+    "US college preparatory (CCSS, AERO Common Core Plus, NGSS)",
+    "AP"
+   ],
+   "src": [
+    "https://gwangjuinternationalschool.org/academics/curriculum",
+    "https://gwangjuinternationalschool.org/academics"
+   ]
+  }
+ },
+ {
+  "q": "Hyundai Foreign School|울산",
+  "programmes": {
+   "v": [
+    "UK National Curriculum (Maths·English)",
+    "International Primary Curriculum (Years 1–6)",
+    "International Middle Years Curriculum (Years 7–9)"
+   ],
+   "src": [
+    "https://uhis.or.kr/explore-uhis"
+   ]
+  }
+ },
+ {
+  "q": "Geoje International School|거제",
+  "igcse_alevel_subjects": {
+   "v": [
+    "IGCSE (Years 10–11, 최대 8과목) 필수: English, Mathematics, Science, Global Perspectives",
+    "IGCSE 선택 예: Computing, Physical Education, French, Art, Music",
+    "A Level (Years 12–13, 최대 4과목): Physics, Chemistry, Mathematics, English, Global Perspectives and Research, Economics, Art, Music, Computer Science"
+   ],
+   "src": "https://www.atherton.sc.kr/academics"
+  }
+ }
+]

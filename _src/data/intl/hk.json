@@ -1,0 +1,2089 @@
+[
+  {
+    "q": "Hong Kong International School",
+    "status": "ok",
+    "name_en": "Hong Kong International School",
+    "name_ko": "홍콩 국제학교",
+    "short": "HKIS",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "리펄스베이·타이탐",
+    "website": "https://www.hkis.edu.hk/",
+    "founded": {
+      "v": 1966,
+      "src": "https://www.hkis.edu.hk/about-hkis/history-future"
+    },
+    "grades": {
+      "v": "Reception One (age 4) – Grade 12",
+      "src": "https://www.hkis.edu.hk/userfiles/hkismvc/documents/About/HKIS%20Fact%20Sheet%20-%20Nov%202024.pdf"
+    },
+    "system": {
+      "v": "American",
+      "src": "http://www.hkis.edu.hk/userfiles/hkismvc/documents/High%20School/Updated%20Single%20Digital%20Version%20-%20HS%20Academic%20Profile.pdf"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "AP Capstone",
+        "US High School Diploma"
+      ],
+      "src": [
+        "https://handbook.hkis.edu.hk/advanced-placement-philosophy-and-program"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": [
+        "AP Biology",
+        "AP Business with Personal Finance",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Capstone Seminar",
+        "AP Chemistry",
+        "AP Chinese Language & Culture",
+        "AP Computer Science Principles",
+        "AP Economics",
+        "AP English Language & Composition",
+        "AP English Literature & Composition",
+        "AP Environmental Science",
+        "AP European History",
+        "AP Government & Politics",
+        "AP Human Geography",
+        "AP Physics 1",
+        "AP Physics 2",
+        "AP Statistics",
+        "AP French Language & Culture",
+        "AP Spanish Language & Culture",
+        "AP Physics C: Electricity and Magnetism",
+        "AP Physics C: Mechanics"
+      ],
+      "src": "https://handbook.hkis.edu.hk/course-offerings"
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "R1–R2: fine/gross motor, developmental readiness, English",
+        "G1–2: phonics, numeracy, English",
+        "G3–12: standardized computerized adaptive assessment (math, reading, writing, oral language)"
+      ],
+      "src": "https://www.hkis.edu.hk/admissions/how-to-apply"
+    },
+    "admission_steps": {
+      "v": [
+        "online application (OpenApply) + application fee + Family Questionnaire + documents",
+        "review by Enrollment Management Team",
+        "pre-entry assessment (select applicants)",
+        "application review and decision (wait pool)"
+      ],
+      "src": "https://www.hkis.edu.hk/admissions/how-to-apply"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "Over 3,000 students in 2025-26; 869 in High School (HS Academic Profile)",
+      "src": "https://handbook.hkis.edu.hk/background-of-hkis"
+    },
+    "nationalities": {
+      "v": "40% U.S., 19% Hong Kong, 41% other countries (2025-26); class of 2027: 209 students from 18 countries",
+      "src": "https://handbook.hkis.edu.hk/background-of-hkis"
+    },
+    "accreditation": {
+      "v": [
+        "WASC"
+      ],
+      "src": "http://www.hkis.edu.hk/userfiles/hkismvc/documents/High%20School/Updated%20Single%20Digital%20Version%20-%20HS%20Academic%20Profile.pdf"
+    },
+    "boarding": {
+      "v": false,
+      "src": "http://www.hkis.edu.hk/userfiles/hkismvc/documents/High%20School/Updated%20Single%20Digital%20Version%20-%20HS%20Academic%20Profile.pdf"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "기독교(LCMS) 계열 비영리 주간학교. AP 개설 수는 자료마다 25/26/29로 다름(Fact Sheet 2024: 25, HS Academic Profile: 26, handbook: 29). AP 목록은 handbook 과목표 발췌분(전체 아님). 지원 마감 Primary 10/1, Secondary 11/1(2026).",
+    "k": {
+      "name_ko": "홍콩 국제학교",
+      "short": "HKIS",
+      "city": "홍콩",
+      "area": "리펄스베이·타이탐",
+      "grades": "Reception One(만 4세)~Grade 12",
+      "year_start": null,
+      "founded": 1966,
+      "system": "미국식",
+      "tests": [
+        "발달 준비도 평가(R1~R2)",
+        "파닉스·수리·영어 평가(G1~2)",
+        "표준화 적응형 평가(G3~12)"
+      ],
+      "steps": [
+        "온라인 지원서·지원비·가족 설문·서류 제출",
+        "입학관리팀 검토",
+        "입학 전 평가(선발 대상자)",
+        "심사 및 합격 결정(대기자 명단)"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "3,000명 이상(2025-26 기준, 고등부 869명)",
+      "nationalities": "미국 40%, 홍콩 19%, 기타 41%(2025-26 기준)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [
+        "AP Biology",
+        "AP Business with Personal Finance",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Capstone Seminar",
+        "AP Chemistry",
+        "AP Chinese Language & Culture",
+        "AP Computer Science Principles",
+        "AP Economics",
+        "AP English Language & Composition",
+        "AP English Literature & Composition",
+        "AP Environmental Science",
+        "AP European History",
+        "AP Government & Politics",
+        "AP Human Geography",
+        "AP Physics 1",
+        "AP Physics 2",
+        "AP Statistics",
+        "AP French Language & Culture",
+        "AP Spanish Language & Culture",
+        "AP Physics C: Electricity and Magnetism",
+        "AP Physics C: Mechanics"
+      ],
+      "uk": [],
+      "flags": [
+        "AP 개설 수가 자료마다 달라(25~29) 목록은 일부예요"
+      ]
+    }
+  },
+  {
+    "q": "Canadian International School of Hong Kong",
+    "status": "ok",
+    "name_en": "Canadian International School of Hong Kong",
+    "name_ko": "홍콩 캐나다국제학교",
+    "short": "CDNIS",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "애버딘",
+    "website": "https://www.cdnis.edu.hk/",
+    "founded": {
+      "v": 1991,
+      "src": "https://www.cdnis.edu.hk/upload/brochures/1/pdf_1/US_Profile_26_27_digital.pdf"
+    },
+    "grades": {
+      "v": "Nursery – Grade 12",
+      "src": "https://www.cdnis.edu.hk/en/our-programmes/ib-programmes"
+    },
+    "system": {
+      "v": "Mixed (IB + Canadian/Ontario)",
+      "src": "https://www.cdnis.edu.hk/en/our-programmes/ib-programmes"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "Ontario Secondary School Diploma (OSSD)"
+      ],
+      "src": [
+        "https://internationalschools.edb.gov.hk/en/schools/61.html",
+        "https://www.cdnis.edu.hk/en/our-programmes/ib-programmes"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": "8월/9월 (9/1 기준 학년 배정)",
+      "src": "https://www.cdnis.edu.hk/admissions/apply-online"
+    },
+    "age_cutoff": {
+      "v": "2027/2028: Grade 1 born September 1, 2020 – August 31, 2021 (9/1–8/31 기준, Nursery는 2024.9.1–2025.12.31)",
+      "src": "https://www.cdnis.edu.hk/admissions/apply-online"
+    },
+    "admission_tests": {
+      "v": [
+        "admissions assessment (on site, online, or hybrid interview by grade)",
+        "two-stage screening"
+      ],
+      "src": "https://www.cdnis.edu.hk/admissions/apply-online"
+    },
+    "admission_steps": {
+      "v": [
+        "online application (Veracross portal)",
+        "required documentation",
+        "admissions assessment (EY–G2 Nov–Dec, Nursery Jan–Feb, G3+ Mar–Apr)"
+      ],
+      "src": "https://www.cdnis.edu.hk/admissions/apply-online"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "Chinese A for IB Bilingual Diploma, multiple Mandarin pathways, bilingual track in Lower School",
+      "src": "https://www.cdnis.edu.hk/en/our-programmes/ib-programmes"
+    },
+    "students": {
+      "v": "Places offered 1700 - 1800 (EDB 프로필)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/61.html"
+    },
+    "nationalities": {
+      "v": "38 nationalities (Upper School Profile 2026/2027)",
+      "src": "https://www.cdnis.edu.hk/upload/brochures/1/pdf_1/US_Profile_26_27_digital.pdf"
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "해외에서 홍콩으로 이주하는 가정이 입학 우선순위 범주 중 하나",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/61.html"
+    },
+    "notes": "IB Diploma와 Ontario Secondary School Diploma 이중 졸업장. 주요 입학 시점 Nursery·Grade 6. CEEB 670017.",
+    "k": {
+      "name_ko": "홍콩 캐나다국제학교",
+      "short": "CDNIS",
+      "city": "홍콩",
+      "area": "애버딘",
+      "grades": "Nursery~Grade 12",
+      "year_start": null,
+      "founded": 1991,
+      "system": "복합",
+      "tests": [
+        "입학 평가(학년별로 현장·온라인·혼합)",
+        "2단계 선별"
+      ],
+      "steps": [
+        "온라인 지원서 제출(Veracross)",
+        "필수 서류 제출",
+        "입학 평가(EY~G2 11~12월, Nursery 1~2월, G3 이상 3~4월)"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": "2027/2028학년도 Grade 1은 2020년 9월 1일~2021년 8월 31일 출생 기준이에요.",
+      "students": "정원 1,700~1,800명(EDB 프로필 기준)",
+      "nationalities": "38개국(2026/2027 상급과정 프로필)",
+      "results": null,
+      "langp": "IB 이중언어 디플로마용 중국어 A를 고를 수 있고, 만다린 과정이 여러 개 있어요. 저학년에는 이중언어 트랙도 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "입학 시기는 자료에 8월/9월로만 나와 있어요"
+      ]
+    }
+  },
+  {
+    "q": "Harrow International School Hong Kong",
+    "status": "ok",
+    "name_en": "Harrow International School Hong Kong",
+    "name_ko": "해로우 국제학교 홍콩",
+    "short": "Harrow HK",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "툰문(Tuen Mun)",
+    "website": "https://www.harrowhongkong.hk/",
+    "founded": {
+      "v": 2012,
+      "src": "https://www.harrowhongkong.hk/his/theschool/faqs"
+    },
+    "grades": {
+      "v": "Early Years – Sixth Form (Nursery 3+ – Year 13)",
+      "src": "https://www.harrowhongkong.hk/his/wp-content/uploads/2026/12/Harrow-Hong-Kong-Admissions-Policy-202627.pdf"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/14.html"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE",
+        "GCSE",
+        "A Level",
+        "Extended Project Qualification"
+      ],
+      "src": [
+        "https://www.harrowhongkong.hk/his/theschool/faqs"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": "8월 (August 2027 Entry)",
+      "src": "https://www.harrowhongkong.hk/his/wp-content/uploads/2026/12/Harrow-Hong-Kong-Admissions-Policy-202627.pdf"
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "assessment",
+        "interview"
+      ],
+      "src": "https://www.harrowhongkong.hk/his/wp-content/uploads/2026/12/Harrow-Hong-Kong-Admissions-Policy-202627.pdf"
+    },
+    "admission_steps": {
+      "v": [
+        "online application (1-2 years before entry)",
+        "assessment",
+        "interview",
+        "school report",
+        "recommendation from current school",
+        "commitment to co-curricular activities"
+      ],
+      "src": "https://www.harrowhongkong.hk/his/wp-content/uploads/2026/12/Harrow-Hong-Kong-Admissions-Policy-202627.pdf"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "English medium; Chinese (Mandarin), French, Spanish options",
+      "src": "https://www.harrowhongkong.hk/his/theschool/faqs"
+    },
+    "students": {
+      "v": "approximately 1,600 pupils (FAQ)",
+      "src": "https://www.harrowhongkong.hk/his/theschool/faqs"
+    },
+    "nationalities": {
+      "v": "36 different countries (FAQ)",
+      "src": "https://www.harrowhongkong.hk/his/theschool/faqs"
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.harrowhongkong.hk/his/theschool/faqs"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "홍콩 최초 국제 기숙·통학 학교. 입학 1~2년 전 지원. Sixth Form은 A Level + EPQ.",
+    "k": {
+      "name_ko": "해로우 국제학교 홍콩",
+      "short": "Harrow HK",
+      "city": "홍콩",
+      "area": "툰문",
+      "grades": "Nursery 3세~Year 13",
+      "year_start": "8월",
+      "founded": 2012,
+      "system": "영국식",
+      "tests": [
+        "평가",
+        "면접"
+      ],
+      "steps": [
+        "온라인 지원(입학 1~2년 전)",
+        "평가",
+        "면접",
+        "재학 학교 성적표와 추천서 제출",
+        "특별활동 참여 의지 확인"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "약 1,600명(FAQ 기준)",
+      "nationalities": "36개국(FAQ 기준)",
+      "results": null,
+      "langp": "영어 수업이며, 중국어(만다린)·프랑스어·스페인어 선택 과목이 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "평가 세부 내용 미확인"
+      ]
+    }
+  },
+  {
+    "q": "ISF Academy",
+    "status": "ok",
+    "name_en": "The Independent Schools Foundation Academy",
+    "name_ko": "ISF 아카데미",
+    "short": "ISF",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "포크풀람(Cyberport)",
+    "website": "https://academy.isf.edu.hk/",
+    "founded": {
+      "v": 2003,
+      "src": "https://internationalschools.edb.gov.hk/en/schools/92.html"
+    },
+    "grades": {
+      "v": "Foundation Year – Grade 12",
+      "src": "https://academy.isf.edu.hk/wp-content/uploads/143492_ISF_Admissions_2027-28_eng_12.pdf"
+    },
+    "system": {
+      "v": "IB (bilingual Chinese-English)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/92.html"
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://internationalschools.edb.gov.hk/en/schools/92.html"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "online application (opens August 1)",
+        "grade-specific deadlines (relationship applicants earlier)"
+      ],
+      "src": "https://academy.isf.edu.hk/wp-content/uploads/143492_ISF_Admissions_2027-28_eng_12.pdf"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "Primary Medium of Instruction: English, Putonghua",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/92.html"
+    },
+    "students": {
+      "v": "Places offered 2,200 - 2,300 (EDB)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/92.html"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "EDB 분류상 Private Independent School. 중국어·영어 이중언어. 2027-28 원서 2026.8.1 개시, Secondary(G6–11) 마감 2026.11.22. DP 과목 목록은 입학 안내 PDF에 있으나 발췌에서 확인 못 함.",
+    "k": {
+      "name_ko": "ISF 아카데미",
+      "short": "ISF",
+      "city": "홍콩",
+      "area": "포크풀람(사이버포트)",
+      "grades": "Foundation Year~Grade 12",
+      "year_start": null,
+      "founded": 2003,
+      "system": "IB",
+      "tests": [],
+      "steps": [
+        "온라인 지원(8월 1일 접수 시작)",
+        "학년별 마감일 확인(재학생 형제는 더 이른 마감)"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "정원 2,200~2,300명(EDB 기준)",
+      "nationalities": null,
+      "results": null,
+      "langp": "기본 수업 언어는 영어와 보통화(표준 중국어)예요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "DP 과목 목록 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Kellett School",
+    "status": "ok",
+    "name_en": "Kellett School",
+    "name_ko": "켈렛 스쿨",
+    "short": "Kellett",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "포크풀람·카오룽베이·Tseung Kwan O",
+    "website": "https://www.kellettschool.com/",
+    "founded": {
+      "v": 1976,
+      "src": "https://www.kellettschool.com/defining-kellett/about-kellett"
+    },
+    "grades": {
+      "v": "Ages 4 to 18 (Reception – Year 13)",
+      "src": "https://www.kellettschool.com/defining-kellett/about-kellett"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.kellettschool.com/defining-kellett/about-kellett"
+    },
+    "programmes": {
+      "v": [
+        "English National Curriculum",
+        "GCSE",
+        "IGCSE",
+        "A Level"
+      ],
+      "src": [
+        "https://www.kellettschool.com/senior-school/curriculum/academics"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "IGCSE English Language",
+        "IGCSE English Literature",
+        "IGCSE Maths",
+        "Further Maths (some students)",
+        "IGCSE Chemistry",
+        "IGCSE Biology",
+        "IGCSE Physics",
+        "Options: Chinese (Foreign Language), Chinese (Second Language), French, Spanish, History, Geography, Business Studies, Economics, Media Studies, Art, Design Technology, Drama, Computer Science, Oceanography and Innovation, Physical Education, Music"
+      ],
+      "src": "https://www.kellettschool.com/senior-school/curriculum/academics"
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "online application",
+        "required documents",
+        "waitlist"
+      ],
+      "src": "https://www.kellettschool.com/admissions/admissions-process"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "Students must meet curriculum requirement in written and spoken English at age-appropriate level; see EAL policy",
+      "src": "https://www.kellettschool.com/userfiles/kellettv2mvc/ADMISSIONS%20Policy.pdf"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "1550 Students Enrolled (About Kellett)",
+      "src": "https://www.kellettschool.com/defining-kellett/about-kellett"
+    },
+    "nationalities": {
+      "v": "45+ Nationalities",
+      "src": "https://www.kellettschool.com/defining-kellett/about-kellett"
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://www.kellettschool.com/userfiles/kellettv2mvc/ADMISSIONS%20Policy.pdf"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "부모 운영 비영리 영국식 학교, 3개 캠퍼스. Prep은 출생 시부터, Senior는 2년 전부터 지원.",
+    "k": {
+      "name_ko": "켈렛 스쿨",
+      "short": "Kellett",
+      "city": "홍콩",
+      "area": "포크풀람·카오룽베이·Tseung Kwan O",
+      "grades": "Reception(만 4세)~Year 13",
+      "year_start": null,
+      "founded": 1976,
+      "system": "영국식",
+      "tests": [],
+      "steps": [
+        "온라인 지원서 제출",
+        "필요 서류 제출",
+        "대기자 명단(waitlist) 관리"
+      ],
+      "fee": null,
+      "eal": "학생은 나이에 맞는 수준의 서면·구두 영어로 교과 요건을 갖춰야 해요.",
+      "knote": null,
+      "cutoff": null,
+      "students": "1,550명(재학 기준)",
+      "nationalities": "45개국 이상",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "IGCSE English Language",
+        "IGCSE English Literature",
+        "IGCSE Maths",
+        "Further Maths",
+        "IGCSE Chemistry",
+        "IGCSE Biology",
+        "IGCSE Physics",
+        "Chinese (Foreign Language)",
+        "Chinese (Second Language)",
+        "French",
+        "Spanish",
+        "History",
+        "Geography",
+        "Business Studies",
+        "Economics",
+        "Media Studies",
+        "Art",
+        "Design Technology",
+        "Drama",
+        "Computer Science",
+        "Oceanography and Innovation",
+        "Physical Education",
+        "Music"
+      ],
+      "flags": [
+        "IGCSE 과목 목록은 선택 과목까지 포함한 원문 기준이에요"
+      ]
+    }
+  },
+  {
+    "q": "ESF Island School",
+    "status": "ok",
+    "name_en": "ESF Island School",
+    "name_ko": "ESF 아일랜드 스쿨",
+    "short": "Island School",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "미드레벨(Borrett Road)",
+    "website": "https://island.esf.edu.hk/",
+    "founded": {
+      "v": 1967,
+      "src": "https://join-us.esf.edu.hk/schools/esf-island-school"
+    },
+    "grades": {
+      "v": "Ages 11-18 (Year 7–13)",
+      "src": "https://join-us.esf.edu.hk/schools/esf-island-school"
+    },
+    "system": {
+      "v": "Mixed (IB + British)",
+      "src": "https://island.esf.edu.hk/en/outstanding_education/curriculum"
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "GCSE",
+        "IGCSE",
+        "BTEC",
+        "IB DP",
+        "IB CP"
+      ],
+      "src": [
+        "https://join-us.esf.edu.hk/schools/esf-island-school",
+        "https://island.esf.edu.hk/en/outstanding_education/curriculum"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": "HK$2,800 per applicant (ESF)",
+      "src": "https://join-us.esf.edu.hk/school-fees"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "1200 (ESF school page)",
+      "src": "https://join-us.esf.edu.hk/schools/esf-island-school"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "ESF 소속 중등(11–18세). BTEC은 Creative Media, Business Studies, Hospitality 3과목.",
+    "k": {
+      "name_ko": "ESF 아일랜드 스쿨",
+      "short": "Island School",
+      "city": "홍콩",
+      "area": "미드레벨(Borrett Road)",
+      "grades": "만 11~18세(Year 7~13)",
+      "year_start": null,
+      "founded": 1967,
+      "system": "복합",
+      "tests": [],
+      "steps": [],
+      "fee": "HK$2,800(지원자당, ESF 기준)",
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "1,200명(ESF 학교 페이지 기준)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "IB 과목 목록과 입학 절차 미확인"
+      ]
+    }
+  },
+  {
+    "q": "ESF King George V School",
+    "status": "ok",
+    "name_en": "ESF King George V School",
+    "name_ko": "ESF 킹조지5세 스쿨",
+    "short": "KGV",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "호만틴(Homantin)",
+    "website": "https://kgv.esf.edu.hk/",
+    "founded": {
+      "v": 1894,
+      "src": "https://kgv.esf.edu.hk/upload/page/120/self/67a430135019f.pdf"
+    },
+    "grades": {
+      "v": "Ages 11-18 (Year 7–13)",
+      "src": "https://join-us.esf.edu.hk/schools/esf-king-george-v-school"
+    },
+    "system": {
+      "v": "Mixed (IB + British)",
+      "src": "https://join-us.esf.edu.hk/schools/esf-king-george-v-school"
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "GCSE",
+        "IGCSE",
+        "BTEC",
+        "IB DP",
+        "IB CP"
+      ],
+      "src": [
+        "https://join-us.esf.edu.hk/schools/esf-king-george-v-school",
+        "https://kgv.esf.edu.hk/en/outstanding_education/curriculum/curriculum_overview/years-12-13"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": "HK$2,800 per applicant (ESF)",
+      "src": "https://join-us.esf.edu.hk/school-fees"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "A number of students take the Bilingual IB Diploma",
+      "src": "https://kgv.esf.edu.hk/upload/page/120/self/67a430135019f.pdf"
+    },
+    "students": {
+      "v": "1700 (ESF school page)",
+      "src": "https://join-us.esf.edu.hk/schools/esf-king-george-v-school"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "설립연도 공식 자료 간 차이: ESF 학교 페이지 1902, KGV School Profile 2024-25 '1894, ESF 1979 합류'. IBDP·BTEC 학급 16명 상한.",
+    "k": {
+      "name_ko": "ESF 킹조지5세 스쿨",
+      "short": "KGV",
+      "city": "홍콩",
+      "area": "호만틴(Homantin)",
+      "grades": "만 11~18세(Year 7~13)",
+      "year_start": null,
+      "founded": 1894,
+      "system": "복합",
+      "tests": [],
+      "steps": [],
+      "fee": "HK$2,800(지원자당, ESF 기준)",
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "1,700명(ESF 학교 페이지 기준)",
+      "nationalities": null,
+      "results": null,
+      "langp": "바이링구얼 IB 디플로마를 택하는 학생도 여러 명 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "설립연도 자료가 달라요(1894 또는 1902)"
+      ]
+    }
+  },
+  {
+    "q": "ESF South Island School",
+    "status": "ok",
+    "name_en": "ESF South Island School",
+    "name_ko": "ESF 사우스 아일랜드 스쿨",
+    "short": "SIS",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "애버딘",
+    "website": "https://sis.esf.edu.hk/",
+    "founded": {
+      "v": 1977,
+      "src": "https://internationalschools.edb.gov.hk/en/schools/53.html"
+    },
+    "grades": {
+      "v": "Age 11 - 18",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/53.html"
+    },
+    "system": {
+      "v": "Mixed (IB + British)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/53.html"
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "GCSE",
+        "IGCSE",
+        "BTEC",
+        "IB DP",
+        "IB CP"
+      ],
+      "src": [
+        "https://internationalschools.edb.gov.hk/en/schools/53.html"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": "HK$2,800 per applicant (ESF)",
+      "src": "https://join-us.esf.edu.hk/school-fees"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "Places Offered 1450-1550 (EDB)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/53.html"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "ESF 소속 중등. 상세 과목·입학 절차는 ESF 공통.",
+    "k": {
+      "name_ko": "ESF 사우스 아일랜드 스쿨",
+      "short": "SIS",
+      "city": "홍콩",
+      "area": "애버딘",
+      "grades": "만 11~18세",
+      "year_start": null,
+      "founded": 1977,
+      "system": "복합",
+      "tests": [],
+      "steps": [],
+      "fee": "HK$2,800(지원자당, ESF 기준)",
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "정원 1,450~1,550명(EDB 기준)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "상세 과목과 입학 절차 미확인"
+      ]
+    }
+  },
+  {
+    "q": "ESF West Island School",
+    "status": "ok",
+    "name_en": "ESF West Island School",
+    "name_ko": "ESF 웨스트 아일랜드 스쿨",
+    "short": "WIS",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "포크풀람",
+    "website": "https://wis.esf.edu.hk/",
+    "founded": {
+      "v": 1991,
+      "src": "https://internationalschools.edb.gov.hk/en/schools/54.html"
+    },
+    "grades": {
+      "v": "Age 11 - 18 (Year 7–13)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/54.html"
+    },
+    "system": {
+      "v": "Mixed (IB + British)",
+      "src": "https://wis.esf.edu.hk/en/outstanding_education/curriculum"
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "IGCSE",
+        "GCSE",
+        "BTEC",
+        "IB DP",
+        "IB CP"
+      ],
+      "src": [
+        "https://wis.esf.edu.hk/en/outstanding_education/curriculum",
+        "https://internationalschools.edb.gov.hk/en/schools/54.html"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": "HK$2,800 per applicant (ESF)",
+      "src": "https://join-us.esf.edu.hk/school-fees"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "Places Offered 1200 - 1250 (EDB)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/54.html"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "IBCP는 BTEC 5과목 중 2~3과목 + DP 2~3과목.",
+    "k": {
+      "name_ko": "ESF 웨스트 아일랜드 스쿨",
+      "short": "WIS",
+      "city": "홍콩",
+      "area": "포크풀람",
+      "grades": "만 11~18세(Year 7~13)",
+      "year_start": null,
+      "founded": 1991,
+      "system": "복합",
+      "tests": [],
+      "steps": [],
+      "fee": "HK$2,800(지원자당, ESF 기준)",
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "정원 1,200~1,250명(EDB 기준)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Chinese International School Hong Kong",
+    "status": "ok",
+    "name_en": "Chinese International School",
+    "name_ko": "홍콩 중국국제학교",
+    "short": "CIS",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "브레이마힐(Eastern)",
+    "website": "https://www.cis.edu.hk/",
+    "founded": {
+      "v": 1983,
+      "src": "https://www.cis.edu.hk/about-us/about-cis"
+    },
+    "grades": {
+      "v": "Ages 4-18 (Reception – Year 13)",
+      "src": "https://www.cis.edu.hk/about-us/about-cis"
+    },
+    "system": {
+      "v": "IB (bilingual English-Mandarin)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/6.html"
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "IB DP",
+        "CIS school-based curriculum"
+      ],
+      "src": [
+        "https://internationalschools.edb.gov.hk/en/schools/6.html",
+        "https://www.cis.edu.hk/admissions/admissions-process/secondary"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "written tests in English, Chinese (Mandarin), Mathematics and logic (3 hours)",
+        "oral interviews in English and Chinese (about 15 minutes)"
+      ],
+      "src": "https://www.cis.edu.hk/admissions/admissions-process/secondary"
+    },
+    "admission_steps": {
+      "v": [
+        "online application (opens 1 September, ideally by late October)",
+        "school tour",
+        "entrance assessment (November–May)",
+        "placement offers (rolling)",
+        "acceptance"
+      ],
+      "src": "https://www.cis.edu.hk/admissions/admissions-process/secondary"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "Primary medium English, Chinese (Mandarin); other languages French, Spanish",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/6.html"
+    },
+    "students": {
+      "v": "over 1,600 students aged 4-18",
+      "src": "https://www.cis.edu.hk/about-us/about-cis"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.cis.edu.hk/admissions/admissions-process/secondary"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "Year 10은 항저우 기숙 프로그램(Study Centre). Year 11은 학교 자체 브리지 과정.",
+    "k": {
+      "name_ko": "홍콩 중국국제학교",
+      "short": "CIS",
+      "city": "홍콩",
+      "area": "브레이마힐(Eastern)",
+      "grades": "만 4~18세(Reception~Year 13)",
+      "year_start": null,
+      "founded": 1983,
+      "system": "IB",
+      "tests": [
+        "필기 시험 3시간(영어·중국어·수학·논리)",
+        "영어·중국어 구두 면접(약 15분)"
+      ],
+      "steps": [
+        "온라인 지원서 제출(9월 1일 개시, 가능하면 10월 말까지)",
+        "학교 투어",
+        "입학 평가(11월~5월)",
+        "순차적 배정 통보",
+        "입학 수락"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "만 4~18세 1,600명 이상",
+      "nationalities": null,
+      "results": null,
+      "langp": "주 수업 언어는 영어와 중국어(만다린)이고, 프랑스어·스페인어도 선택할 수 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Australian International School Hong Kong",
+    "status": "ok",
+    "name_en": "Australian International School Hong Kong",
+    "name_ko": "홍콩 호주국제학교",
+    "short": "AISHK",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "카오룽통",
+    "website": "https://www.aishk.edu.hk/",
+    "founded": {
+      "v": 1995,
+      "src": "https://internationalschools.edb.gov.hk/en/schools/60.html"
+    },
+    "grades": {
+      "v": "Reception (from age 4) – Year 12",
+      "src": "https://www.aishk.edu.hk/admissions"
+    },
+    "system": {
+      "v": "Australian",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/60.html"
+    },
+    "programmes": {
+      "v": [
+        "Australian Curriculum",
+        "NSW HSC",
+        "IB DP"
+      ],
+      "src": [
+        "https://internationalschools.edb.gov.hk/en/schools/60.html",
+        "https://www.aishk.edu.hk/admissions"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "online application (OpenApply)",
+        "Reception–Year 10 year-round; Year 11 generally not after Term 1; Year 12 generally not accepted"
+      ],
+      "src": "https://www.aishk.edu.hk/admissions"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "Places Offered 1250 - 1350 (EDB)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/60.html"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "모든 국적 지원 가능; 재학생 형제자매와 호주·뉴질랜드 여권 소지자 우선",
+      "src": "https://www.aishk.edu.hk/admissions"
+    },
+    "notes": "Year 11부터 HSC 또는 IB DP 선택. 지원은 입학 2년 전부터, 대기 순번은 지원일 순.",
+    "k": {
+      "name_ko": "홍콩 호주국제학교",
+      "short": "AISHK",
+      "city": "홍콩",
+      "area": "카오룽통",
+      "grades": "Reception(만 4세)~Year 12",
+      "year_start": null,
+      "founded": 1995,
+      "system": "호주식",
+      "tests": [],
+      "steps": [
+        "온라인 지원서 제출(OpenApply)",
+        "입학 가능 시기 확인: Reception~Year 10은 연중, Year 11은 1학기 이후 보통 불가, Year 12는 보통 받지 않아요"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "모든 국적이 지원할 수 있고, 재학생 형제자매와 호주·뉴질랜드 여권 소지자가 우선이에요.",
+      "cutoff": null,
+      "students": "정원 1,250~1,350명(EDB 기준)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "German Swiss International School",
+    "status": "ok",
+    "name_en": "German Swiss International School",
+    "name_ko": "독일스위스 국제학교",
+    "short": "GSIS",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "더 피크·포크풀람",
+    "website": "https://www.gsis.edu.hk/",
+    "founded": {
+      "v": 1970,
+      "src": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/applicable-to-primary-secondary/private-sch-formal-curriculum/International%20Schools_E.pdf"
+    },
+    "grades": {
+      "v": "Year 1 - 13 (English stream)",
+      "src": "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/applicable-to-primary-secondary/private-sch-formal-curriculum/International%20Schools_E.pdf"
+    },
+    "system": {
+      "v": "Mixed (British + German)",
+      "src": "https://www.gsis.edu.hk/departments/admissions/how-to-apply?section=admission-conditions"
+    },
+    "programmes": {
+      "v": [
+        "British National Curriculum",
+        "IGCSE",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.edb.gov.hk/attachment/en/edu-system/primary-secondary/applicable-to-primary-secondary/private-sch-formal-curriculum/International%20Schools_E.pdf"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "entrance assessments (EIS: must pass all areas; native-level English expected)",
+        "GIS: mandatory meeting with Head of Department"
+      ],
+      "src": "https://www.gsis.edu.hk/departments/admissions/how-to-apply?section=admission-conditions"
+    },
+    "admission_steps": {
+      "v": [
+        "application year-round (even from birth)",
+        "entrance assessment",
+        "priority-based offer"
+      ],
+      "src": "https://www.gsis.edu.hk/en/admissions/how-to-apply?section=apply"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "우선순위: 1 독일·스위스·오스트리아 여권/Infrastructure Debenture, 2 형제자매, 3 교직원 자녀, 4 동문 자녀, 5 기존 debenture, 6 지원일 순",
+      "src": "https://www.gsis.edu.hk/departments/admissions/how-to-apply?section=admission-conditions"
+    },
+    "notes": "German International Stream과 English International Stream 2개 과정. 아래 programmes는 English 과정 기준(EDB 사립학교 목록). 영어 과정은 원어민 수준 영어 요구.",
+    "k": {
+      "name_ko": "독일스위스 국제학교",
+      "short": "GSIS",
+      "city": "홍콩",
+      "area": "더 피크·포크풀람",
+      "grades": "Year 1~13(영어 과정)",
+      "year_start": null,
+      "founded": 1970,
+      "system": "복합",
+      "tests": [
+        "입학 평가(영어 과정은 모든 영역 통과 필요)",
+        "학과장 면담(독일 국제 과정)"
+      ],
+      "steps": [
+        "연중 지원 가능(출생 직후도 가능)",
+        "입학 평가",
+        "우선순위에 따른 합격 통보"
+      ],
+      "fee": null,
+      "eal": "영어 과정은 원어민 수준의 영어가 필요해요.",
+      "knote": "입학 우선순위는 독일·스위스·오스트리아 여권 또는 Infrastructure Debenture 보유자가 1순위이고, 형제자매, 교직원 자녀, 동문 자녀 순이에요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "독일어 국제 과정과 영어 국제 과정 두 가지가 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "programmes는 영어 과정 기준이라 독일 과정 세부는 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Korean International School Hong Kong",
+    "status": "ok",
+    "name_en": "Korean International School",
+    "name_ko": "홍콩한국국제학교",
+    "short": "KIS",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "사이완호(Sai Wan Ho)",
+    "website": "https://www.kis.edu.hk/",
+    "founded": {
+      "v": 1988,
+      "src": "https://www.kis.edu.hk/governance"
+    },
+    "grades": {
+      "v": "Korean Section: 유치(유아반·유치반)·초등 G1–6·중등 G7–9·고등 G10–12; International Section age 4–18",
+      "src": [
+        "https://ks.kis.edu.hk/admission-guide"
+      ]
+    },
+    "system": {
+      "v": "Mixed (Korean Section: Korean / International Section: British·Cambridge)",
+      "src": "https://www.kis.edu.hk/governance"
+    },
+    "programmes": {
+      "v": [
+        "Korean national curriculum (Korean Section)",
+        "Cambridge International Programme (International Section)",
+        "IPC (Korean Section 초등 영어수업)"
+      ],
+      "src": [
+        "https://www.kis.edu.hk/governance",
+        "https://ks.kis.edu.hk/admission-guide"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": "한국과정 3월 (2027년 3월 1일 기준 연령; G12 편입은 3월만)",
+      "src": "https://ks.kis.edu.hk/admission-guide"
+    },
+    "age_cutoff": {
+      "v": "한국과정 2027학년도: 유아반 2022.01.01~2023.08.31 출생, 유치반 2021.01.01~2021.12.31 출생, 초등 만 7세 이상 (2027.3.1 기준)",
+      "src": "https://ks.kis.edu.hk/admission-guide"
+    },
+    "admission_tests": {
+      "v": [
+        "interview",
+        "assessment (International Section)"
+      ],
+      "src": "https://internationalschools.edb.gov.hk/en/schools/25.html"
+    },
+    "admission_steps": {
+      "v": [
+        "한국과정 중·고등: 전화상담 → 서류제출 → 진학담당교사 면담 → 학교장 면담 → 입학허가",
+        "International: 서류(사진, 최근 2년 성적표, 부모·학생 신분증/여권) + 지원비 → waitlist"
+      ],
+      "src": "https://ks.kis.edu.hk/admission-guide"
+    },
+    "application_fee": {
+      "v": "HK$2,000 (International Section admissions overview)",
+      "src": "https://www.kis.edu.hk/admissions-policy"
+    },
+    "eal": {
+      "v": "ESL(English as a Second Language), KSL(Korean as a Second Language) 과정 지원 (중·고등)",
+      "src": "https://ks.kis.edu.hk/admission-guide"
+    },
+    "language_policy": {
+      "v": "영어·중국어 원어민 수업; International Section other languages Putonghua, Korean, Spanish",
+      "src": "https://ks.kis.edu.hk/admission-guide"
+    },
+    "students": {
+      "v": "over 1,000 students aged 4 to 19 (EDB)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/25.html"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "한국 학교에서 전입 시 '면제'가 아닌 '전출' 처리 후 전입(NEIS 가능). 대학 진학 및 특례입시 지도. 두 과정 모두 홍콩 거주 지원자 대상. debenture·capital levy 없음",
+      "src": "https://ks.kis.edu.hk/admission-guide"
+    },
+    "notes": "한국 교육부 인정 Korean Section(1988)과 영어 International Section(EDB상 1994 설립, 영국식/Cambridge) 2개 과정. 한국어 입학가이드는 ks.kis.edu.hk.",
+    "k": {
+      "name_ko": "홍콩한국국제학교",
+      "short": "KIS",
+      "city": "홍콩",
+      "area": "사이완호",
+      "grades": "한국과정 유치~고등 G12 / 국제과정 만 4~18세",
+      "year_start": "3월",
+      "founded": 1988,
+      "system": "복합",
+      "tests": [
+        "면접",
+        "평가(국제 과정)"
+      ],
+      "steps": [
+        "한국과정: 전화 상담 → 서류 제출 → 진학담당 교사 면담 → 학교장 면담 → 입학 허가",
+        "국제과정: 서류(사진, 최근 2년 성적표, 신분증 또는 여권) 및 지원비 제출 → 대기자 명단"
+      ],
+      "fee": "HK$2,000(국제과정 지원비)",
+      "eal": "중·고등 과정에 ESL(영어 제2언어)과 KSL(한국어 제2언어) 지원이 있어요.",
+      "knote": "한국 학교에서 전입하면 '면제'가 아닌 '전출' 처리 후 전입하며(NEIS 가능), 두 과정 모두 홍콩 거주 지원자 대상이에요.",
+      "cutoff": "한국과정 2027학년도는 2027년 3월 1일 기준이에요. 유아반은 2022년 1월 1일~2023년 8월 31일, 유치반은 2021년 1월 1일~12월 31일 출생이에요.",
+      "students": "1,000명 이상(만 4~19세, EDB 기준)",
+      "nationalities": null,
+      "results": null,
+      "langp": "영어·중국어 원어민 수업을 하고, 국제 과정에는 보통화·한국어·스페인어도 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "설립연도 1988은 한국과정 기준이고 국제과정은 1994로 나와요"
+      ]
+    }
+  },
+  {
+    "q": "Hong Kong Academy",
+    "status": "ok",
+    "name_en": "Hong Kong Academy",
+    "name_ko": "홍콩 아카데미",
+    "short": "HKA",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "사이쿵(Sai Kung)",
+    "website": "https://hkacademy.edu.hk/",
+    "founded": {
+      "v": 2000,
+      "src": "https://internationalschools.edb.gov.hk/en/schools/15.html"
+    },
+    "grades": {
+      "v": "Pre-K – Grade 12",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/15.html"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://hkacademy.edu.hk/ib-curriculum"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "HKA Diploma",
+        "Global Citizen Diploma"
+      ],
+      "src": [
+        "https://hkacademy.edu.hk/ib-curriculum",
+        "https://internationalschools.edb.gov.hk/en/schools/15.html"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "Pre-K/K: classroom visit",
+        "Grade 1: benchmark Math and Literacy",
+        "Grade 2–5: online standardised Math & Reading + Writing",
+        "Grade 6–12: online standardised Math & Reading + Writing, optional taster day"
+      ],
+      "src": "https://hkacademy.edu.hk/application-process"
+    },
+    "admission_steps": {
+      "v": [
+        "speak to admissions",
+        "Admission Portal (Veracross) application + documents",
+        "teacher/student input",
+        "assessment"
+      ],
+      "src": "https://hkacademy.edu.hk/application-process"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "Other languages of instruction: Putonghua, Spanish",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/15.html"
+    },
+    "students": {
+      "v": "Places Offered 600 - 700 (EDB)",
+      "src": "https://internationalschools.edb.gov.hk/en/schools/15.html"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "수시 입학, 입학 18개월 전부터 지원. 2027-28 합격 통보 진행 중.",
+    "k": {
+      "name_ko": "홍콩 아카데미",
+      "short": "HKA",
+      "city": "홍콩",
+      "area": "사이쿵",
+      "grades": "Pre-K~Grade 12",
+      "year_start": null,
+      "founded": 2000,
+      "system": "IB",
+      "tests": [
+        "교실 방문(Pre-K·K)",
+        "수학·읽기 벤치마크 평가(1학년)",
+        "온라인 표준화 평가(수학·읽기·쓰기, 2학년 이상)"
+      ],
+      "steps": [
+        "담당자와 상담",
+        "입학 포털(Veracross)에서 지원서와 서류 제출",
+        "교사·학생 의견 확인",
+        "평가"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "정원 600~700명(EDB 기준)",
+      "nationalities": null,
+      "results": null,
+      "langp": "기타 수업 언어는 보통화와 스페인어예요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "ESF Discovery College",
+    "status": "ok",
+    "name_en": "ESF Discovery College",
+    "name_ko": "ESF 디스커버리 칼리지",
+    "short": "DC",
+    "country": "홍콩",
+    "city": "홍콩",
+    "area": "란타우 디스커버리베이",
+    "website": "https://www.dc.esf.edu.hk/",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": null,
+      "src": null
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": "HK$2,800 per applicant (ESF and all-through schools)",
+      "src": "https://join-us.esf.edu.hk/school-fees"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "[자료 부족] 시간 내 학교 공식 페이지 확인 못 함. ESF Post-16 과목표에 Discovery College가 포함되어 있다는 것만 확인. 설립연도·학년·프로그램은 재조사 필요.",
+    "k": {
+      "name_ko": "ESF 디스커버리 칼리지",
+      "short": "DC",
+      "city": "홍콩",
+      "area": "란타우 디스커버리베이",
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": null,
+      "tests": [],
+      "steps": [],
+      "fee": "HK$2,800(지원자당, ESF 및 전 학년제 학교 기준)",
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "자료 부족: 학년, 설립연도, 프로그램을 공식 자료에서 확인하지 못했어요"
+      ]
+    }
+  }
+]

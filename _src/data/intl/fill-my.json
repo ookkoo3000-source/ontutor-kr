@@ -1,0 +1,107 @@
+[
+  {
+    "q": "Nexus International School Malaysia",
+    "dp_subjects": {
+      "v": [
+        "MATH ANALYSIS",
+        "BUS MAN",
+        "BIOLOGY",
+        "SPANISH A LIT",
+        "MUSIC",
+        "FILM",
+        "ARABIC A LIT",
+        "SPANISH AB.",
+        "VISUAL ARTS",
+        "MATH APPS",
+        "PSYCHOLOGY",
+        "ENGLISH A LAL",
+        "ECONOMICS",
+        "PHYSICS",
+        "FRENCH AB.",
+        "MANDARIN AB.",
+        "COMPUTER SC.",
+        "SPANISH B",
+        "FRENCH B",
+        "ENGLISH B",
+        "SPORTS EX SCI",
+        "ENV. AND SOC.",
+        "CHEMISTRY",
+        "THEATRE",
+        "HISTORY",
+        "KOREAN A LIT",
+        "THEORY KNOWL.",
+        "GEOGRAPHY",
+        "URDU A LIT",
+        "CHINESE B",
+        "RUSSIAN A LIT",
+        "VIETNAM A LIT",
+        "CHINESE A LAL",
+        "MALAY B",
+        "MALAY A LIT",
+        "Head of school:\tMs. Morag McCrorie",
+        "Authorised:\t22 July 2025",
+        "Language of instruction:\tENGLISH",
+        "Gender:\tCOEDUCATIONAL",
+        "Boarding facilities:\tMIXED",
+        "Examinations:\tMAY"
+      ],
+      "src": "https://www.ibo.org/school/021012/"
+    }
+  },
+  {
+    "q": "Marlborough College Malaysia",
+    "dp_subjects": {
+      "v": [
+        "MATH ANALYSIS",
+        "BUS MAN",
+        "BIOLOGY",
+        "MUSIC",
+        "SPANISH AB.",
+        "VISUAL ARTS",
+        "MATH APPS",
+        "PSYCHOLOGY",
+        "ENGLISH A LAL",
+        "ECONOMICS",
+        "PHYSICS",
+        "FRENCH AB.",
+        "GLOB. POL",
+        "COMPUTER SC.",
+        "SPANISH B",
+        "FRENCH B",
+        "ENGLISH B",
+        "SPORTS EX SCI",
+        "CHEMISTRY",
+        "ENGLISH A LIT",
+        "DESIGN TECH.",
+        "THEATRE",
+        "HISTORY",
+        "KOREAN A LIT",
+        "THEORY KNOWL.",
+        "GEOGRAPHY",
+        "JAPANES A LIT",
+        "CHINESE B",
+        "RUSSIAN A LIT",
+        "VIETNAM A LIT",
+        "CHINESE A LAL",
+        "MALAY B",
+        "LIT AND PERF",
+        "MALAY A LIT"
+      ],
+      "src": "https://www.ibo.org/school/049730/"
+    }
+  },
+  {
+    "q": "Australian International School Malaysia",
+    "founded": {
+      "v": 2000,
+      "src": "https://aism.edu.my/about-us/why-aism"
+    }
+  },
+  {
+    "q": "Raffles American School",
+    "founded": {
+      "v": 2012,
+      "src": "https://raffles.education/images/Investor/sgx/2012/REC-MISC-18072012.pdf"
+    }
+  }
+]

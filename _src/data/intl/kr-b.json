@@ -1,0 +1,1924 @@
+[
+  {
+    "q": "Busan International Foreign School|부산",
+    "status": "ok",
+    "name_en": "International School of Busan",
+    "name_ko": "부산국제외국인학교 (현 International School of Busan)",
+    "short": "ISB",
+    "country": "한국",
+    "city": "부산",
+    "area": "기장군",
+    "website": "https://isbusan.org/",
+    "founded": null,
+    "grades": {
+      "v": "2 - 18 years old (Preschool, Kindergarten, Elementary, Middle and High Schools)",
+      "src": "https://www.busan.go.kr/eng/bsforei"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.busan.go.kr/eng/bsforei"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.busan.go.kr/eng/bsforei",
+        "https://www.isbusan.org/the-bifs-story"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (For the new school year commencing in August)",
+      "src": "https://isbusan.org/how-to-apply"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "Principal interview (all applicants)",
+        "Math and Reading assessments (Grade 3–11)"
+      ],
+      "src": "https://isbusan.org/how-to-apply"
+    },
+    "admission_steps": {
+      "v": [
+        "Application Checklist 확인",
+        "온라인 지원서 제출·서류 업로드(OpenApply)",
+        "지원서 검토(필요 시 상담교사·특수교사 면담)",
+        "교장 인터뷰 및 평가",
+        "합격 통보(외국인 4월 말 이전, 한국인 5월)",
+        "7일 내 수락·납부",
+        "추가 서류 제출"
+      ],
+      "src": "https://isbusan.org/how-to-apply"
+    },
+    "application_fee": {
+      "v": "KRW 300,000 or USD 300 (non-refundable)",
+      "src": "https://isbusan.org/how-to-apply"
+    },
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "349 (as of Jun. 2026)",
+      "src": "https://www.busan.go.kr/eng/bsforei"
+    },
+    "nationalities": {
+      "v": "37 (부산시 안내, 2026)",
+      "src": "https://www.busan.go.kr/eng/bsforei"
+    },
+    "accreditation": {
+      "v": [
+        "WASC",
+        "IB World School"
+      ],
+      "src": "https://www.busan.go.kr/eng/bsforei"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "한국 학생도 지원 가능하며 합격 통보는 한국 학생 5월(외국 학생 4월 말 이전). 구체적 내국인 자격 요건은 미확인",
+      "src": "https://isbusan.org/how-to-apply"
+    },
+    "notes": "옛 이름 Busan International Foreign School(BIFS), 현재 International School of Busan(ISB). 부산시청 영문 외국인학교 안내에 'Formerly Busan International Foreign School'로 명시. 2020년 부산시와 5년 위탁운영 계약 갱신, 2021년 IB 3개 프로그램 재인가·WASC 재인증(학교 연혁 페이지). 설립연도·DP 과목·EAL은 이번 조사에서 공식 페이지 확인 못함.",
+    "k": {
+      "name_ko": "부산국제외국인학교",
+      "short": "ISB",
+      "city": "부산",
+      "area": "기장군",
+      "grades": "만 2세~18세 (유치원~고등학교)",
+      "year_start": "8월",
+      "founded": null,
+      "system": "IB",
+      "tests": [
+        "면접",
+        "수학 평가",
+        "읽기 평가"
+      ],
+      "steps": [
+        "Application Checklist 확인",
+        "온라인 지원서 제출·서류 업로드",
+        "지원서 검토(필요 시 면담)",
+        "교장 인터뷰 및 평가",
+        "합격 통보",
+        "7일 내 수락·납부",
+        "추가 서류 제출"
+      ],
+      "fee": "KRW 300,000 또는 USD 300 (환불 불가)",
+      "eal": null,
+      "knote": "한국 학생도 지원할 수 있어요. 합격 통보는 한국 학생 5월, 외국 학생 4월 말 이전이에요.",
+      "cutoff": null,
+      "students": "349명(2026년 6월 기준)",
+      "nationalities": "37개국(2026년)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "설립연도 미확인",
+        "내국인 자격 요건 원문 미확인",
+        "DP 과목·EAL 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Busan Foreign School|부산",
+    "status": "ok",
+    "name_en": "Busan Foreign School",
+    "name_ko": "부산외국인학교",
+    "short": "BFS",
+    "country": "한국",
+    "city": "부산",
+    "area": "해운대구",
+    "website": "https://busanforeignschool.org/",
+    "founded": {
+      "v": "1998-08-04 (외국인학교 정보공시 '개교일')",
+      "src": "https://www.isi.go.kr/schoolInfo/SinfoView.do?schoolId=22&schoolType=ST01"
+    },
+    "grades": {
+      "v": "pre-kindergarten (age 3) to grade 12",
+      "src": "https://busanforeignschool.openapply.com/"
+    },
+    "system": {
+      "v": "American (Common Core)",
+      "src": "https://busanforeignschool.openapply.com/"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "US High School Diploma"
+      ],
+      "src": [
+        "https://busanforeignschool.org/bfs-at-a-glance/",
+        "https://www.busan.go.kr/eng/bsforei"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": "16 AP Classes Offered (개별 과목 목록은 미확인)",
+      "src": "https://busanforeignschool.org/bfs-at-a-glance/"
+    },
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "AP Results: 97% of all students scored a 3 or higher; 99.8% attend post-secondary education (연도 미표기)",
+      "src": "https://busanforeignschool.org/bfs-at-a-glance/"
+    },
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "interview (in-person or virtual)",
+        "level testing and/or English language ability (if necessary)",
+        "standardized exam results upon request (MAP, PSAT, SAT, TOEFL 등)"
+      ],
+      "src": "https://busanforeignschool.org/admissions/how-to-apply"
+    },
+    "admission_steps": {
+      "v": [
+        "문의(Inquiry form)",
+        "온라인 지원(OpenApply)",
+        "서류 제출(최근 2년 성적표, 가족관계증명서, 한국 국적 가정은 출입국사실증명원 등)",
+        "입학팀 인터뷰",
+        "레벨·영어 시험(필요 시)",
+        "2~3주 내 결과 통보"
+      ],
+      "src": "https://busanforeignschool.org/admissions/how-to-apply"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": {
+      "v": "19 Nationalities (연도 미표기)",
+      "src": "https://busanforeignschool.org/bfs-at-a-glance/"
+    },
+    "accreditation": {
+      "v": [
+        "WASC"
+      ],
+      "src": "https://www.busan.go.kr/eng/bsforei"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "자격: 부모 중 1명 이상 외국 국적(이중국적 포함) 또는 한국 가정은 학생이 해외 3년(1,095일) 이상 거주. 입학 우선순위: 1 미 연방정부·미군 자녀, 2 부모 모두 외국인, 3 부모 1명 외국인, 4 자매교 GIFS 전학생, 5 재학 중인 한국 여권 학생의 형제자매",
+      "src": "https://busanforeignschool.org/admissions"
+    },
+    "notes": "평균 학급 15명, 학생:교사 7:1(학교 공개, 연도 미표기). AP 과목 이름 목록·학비·EAL은 미확인.",
+    "k": {
+      "name_ko": "부산외국인학교",
+      "short": "BFS",
+      "city": "부산",
+      "area": "해운대구",
+      "grades": "프리킨더가든(만 3세)~12학년",
+      "year_start": null,
+      "founded": 1998,
+      "system": "미국식",
+      "tests": [
+        "면접",
+        "영어 능력 평가",
+        "표준화 시험 성적(요청 시)"
+      ],
+      "steps": [
+        "문의 양식 제출",
+        "온라인 지원(OpenApply)",
+        "서류 제출",
+        "입학팀 인터뷰",
+        "레벨·영어 시험(필요 시)",
+        "결과 통보(2~3주 내)"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "부모 중 1명 이상이 외국 국적(이중국적 포함)이거나, 한국 가정이라면 학생이 해외에서 3년(1,095일) 이상 거주해야 해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": "19개국",
+      "results": "AP 시험에서 3점 이상을 받은 학생이 97%예요(연도 미표기).",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "AP 개별 과목명 미확인",
+        "학비·EAL 미확인",
+        "국적 수·결과는 연도 미표기"
+      ]
+    }
+  },
+  {
+    "q": "Daegu International School|대구",
+    "status": "ok",
+    "name_en": "Daegu International School",
+    "name_ko": "대구국제학교",
+    "short": "DIS",
+    "country": "한국",
+    "city": "대구",
+    "area": "동구",
+    "website": "https://dis.sc.kr/",
+    "founded": {
+      "v": "Established in August 2010",
+      "src": "https://resources.finalsite.net/images/v1789365142/dissckr/so3n7gqxiwx3t6ghpgct/DISSY2026-2027School_Profile.pdf"
+    },
+    "grades": {
+      "v": "K-12",
+      "src": "https://www.dis.sc.kr/admissions/admissions-calendar-2728"
+    },
+    "system": {
+      "v": "American (Common Core, NGSS, C3, AP)",
+      "src": "https://www.dis.sc.kr/admissions/faq"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "US High School Diploma"
+      ],
+      "src": [
+        "https://www.dis.sc.kr/admissions/faq",
+        "https://resources.finalsite.net/images/v1789365142/dissckr/so3n7gqxiwx3t6ghpgct/DISSY2026-2027School_Profile.pdf"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": [
+        "AP Art and Design",
+        "AP Biology",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Chemistry",
+        "AP Chinese",
+        "AP Computer Science A",
+        "AP English Language & Composition",
+        "AP English Literature & Composition",
+        "AP Microeconomics/Macroeconomics",
+        "AP Physics 1",
+        "AP Psychology",
+        "AP Research (Capstone)",
+        "AP Seminar (Capstone)",
+        "AP Statistics"
+      ],
+      "src": "https://resources.finalsite.net/images/v1789365142/dissckr/so3n7gqxiwx3t6ghpgct/DISSY2026-2027School_Profile.pdf"
+    },
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "AP 2026: 77 test takers, 98.70% scores 3+; 2025: 100%; SAT mean 2026 EBRW 661 / Math 727 (2026-2027 High School Profile)",
+      "src": "https://resources.finalsite.net/images/v1789365142/dissckr/so3n7gqxiwx3t6ghpgct/DISSY2026-2027School_Profile.pdf"
+    },
+    "year_start": {
+      "v": "8월 (Beginning of school year: August 2027)",
+      "src": "https://www.dis.sc.kr/admissions/admissions-calendar-2728"
+    },
+    "age_cutoff": {
+      "v": "K·G1은 학교의 age-grade eligibility chart 기준, G2 이상은 현재 학교·이수 학년 기준 배정(생일 기준일 원문 미확인)",
+      "src": "https://www.dis.sc.kr/admissions/faq"
+    },
+    "admission_tests": {
+      "v": [
+        "Admissions Assessments (서류·인성·영어 능력 종합 평가)"
+      ],
+      "src": "https://www.dis.sc.kr/admissions/faq"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서·필수 서류 제출(2027-28: 2027.1.13~2.17)",
+        "서류 통과자 전형료 납부",
+        "입학시험(K 3/27, G1 3/28, G2-5 4/24, G6-12 4/25, 2027)",
+        "최종 발표(2027.5.12)",
+        "등록 계약(5/17~21)"
+      ],
+      "src": "https://www.dis.sc.kr/admissions/admissions-calendar-2728"
+    },
+    "application_fee": {
+      "v": "250,000 KRW (all grade levels, non-refundable)",
+      "src": "https://www.dis.sc.kr/admissions/process"
+    },
+    "eal": null,
+    "language_policy": {
+      "v": "World Language: Spanish 1-4, Chinese 1-4, AP Chinese (졸업에 외국어 1학점 필요)",
+      "src": "https://resources.finalsite.net/images/v1789365142/dissckr/so3n7gqxiwx3t6ghpgct/DISSY2026-2027School_Profile.pdf"
+    },
+    "students": {
+      "v": "정원 최대 680명(외국인 408, 내국인 204, 대구교육청 협약 추가 내국인 68)",
+      "src": "https://www.dis.sc.kr/admissions/faq"
+    },
+    "nationalities": {
+      "v": "21 Nationalities represented (연도 미표기)",
+      "src": "https://www.dis.sc.kr/about"
+    },
+    "accreditation": {
+      "v": [
+        "WASC",
+        "교육부 인정(학력 인정)"
+      ],
+      "src": "https://www.dis.sc.kr/admissions/faq"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://resources.finalsite.net/images/v1789365142/dissckr/so3n7gqxiwx3t6ghpgct/DISSY2026-2027School_Profile.pdf"
+    },
+    "korean_note": {
+      "v": "외국교육기관으로 지정되어 일반 외국인학교와 달리 해외 거주 3년·국적 요건이 적용되지 않음. 내국인 전형은 연 1회 정기 모집만, 학기 중 수시·편입 없음. 내국인 정원 204명(+협약 68명). 이중국적자는 외국인 전형 대상이 아님",
+      "src": "https://www.dis.sc.kr/admissions/faq"
+    },
+    "notes": "미국 Maine주 Lee Academy 제휴. 학급당 10~15명, 학년당 약 30명. 입학금 3,000,000원(Tuition & Fees 페이지). dis.sc.kr 일부 페이지는 Cloudflare 차단으로 검색 발췌 기준.",
+    "k": {
+      "name_ko": "대구국제학교",
+      "short": "DIS",
+      "city": "대구",
+      "area": "동구",
+      "grades": "유치원(K)~12학년",
+      "year_start": "8월",
+      "founded": 2010,
+      "system": "미국식",
+      "tests": [
+        "입학 평가(서류·인성·영어 종합)"
+      ],
+      "steps": [
+        "온라인 지원서·서류 제출(2027-28 기준 2027.1.13~2.17)",
+        "서류 통과자 전형료 납부",
+        "입학시험(2027년 3월 27일~4월 25일, 학년별)",
+        "최종 발표(2027.5.12)",
+        "등록 계약(5.17~21)"
+      ],
+      "fee": "지원 수수료 KRW 250,000 (환불 불가)",
+      "eal": null,
+      "knote": "외국교육기관으로 지정되어 해외 거주 3년·국적 요건이 적용되지 않아요. 내국인 전형은 연 1회 정기 모집만 있어요.",
+      "cutoff": "K·G1은 학교 연령-학년 기준표를 따르고, G2 이상은 현재 학년 기준으로 배정해요.",
+      "students": "정원 최대 680명",
+      "nationalities": "21개국",
+      "results": "2026년 AP 응시생의 98.7%가 3점 이상을 받았어요.",
+      "langp": "스페인어·중국어 1~4단계가 있고, 졸업에는 외국어 1학점이 필요해요.",
+      "dp": [],
+      "ap": [
+        "AP Art and Design",
+        "AP Biology",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Chemistry",
+        "AP Chinese",
+        "AP Computer Science A",
+        "AP English Language & Composition",
+        "AP English Literature & Composition",
+        "AP Microeconomics/Macroeconomics",
+        "AP Physics 1",
+        "AP Psychology",
+        "AP Research (Capstone)",
+        "AP Seminar (Capstone)",
+        "AP Statistics"
+      ],
+      "uk": [],
+      "flags": [
+        "생일 기준일 원문 미확인",
+        "정원 내 내국인 204명 + 협약 추가 68명"
+      ]
+    }
+  },
+  {
+    "q": "Taejon Christian International School|대전",
+    "status": "ok",
+    "name_en": "Taejon Christian International School",
+    "name_ko": "대전국제기독학교 (TCIS)",
+    "short": "TCIS",
+    "country": "한국",
+    "city": "대전",
+    "area": "유성구",
+    "website": "https://www.tcis.or.kr/",
+    "founded": {
+      "v": 1958,
+      "src": "https://resources.finalsite.net/images/v1793056014/taejon/taejon/taejon/kgoj7ymclf9d9do8ra8e/TCIS_Profile_Website.pdf"
+    },
+    "grades": {
+      "v": "Kindergarten through Grade 12",
+      "src": "https://www.tcis.or.kr/admissions/apply"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.tcis.or.kr/learn/ib"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "http://www.tcis.or.kr/learn/ib",
+        "https://www.ibo.org/en/school/002213"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "English A Language and Literature",
+        "Korean A Literature",
+        "Chinese A Language and Literature",
+        "English B",
+        "Chinese B",
+        "Mandarin ab initio",
+        "Spanish B",
+        "Spanish ab initio",
+        "Business Management",
+        "Economics",
+        "Global Politics",
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Computer Science",
+        "Design Technology",
+        "Mathematics: Analysis and Approaches",
+        "Mathematics: Applications and Interpretation",
+        "Music",
+        "Visual Arts",
+        "Theory of Knowledge"
+      ],
+      "src": "https://www.ibo.org/en/school/002213"
+    },
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "98% Four-Year DP Pass Rate (2022-2025)",
+      "src": "https://www.tcis.or.kr/academics/ib/diploma-program-dp"
+    },
+    "year_start": {
+      "v": "8월 (August 2027 entry)",
+      "src": "https://www.tcis.or.kr/admissions/apply"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "admissions testing",
+        "interviews (필요 시)"
+      ],
+      "src": "https://www.tcis.or.kr/admissions"
+    },
+    "admission_steps": {
+      "v": [
+        "OpenApply 계정 생성·지원",
+        "입학팀 상담",
+        "서류 제출",
+        "평가·인터뷰",
+        "결과 발표(Round 1 2월 중순, Round 2 3월 중순)"
+      ],
+      "src": "https://www.tcis.or.kr/admissions/apply"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": {
+      "v": "학교 공개 17 languages; DP에서 한국어 A 문학, 중국어 A/B, 스페인어 B·ab initio 개설",
+      "src": "https://www.ibo.org/en/school/002213"
+    },
+    "students": {
+      "v": "530 K–12 students; Grades 9–12: 180 (School Profile 2026-2027)",
+      "src": "https://resources.finalsite.net/images/v1793056014/taejon/taejon/taejon/kgoj7ymclf9d9do8ra8e/TCIS_Profile_Website.pdf"
+    },
+    "nationalities": {
+      "v": "22 nationalities (School Profile 2026-2027)",
+      "src": "https://resources.finalsite.net/images/v1793056014/taejon/taejon/taejon/kgoj7ymclf9d9do8ra8e/TCIS_Profile_Website.pdf"
+    },
+    "accreditation": {
+      "v": [
+        "WASC",
+        "IB World School"
+      ],
+      "src": "https://www.tcis.or.kr/accreditations-affiliations"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.tcis.or.kr/boarding"
+    },
+    "korean_note": {
+      "v": "대덕연구개발특구 내 외국인학교로 한국 학생에게 해외 3년 요건 없음. 단, 부모가 모두 한국 국적이고 학생만 외국 국적인 경우 지원 불가",
+      "src": "https://www.tcis.or.kr/admissions"
+    },
+    "notes": "한국 최초 IB 3개 프로그램(PYP·MYP·DP) 인가 학교(학교 설명). IB DP 인가 2004-12-10. 기숙사 Grade 6–12. 2027-28 지원 Round 2: 2026.12.2~2027.1.15. 한국어 공식 명칭은 공식 페이지 미확인.",
+    "k": {
+      "name_ko": "대전국제기독학교",
+      "short": "TCIS",
+      "city": "대전",
+      "area": "유성구",
+      "grades": "유치원(K)~12학년",
+      "year_start": "8월",
+      "founded": 1958,
+      "system": "IB",
+      "tests": [
+        "입학 평가",
+        "면접(필요 시)"
+      ],
+      "steps": [
+        "OpenApply 계정 생성·지원",
+        "입학팀 상담",
+        "서류 제출",
+        "평가·인터뷰",
+        "결과 발표(1차 2월 중순, 2차 3월 중순)"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "대덕연구개발특구 내 외국인학교라 한국 학생은 해외 3년 거주 요건이 없어요. 다만 부모가 모두 한국 국적이고 학생만 외국 국적이면 지원할 수 없어요.",
+      "cutoff": null,
+      "students": "530명(2026~2027 학교 프로필)",
+      "nationalities": "22개국(2026~2027 학교 프로필)",
+      "results": "2022~2025년 DP 4년 합격률은 98%예요.",
+      "langp": "DP에서 한국어 A 문학, 중국어, 스페인어를 배울 수 있어요.",
+      "dp": [
+        "English A Language and Literature",
+        "Korean A Literature",
+        "Chinese A Language and Literature",
+        "English B",
+        "Chinese B",
+        "Mandarin ab initio",
+        "Spanish B",
+        "Spanish ab initio",
+        "Business Management",
+        "Economics",
+        "Global Politics",
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Computer Science",
+        "Design Technology",
+        "Mathematics: Analysis and Approaches",
+        "Mathematics: Applications and Interpretation",
+        "Music",
+        "Visual Arts",
+        "Theory of Knowledge"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "한국어 공식 명칭 공식 페이지 확인 안 됨",
+        "학비·EAL 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Gwangju Foreign School|광주",
+    "status": "ok",
+    "name_en": "Gwangju International School",
+    "name_ko": "광주국제외국인학교 (구 광주외국인학교)",
+    "short": "GIS",
+    "country": "한국",
+    "city": "광주",
+    "area": "북구",
+    "website": "https://gwangjuinternationalschool.org/",
+    "founded": {
+      "v": "1999-03-14 (외국인학교 정보공시 개교일)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=29&schoolType=ST01"
+    },
+    "grades": {
+      "v": "Pre-Kindergarten through Grade 12",
+      "src": "https://gwangjuinternationalschool.org/"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://gwangjuinternationalschool.org/"
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 중순 (Mid-August)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=29&schoolType=ST01"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "MAP Screening Test (Mathematics & Reading)",
+        "English writing activity",
+        "1:1 interview"
+      ],
+      "src": "https://gwangjuinternationalschool.org/admissions/application-process"
+    },
+    "admission_steps": {
+      "v": [
+        "입학 상담",
+        "시험 신청·최근 3년 성적표·전형료·중고등 추천서 2부",
+        "입학 평가(MAP·작문·면접)",
+        "약 1주 내 결과",
+        "온라인 지원서·서류 제출",
+        "납부·등록 확정"
+      ],
+      "src": "https://gwangjuinternationalschool.org/admissions/application-process"
+    },
+    "application_fee": {
+      "v": "Test Assessment Fee: 100,000 KRW",
+      "src": "https://gwangjuinternationalschool.org/admissions/application-process"
+    },
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "WASC"
+      ],
+      "src": "https://gwangjuinternationalschool.org/admissions"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "1~12학년: 광주시 조례 제정으로 해외 거주 요건 완전 폐지, 한국 국적 학생은 내국인으로 분류되며 내국인 정원은 전체 정원의 50%까지. 부모 중 1명 이상 외국 국적이면 외국인 학생, 부모 모두 한국 국적(이중국적 포함)이면 내국인",
+      "src": "https://gwangjuinternationalschool.org/admissions/application-process"
+    },
+    "notes": "2026년 3월부터 광주외국인학교(Kwangju Foreign School)에서 광주국제외국인학교(Gwangju International School)로 교명 변경(외국인학교 정보공시). kwangjufs.org는 새 사이트로 연결. 고등 AP 여부 등 과목 목록은 공식 페이지에서 미확인.",
+    "k": {
+      "name_ko": "광주국제외국인학교",
+      "short": "GIS",
+      "city": "광주",
+      "area": "북구",
+      "grades": "프리킨더가든(Pre-K)~12학년",
+      "year_start": "8월 중순",
+      "founded": 1999,
+      "system": "미국식",
+      "tests": [
+        "MAP 선별 시험(수학·읽기)",
+        "영어 쓰기 활동",
+        "1:1 면접"
+      ],
+      "steps": [
+        "입학 상담",
+        "시험 신청·최근 3년 성적표·전형료·추천서 2부 제출",
+        "입학 평가(MAP·작문·면접)",
+        "결과 통보(약 1주)",
+        "온라인 지원서·서류 제출",
+        "납부·등록 확정"
+      ],
+      "fee": "평가 수수료 KRW 100,000",
+      "eal": null,
+      "knote": "1~12학년은 광주시 조례로 해외 거주 요건이 없어졌어요. 한국 국적 학생은 내국인으로 분류되고, 내국인 정원은 전체의 50%까지예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "2026년 3월 교명 변경(구 광주외국인학교, Kwangju Foreign School)",
+        "학생 수·국적 수·AP 과목 미확인"
+      ]
+    }
+  },
+  {
+    "q": "Hyundai Foreign School|울산",
+    "status": "ok",
+    "name_en": "Ulsan Hyundai International School",
+    "name_ko": "울산현대국제학교 (구 현대외국인학교)",
+    "short": "UHIS",
+    "country": "한국",
+    "city": "울산",
+    "area": "동구",
+    "website": "https://uhis.or.kr/",
+    "founded": {
+      "v": 1982,
+      "src": "https://uhis.or.kr/explore-uhis"
+    },
+    "grades": {
+      "v": "Years 1–9 (mixed-age classes: Years 1/2, 3/4, 5/6, 7/8/9)",
+      "src": "https://uhis.or.kr/explore-uhis"
+    },
+    "system": {
+      "v": "British (UK age system, September 1st cutoff)",
+      "src": "https://hyundaiforeignschool.com/admission-criteria"
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": {
+      "v": "Students are classified according to age based on the UK system (September 1st cutoff)",
+      "src": "https://hyundaiforeignschool.com/admission-criteria"
+    },
+    "admission_tests": null,
+    "admission_steps": {
+      "v": [
+        "Admission Criteria 확인",
+        "Admissions Form 제출",
+        "학교 투어",
+        "학부모·학생·교사 인터뷰",
+        "등교 시작(연중 수시 입학)"
+      ],
+      "src": "https://uhis.or.kr/explore-uhis"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "English as an Additional Language support available; 입학 시 영어 능력 요건 없음",
+      "src": "https://uhis.or.kr/explore-uhis"
+    },
+    "language_policy": {
+      "v": "수업 언어 영어, 모국어 사용은 정체성으로 존중",
+      "src": "https://hyundaiforeignschool.com/admission-criteria"
+    },
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "CIS"
+      ],
+      "src": "https://uhis.or.kr/school-history"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "외국인학교(초중등교육법 60조의2)로 자격: 부모 중 1명 이상 외국 국적, 또는 한국 국적 학생이 해외 합산 3년(1,095일) 이상 거주(연속 불필요), 또는 국적법 4조 귀화자 자녀 일부",
+      "src": "https://uhis.or.kr/explore-uhis"
+    },
+    "notes": "2025년 12월 Hyundai Foreign School에서 Ulsan Hyundai International School로 교명 변경, 사이트 uhis.or.kr. 1982년 현 HD현대가 설립. 2023년 12월 울산과학대 캠퍼스 내로 이전. 현재 Year 1–9만 운영(고등 과정 없음). 한국어 교명은 공식 확인 못해 번역 표기.",
+    "k": {
+      "name_ko": "울산현대국제학교",
+      "short": null,
+      "city": "울산",
+      "area": "동구",
+      "grades": "1~9학년(혼합 학년 반)",
+      "year_start": null,
+      "founded": 1982,
+      "system": "영국식",
+      "tests": [],
+      "steps": [
+        "입학 기준 확인",
+        "입학 양식 제출",
+        "학교 투어",
+        "학부모·학생·교사 인터뷰",
+        "등교 시작(연중 수시 입학)"
+      ],
+      "fee": null,
+      "eal": "추가 언어로서의 영어(EAL) 지원이 있고, 입학 시 영어 능력 요건은 없어요.",
+      "knote": "부모 중 1명 이상이 외국 국적이거나, 한국 국적 학생이 해외에서 합산 3년(1,095일) 이상 거주해야 해요. 연속 거주는 필요 없어요.",
+      "cutoff": "영국 학제 기준으로 9월 1일 기준 나이에 따라 학년을 배정해요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "수업 언어는 영어예요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "2025년 12월 교명 변경(구 현대외국인학교), 한국어 교명은 번역 표기",
+        "고등 과정 없이 1~9학년만 운영"
+      ]
+    }
+  },
+  {
+    "q": "Geoje International School|거제",
+    "status": "ok",
+    "name_en": "Atherton International School",
+    "name_ko": "애서튼국제외국인학교 (구 거제국제외국인학교)",
+    "short": "AIS",
+    "country": "한국",
+    "city": "거제",
+    "area": "옥포동",
+    "website": "https://atherton.sc.kr/",
+    "founded": {
+      "v": "2002-12-30 개교(1975년부터 외국인 단체로 운영, 2002년 경남교육청 인가)",
+      "src": "https://www.isi.go.kr/schoolInfo/SinfoView.do?schoolId=44&schoolType=ST01"
+    },
+    "grades": {
+      "v": "Early Years (age 2–3) to Year 13",
+      "src": "https://www.atherton.sc.kr/about"
+    },
+    "system": {
+      "v": "British (English National Curriculum, Cambridge IGCSE/A Level)",
+      "src": "https://www.atherton.sc.kr/about"
+    },
+    "programmes": {
+      "v": [
+        "EYFS",
+        "English National Curriculum",
+        "IGCSE",
+        "A Level",
+        "IB DP (candidate)"
+      ],
+      "src": [
+        "https://www.atherton.sc.kr/about",
+        "https://www.atherton.sc.kr/home"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": {
+      "v": "Years 10–11 up to 8 IGCSE subjects, Years 12–13 up to 3 A-Level subjects (과목명 목록 미공개; 개설 교과: social studies, co-ordinated sciences, mathematics, physics, English literature, computer science, art, music, economics, Spanish, Korean, PE)",
+      "src": "https://www.atherton.sc.kr/academics"
+    },
+    "results": null,
+    "year_start": {
+      "v": "8월 (Beginning date of school: August)",
+      "src": "https://www.isi.go.kr/schoolInfo/SinfoView.do?schoolId=44&schoolType=ST01"
+    },
+    "age_cutoff": {
+      "v": "3 years old and older based on September 1st can apply (Foundation)",
+      "src": "https://www.atherton.sc.kr/admissions"
+    },
+    "admission_tests": {
+      "v": [
+        "Induction Assessment Examination",
+        "Principal meeting"
+      ],
+      "src": "https://www.atherton.sc.kr/application-process"
+    },
+    "admission_steps": {
+      "v": [
+        "지원서·서류 이메일 제출",
+        "서류 검토·교장 미팅",
+        "학비 청구서 발행",
+        "납부",
+        "입학 평가",
+        "등교일 확정"
+      ],
+      "src": "https://www.atherton.sc.kr/application-process"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": {
+      "v": "Spanish, Korean 개설",
+      "src": "https://www.atherton.sc.kr/academics"
+    },
+    "students": null,
+    "nationalities": {
+      "v": "영국·미국·노르웨이·인도 등 25여 개국(정보공시 학교 소개, 연도 미표기)",
+      "src": "https://www.isi.go.kr/schoolInfo/SinfoView.do?schoolId=44&schoolType=ST01"
+    },
+    "accreditation": {
+      "v": [
+        "CIS",
+        "WASC"
+      ],
+      "src": "https://www.atherton.sc.kr/copy-of-mission-and-guiding-statements"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "'We welcome both international students and qualifying Koreans' (자격 세부는 2026-27 Admission Information PDF에 있으나 미확인)",
+      "src": "https://www.atherton.sc.kr/home"
+    },
+    "notes": "외국인학교 정보공시 목록의 거제국제외국인학교(iskoje.org)가 현재 Atherton International School(atherton.sc.kr)로 연결됨. 정보공시엔 IPC·IMYC 운영으로 적혀 있으나 학교 사이트는 English National Curriculum·IGCSE·A Level, IB DP 후보학교로 안내(사이트 기준 최신). 연중 지원 가능.",
+    "k": {
+      "name_ko": "애서튼국제외국인학교",
+      "short": "AIS",
+      "city": "거제",
+      "area": "옥포동",
+      "grades": "얼리 이어스(만 2~3세)~13학년",
+      "year_start": "8월",
+      "founded": 2002,
+      "system": "영국식",
+      "tests": [
+        "입학 평가",
+        "교장 면담"
+      ],
+      "steps": [
+        "지원서·서류 이메일 제출",
+        "서류 검토·교장 면담",
+        "학비 청구서 발행",
+        "납부",
+        "입학 평가",
+        "등교일 확정"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "국제 학생과 자격을 갖춘 한국 학생을 함께 받는다고 안내돼 있어요.",
+      "cutoff": "9월 1일 기준 만 3세 이상이면 지원할 수 있어요(Foundation).",
+      "students": null,
+      "nationalities": "25여 개국",
+      "results": null,
+      "langp": "스페인어와 한국어 과목이 개설돼 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "Social Studies",
+        "Co-ordinated Sciences",
+        "Mathematics",
+        "Physics",
+        "English Literature",
+        "Computer Science",
+        "Art",
+        "Music",
+        "Economics",
+        "Spanish",
+        "Korean",
+        "Physical Education"
+      ],
+      "flags": [
+        "IGCSE/A Level 과목 목록은 공식 목록이 아니라 개설 교과 기준",
+        "한국 학생 자격 세부 미확인",
+        "정보공시의 IPC·IMYC 표기와 학교 사이트 내용이 다름"
+      ]
+    }
+  },
+  {
+    "q": "대원국제중학교|서울",
+    "status": "ok",
+    "name_en": "Daewon International Middle School",
+    "name_ko": "대원국제중학교",
+    "short": "대원국제중",
+    "country": "한국",
+    "city": "서울",
+    "area": null,
+    "website": "http://daewon.ms.kr/",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "전산 추첨"
+      ],
+      "src": "http://daewon.ms.kr/?act=file_proxy&path=download/board/14081/111018/3/1/2027%C7%D0%B3%E2%B5%B5+%B4%EB%BF%F8%B1%B9%C1%A6%C1%DF%C7%D0%B1%B3+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC+%BF%E4%B0%AD.pdf"
+    },
+    "admission_steps": {
+      "v": [
+        "지원 자격: 서울 소재 초등학교 졸업(예정)자 또는 동등 학력자로 서울 거주(해외에서 원서 접수 시 거주지 제한 없음, 국내 중학교 재학자 지원 불가)",
+        "증빙서류 사전 검토(2026.10.14~16, 희망자)",
+        "입학원서 접수(2026.10.23~10.30)",
+        "전산 추첨으로 선발(사회통합전형은 1~3순위 단계별 추첨 70%/20%/10%)",
+        "불합격자 중 전형별 15% 전산추첨으로 예비합격자 선정"
+      ],
+      "src": "http://daewon.ms.kr/?act=file_proxy&path=download/board/14081/111018/3/1/2027%C7%D0%B3%E2%B5%B5+%B4%EB%BF%F8%B1%B9%C1%A6%C1%DF%C7%D0%B1%B3+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC+%BF%E4%B0%AD.pdf"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "2027학년도 모집: 정원 내 일반전형 128명·사회통합전형 32명, 정원 외 보훈자자녀 4명 이내, 합계 164명(5학급)",
+      "src": "http://daewon.ms.kr/?act=file_proxy&path=download/board/14081/111018/3/1/2027%C7%D0%B3%E2%B5%B5+%B4%EB%BF%F8%B1%B9%C1%A6%C1%DF%C7%D0%B1%B3+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC+%BF%E4%B0%AD.pdf"
+    },
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "전국 '학생을 선발하는 중학교' 중 1개교만 지원 가능. 내국인의 국내 학력 미인정 외국인학교 학력은 인정하지 않음",
+      "src": "http://daewon.ms.kr/?act=file_proxy&path=download/board/14081/111018/3/1/2027%C7%D0%B3%E2%B5%B5+%B4%EB%BF%F8%B1%B9%C1%A6%C1%DF%C7%D0%B1%B3+%BD%C5%C0%D4%BB%FD+%C0%D4%C7%D0%C0%FC%C7%FC+%BF%E4%B0%AD.pdf"
+    },
+    "notes": "한국 학교(국제중, 사립). 2027학년도 요강 2026.7.22 공고, 최종 합격 2026.12.1 발표(학교 입학게시판). 외국어 과목·교육과정 특징·학교알리미 학생 수는 이번 조사에서 미확인.",
+    "k": {
+      "name_ko": "대원국제중학교",
+      "short": null,
+      "city": "서울",
+      "area": null,
+      "grades": "중학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [
+        "전산 추첨"
+      ],
+      "steps": [
+        "지원 자격 확인(서울 소재 초등학교 졸업(예정)자 등)",
+        "증빙서류 사전 검토(2026.10.14~16, 희망자)",
+        "입학원서 접수(2026.10.23~10.30)",
+        "전산 추첨 선발(사회통합전형은 1~3순위 단계별 추첨 70%·20%·10%)",
+        "불합격자 중 전형별 15% 전산 추첨으로 예비합격자 선정"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "서울 거주 요건이 있고, 국내 중학교 재학자는 지원할 수 없어요. 국내 학력으로 인정되지 않는 외국인학교 학력은 인정하지 않아요.",
+      "cutoff": null,
+      "students": "2027학년도 모집 164명(정원 내 160명, 정원 외 보훈자녀 4명 이내)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "students는 학생 수가 아니라 2027학년도 모집 인원",
+        "영어 과목·교육과정 미확인"
+      ]
+    }
+  },
+  {
+    "q": "영훈국제중학교|서울",
+    "status": "ok",
+    "name_en": "Younghoon International Middle School",
+    "name_ko": "영훈국제중학교",
+    "short": "영훈국제중",
+    "country": "한국",
+    "city": "서울",
+    "area": null,
+    "website": "https://www.younghoon.ms.kr/",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": {
+      "v": [
+        "지원 자격: 서울 소재 초등학교 졸업(예정)자 또는 동등 학력자로 원서 접수일 현재 전 가족 서울 주민등록·실거주(해외 접수자는 거주지 제한 없음, 국내 중학교 재학자 지원 불가)",
+        "일반전형/사회통합전형(기회균등 1순위·사회다양성 2순위 등)/보훈자 자녀전형 중 1개 지원"
+      ],
+      "src": "https://www.younghoon.ms.kr/younghoon_m/education-intro/admission-current-year.do?mode=fileDownload&articleNo=64490&attachNo=43545"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "2027학년도 모집: 정원 내 일반전형 128명·사회통합전형 32명, 정원 외 보훈자 자녀 4명 이내, 합계 164명(5학급)",
+      "src": "https://www.younghoon.ms.kr/younghoon_m/education-intro/admission-current-year.do?mode=fileDownload&articleNo=64490&attachNo=43545"
+    },
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "전국 학생 선발 중학교 1개교만 지원 가능. 내국인의 국내 학력 미인정 외국인학교 학력은 인정하지 않음",
+      "src": "https://www.younghoon.ms.kr/younghoon_m/education-intro/admission-current-year.do?mode=fileDownload&articleNo=64490&attachNo=43545"
+    },
+    "notes": "한국 학교(국제중, 사립). 요강 PDF 앞부분만 확인해 선발 방법(추첨 여부) 원문은 미확인(대원국제중 요강은 전산 추첨). 입학문의 02-970-4602/4636. 외국어·교육과정 미확인.",
+    "k": {
+      "name_ko": "영훈국제중학교",
+      "short": null,
+      "city": "서울",
+      "area": null,
+      "grades": "중학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [],
+      "steps": [
+        "지원 자격 확인(서울 소재 초등학교 졸업(예정)자 등, 해외 접수자는 거주지 제한 없음)",
+        "전형 선택: 일반 / 사회통합(기회균등 1순위·사회다양성 2순위 등) / 보훈자 자녀 중 1개"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "전국에서 학생을 뽑는 중학교 중 1개교만 지원할 수 있어요. 국내 학력으로 인정되지 않는 외국인학교 학력은 인정하지 않아요.",
+      "cutoff": null,
+      "students": "2027학년도 모집 164명(정원 내 160명, 정원 외 보훈자 자녀 4명 이내)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "선발 방법(추첨 여부) 원문 미확인",
+        "영어·교육과정 미확인"
+      ]
+    }
+  },
+  {
+    "q": "청심국제중학교|가평",
+    "status": "ok",
+    "name_en": "Cheongshim International Middle School",
+    "name_ko": "청심국제중학교",
+    "short": "청심국제중",
+    "country": "한국",
+    "city": "경기 가평군",
+    "area": null,
+    "website": "https://admission.csia.hs.kr/",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "1단계 전산 추첨(전형별 모집인원 2배수)",
+        "2단계 면접 40점(자기주도학습 25 + 인성 15, 학교생활기록부·자기소개서 1,500자 기반)"
+      ],
+      "src": "https://admission.csia.hs.kr/?act=file_proxy&path=download/board/14058/1611/403/2/2027%C7%D0%B3%E2%B5%B5+%C3%BB%BD%C9%B1%B9%C1%A6%C1%DF%C7%D0%B1%B3+%BD%C5%C0%D4%BB%FD+%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+    },
+    "admission_steps": {
+      "v": [
+        "1단계 온라인 원서접수(2026.10.22~10.26)",
+        "1단계 전산 추첨(10.29, 2배수: 일반 160명 등)",
+        "자기소개서·서류 제출",
+        "2단계 면접",
+        "최종 합격 발표"
+      ],
+      "src": [
+        "http://admission.csia.hs.kr/hosts/admission.csia.hs.kr/link_doc/admission_middle_sample3.pdf",
+        "https://admission.csia.hs.kr/?act=file_proxy&path=download/board/14058/1611/403/2/2027%C7%D0%B3%E2%B5%B5+%C3%BB%BD%C9%B1%B9%C1%A6%C1%DF%C7%D0%B1%B3+%BD%C5%C0%D4%BB%FD+%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+      ]
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "2027학년도 모집: 남녀 4학급 100명(일반 80·사회통합 20, 한 성별 60% 초과 불가), 정원 외 국가유공자 자녀 3명·특례입학 2명. 전국 단위 모집",
+      "src": "https://admission.csia.hs.kr/?act=file_proxy&path=download/board/14058/1611/403/2/2027%C7%D0%B3%E2%B5%B5+%C3%BB%BD%C9%B1%B9%C1%A6%C1%DF%C7%D0%B1%B3+%BD%C5%C0%D4%BB%FD+%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+    },
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "특례입학(정원 외 2명): 외국에서 부모와 2년 이상 거주하며 외국 학교 2년 이상 수학한 자 등(경기도교육청 기준, 초4~6학년 재학기간만 인정). 자기소개서에 공인어학시험(TOEFL·TEPS 등) 성적·수상 기재 불가",
+      "src": "https://admission.csia.hs.kr/?act=file_proxy&path=download/board/14058/1611/403/2/2027%C7%D0%B3%E2%B5%B5+%C3%BB%BD%C9%B1%B9%C1%A6%C1%DF%C7%D0%B1%B3+%BD%C5%C0%D4%BB%FD+%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+    },
+    "notes": "한국 학교(국제중, 사립, 전국 모집). 외국어 과목·교육과정·기숙사 원문은 이번에 미확인.",
+    "k": {
+      "name_ko": "청심국제중학교",
+      "short": null,
+      "city": "가평군",
+      "area": null,
+      "grades": "중학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [
+        "전산 추첨(전형별 2배수)",
+        "면접(40점: 자기주도학습 25, 인성 15)"
+      ],
+      "steps": [
+        "1단계 온라인 원서 접수(2026.10.22~10.26)",
+        "1단계 전산 추첨(10.29, 전형별 2배수)",
+        "자기소개서·서류 제출",
+        "2단계 면접",
+        "최종 합격 발표"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "특례입학은 외국에서 부모와 2년 이상 거주하고 외국 학교를 2년 이상 다닌 경우 등이 해당돼요(초4~6학년 재학기간만 인정). 자기소개서에는 공인어학시험 성적과 수상 실적을 쓸 수 없어요.",
+      "cutoff": null,
+      "students": "2027학년도 모집 100명(일반 80, 사회통합 20, 한 성별 60% 초과 불가). 정원 외 국가유공자 자녀 3명, 특례 2명",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "외국어·교육과정·기숙사 미확인"
+      ]
+    }
+  },
+  {
+    "q": "부산국제중학교|부산",
+    "status": "ok",
+    "name_en": "Busan International Middle School",
+    "name_ko": "부산국제중학교",
+    "short": "부산국제중",
+    "country": "한국",
+    "city": "부산",
+    "area": null,
+    "website": "https://school.busanedu.net/gukje-m/main.do",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "한국 학교(국제계열 공립). 학교 홈페이지에 '2027학년도 부산국제중학교 신입생 입학전형요강'(hwp) 게시 확인(https://school.busanedu.net/gukje-m/cm/cntnts/cntntsView.do?cntntsId=5338&mi=1000247). hwp 원문을 열지 못해 모집 인원·전형 방법은 null(사설 칼럼에는 정원 내 54명·귀국자전형·전산 추첨으로 소개되나 공식 원문 미대조).",
+    "k": {
+      "name_ko": "부산국제중학교",
+      "short": null,
+      "city": "부산",
+      "area": null,
+      "grades": "중학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "공립 국제계열 학교, 모집 인원·전형 원문 미확인",
+        "공식 요강 원문 미대조라 값 비움"
+      ]
+    }
+  },
+  {
+    "q": "선인국제중학교|인천",
+    "status": "ok",
+    "name_en": null,
+    "name_ko": "선인국제중학교",
+    "short": null,
+    "country": "한국",
+    "city": "경남 진주시",
+    "area": "대곡면",
+    "website": "https://suningukje-m.gne.go.kr/suningukje-m/main.do",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "목록 지역은 '인천'이나 공식 홈페이지 주소는 (52603) 경남 진주시 대곡면 월암로 341, 경남교육청 도메인(gne.go.kr). 지역 확인 필요. 홈페이지에 '2027학년도 신입생' 공지 게시판은 있으나 본문이 스크립트로만 열려 모집 인원·전형 방법 미확인.",
+    "k": {
+      "name_ko": "선인국제중학교",
+      "short": null,
+      "city": null,
+      "area": null,
+      "grades": "중학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "목록 지역은 인천이지만 공식 주소는 경남 진주시 대곡면이라 지역 확인 필요",
+        "모집 인원·전형 방법 미확인"
+      ]
+    }
+  },
+  {
+    "q": "서울국제고등학교|서울",
+    "status": "ok",
+    "name_en": "Seoul Global High School",
+    "name_ko": "서울국제고등학교",
+    "short": "서울국제고",
+    "country": "한국",
+    "city": "서울",
+    "area": "종로구",
+    "website": "https://sghs.sen.hs.kr/",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "자기주도학습전형: 1단계 영어 교과성적 160점 + 출결(감점)으로 1.5배수",
+        "2단계 1단계 성적 + 면접 40점"
+      ],
+      "src": "https://hischool.go.kr/FileDown.do?atchFileId=FILE_000000000044981&fileSn=0"
+    },
+    "admission_steps": {
+      "v": [
+        "지원 자격: 서울 소재 중학교 졸업예정자 등(전 가족 서울 주민등록·실거주) 또는 국제고 없는 시·도 중학교 졸업예정자",
+        "원서 접수(1개 전형만)",
+        "1단계 1.5배수 선발(동점 시 영어→국어·사회 성취도→출결)",
+        "2단계 면접",
+        "최종 합격"
+      ],
+      "src": "https://hischool.go.kr/FileDown.do?atchFileId=FILE_000000000044981&fileSn=0"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": {
+      "v": "국어, 한국사, 제2외국어를 제외한 모든 과목을 영어로 진행·평가",
+      "src": "https://hischool.go.kr/FileDown.do?atchFileId=FILE_000000000044981&fileSn=0"
+    },
+    "students": {
+      "v": "2027학년도 모집: 정원 내 150명(일반 90, 서울지역기회균등 30, 일반사회통합 30), 정원 외 7명(보훈자자녀 4, 고입특례 3), 학급당 25명 기준",
+      "src": "https://hischool.go.kr/FileDown.do?atchFileId=FILE_000000000044981&fileSn=0"
+    },
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": {
+      "v": true,
+      "src": "https://hischool.go.kr/FileDown.do?atchFileId=FILE_000000000044981&fileSn=0"
+    },
+    "korean_note": {
+      "v": "고입특례대상자전형(정원 외 3명): 서울시 고등학교 특례 신입학 자격심사 적격 판정자",
+      "src": "https://hischool.go.kr/FileDown.do?atchFileId=FILE_000000000044981&fileSn=0"
+    },
+    "notes": "한국 학교(공립 국제고). 요강은 고입정보포털(hischool.go.kr) 게시 승인본. 생활관 운영, 모든 학생 주말 전원 귀가, 1인1기·태권도 필수. 서울시교육청 발표 2027 지원율 일반 2.42:1, 사회통합 1.17:1(http://enews.sen.go.kr/news/view.do?bbsSn=192743&step1=3&step2=1).",
+    "k": {
+      "name_ko": "서울국제고등학교",
+      "short": null,
+      "city": "서울",
+      "area": "종로구",
+      "grades": "고등학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [
+        "영어 교과 성적(160점)+출결 감점",
+        "면접(40점)"
+      ],
+      "steps": [
+        "원서 접수(1개 전형만)",
+        "1단계: 영어 교과 성적·출결로 1.5배수 선발",
+        "2단계: 면접",
+        "최종 합격"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "서울 소재 중학교 졸업예정자 등 전 가족 서울 주민등록·실거주가 기준이에요. 국제고가 없는 다른 시·도 중학교 졸업예정자도 지원할 수 있어요.",
+      "cutoff": null,
+      "students": "2027학년도 모집 150명(일반 90, 서울지역기회균등 30, 일반사회통합 30). 정원 외 7명",
+      "nationalities": null,
+      "results": null,
+      "langp": "국어·한국사·제2외국어를 뺀 모든 과목을 영어로 진행하고 평가해요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "고양국제고등학교|고양",
+    "status": "ok",
+    "name_en": "Goyang International High School",
+    "name_ko": "고양국제고등학교",
+    "short": "고양국제고",
+    "country": "한국",
+    "city": "경기 고양시",
+    "area": null,
+    "website": "http://www.ggg.hs.kr/",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "자기주도학습전형: 1단계 영어 내신(중2·3 4개 학기, 160점) + 출결 감점으로 1.5~2배수",
+        "2단계 1단계 성적 160 + 면접 40(자기주도학습·인성 영역)"
+      ],
+      "src": "http://m.ggg.hs.kr/html/sub02/sub02_1.asp?bno=222&board_mode=view&menu_no=490"
+    },
+    "admission_steps": {
+      "v": [
+        "1단계 영어 내신·출결",
+        "1단계 동점 시 국어·사회 성취도 순 반영",
+        "2단계 면접",
+        "외국인·특례입학대상자·검정고시 합격자는 다른 전형자료 활용 가능"
+      ],
+      "src": "http://m.ggg.hs.kr/html/sub02/sub02_1.asp?bno=222&board_mode=view&menu_no=490"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "2027학년도 남·여 혼합 8학급 모집(세부 인원은 첨부 요항)",
+      "src": "http://m.ggg.hs.kr/html/sub02/sub02_1.asp?bno=225&board_mode=view&menu_no=490&page=1"
+    },
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "한국 학교(공립 국제고). 위 전형 방법은 학교가 게시한 '2027 경기도 고등학교 입학전형 기본계획 중 자기주도학습전형' 안내. 세부 모집 인원은 요항 첨부파일 미열람으로 미기재(사설 자료상 200명).",
+    "k": {
+      "name_ko": "고양국제고등학교",
+      "short": null,
+      "city": "고양",
+      "area": null,
+      "grades": "고등학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [
+        "영어 내신(160점)+출결 감점",
+        "면접(40점)"
+      ],
+      "steps": [
+        "1단계: 영어 내신·출결 (1.5~2배수 선발)",
+        "1단계 동점 시 국어·사회 성취도 반영",
+        "2단계: 면접",
+        "외국인·특례·검정고시 합격자는 다른 전형 자료 활용 가능"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "2027학년도 남·여 혼합 8학급 모집(세부 인원은 요강 참조)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "정원 세부 인원 요강 확인 필요",
+        "경기도 공통 자기주도학습전형 기준 전형 방법"
+      ]
+    }
+  },
+  {
+    "q": "동탄국제고등학교|화성",
+    "status": "ok",
+    "name_en": "Dongtan International High School",
+    "name_ko": "동탄국제고등학교",
+    "short": "동탄국제고",
+    "country": "한국",
+    "city": "경기 화성시",
+    "area": "동탄",
+    "website": "https://dtg.hs.kr/",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "한국 학교(공립 국제고). 학교 홈페이지 '동탄국제고 2027학년도 신입생 입학전형 요강' 페이지(https://www.dtg.hs.kr/sys/bbs/board.php?bo_table=020203&wr_id=6) 확인, 본문은 이미지라 인원·전형 원문 미추출. 주소 경기도 화성시 동탄나루로 27. 경기도 국제고 공통 자기주도학습전형(영어 내신 160+출결, 면접 40). 사설 자료상 2027 정원 내 200명(일반 120·지역우수자 40·사회통합 40), IB 월드스쿨 언급이 있으나 IBO 공식 페이지 미확인.",
+    "k": {
+      "name_ko": "동탄국제고등학교",
+      "short": null,
+      "city": "화성",
+      "area": "동탄",
+      "grades": "고등학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [
+        "영어 내신(160점)+출결 감점",
+        "면접(40점)"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "경기도 공통 전형 기준이라 학교 원문 미확인",
+        "2027 요강 본문이 이미지라 인원·전형 원문 미추출",
+        "IB 월드스쿨 언급은 공식 확인 안 됨"
+      ]
+    }
+  },
+  {
+    "q": "청심국제고등학교|가평",
+    "status": "ok",
+    "name_en": "Cheongshim International Academy (High School)",
+    "name_ko": "청심국제고등학교",
+    "short": "청심국제고",
+    "country": "한국",
+    "city": "경기 가평군",
+    "area": null,
+    "website": "https://admission.csia.hs.kr/",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "자기주도학습전형"
+      ],
+      "src": "http://admission.csia.hs.kr/?act=file_proxy&path=download/board/14058/1611/423/1/1.+2027+%C3%BB%BD%C9%B1%B9%C1%A6%B0%ED+%BD%C5%C0%D4%BB%FD+%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+    },
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "2027학년도 모집: 남녀공학 4학급 104명(일반 64, 지역우수자 20=가평군 소재 중학교 2026.3.1 이전부터 재학·졸업예정, 사회통합 20), 정원 외 특례입학 2명·국가유공자 자녀 3명",
+      "src": "http://admission.csia.hs.kr/?act=file_proxy&path=download/board/14058/1611/423/1/1.+2027+%C3%BB%BD%C9%B1%B9%C1%A6%B0%ED+%BD%C5%C0%D4%BB%FD+%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+    },
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "특례입학대상자(정원 외 2명): 초·중등교육법 시행령 제82조 제3항 제2호·제3호 해당자",
+      "src": "http://admission.csia.hs.kr/?act=file_proxy&path=download/board/14058/1611/423/1/1.+2027+%C3%BB%BD%C9%B1%B9%C1%A6%B0%ED+%BD%C5%C0%D4%BB%FD+%C0%FC%C7%FC%BF%E4%C7%D7.pdf"
+    },
+    "notes": "한국 학교(사립 국제고). 단계별 전형 세부·외국어·교육과정은 이번에 미확인.",
+    "k": {
+      "name_ko": "청심국제고등학교",
+      "short": null,
+      "city": "가평군",
+      "area": null,
+      "grades": "고등학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [
+        "자기주도학습전형"
+      ],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "정원 외 특례입학은 초·중등교육법 시행령 제82조 제3항 제2·3호 해당자예요.",
+      "cutoff": null,
+      "students": "2027학년도 남녀공학 4학급 104명(일반 64, 지역우수자 20, 사회통합 20). 정원 외 특례 2명, 국가유공자 자녀 3명",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "단계별 전형 세부·외국어·교육과정 미확인"
+      ]
+    }
+  },
+  {
+    "q": "부산국제고등학교|부산",
+    "status": "ok",
+    "name_en": "Busan International High School",
+    "name_ko": "부산국제고등학교",
+    "short": "부산국제고",
+    "country": "한국",
+    "city": "부산",
+    "area": "부산진구",
+    "website": null,
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "한국 학교(공립 국제고). 학교 공식 요강 원문을 이번에 열지 못함. 언론·블로그상 2027 정원 내 160명(8학급, 일반 128·사회통합 32), 1단계 영어 160+출결 1.5배수, 면접 40점으로 소개되나 공식 원문 미대조라 값은 비움.",
+    "k": {
+      "name_ko": "부산국제고등학교",
+      "short": null,
+      "city": "부산",
+      "area": "부산진구",
+      "grades": "고등학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학교 공식 요강 원문 미확인이라 값 비움"
+      ]
+    }
+  },
+  {
+    "q": "인천국제고등학교|인천",
+    "status": "ok",
+    "name_en": "Incheon International High School",
+    "name_ko": "인천국제고등학교",
+    "short": "인천국제고",
+    "country": "한국",
+    "city": "인천",
+    "area": "중구 영종",
+    "website": null,
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "한국 학교(공립 국제고). 학교 공식 요강 원문 미확인. 언론(교육을 비추다 2026.11.15)상 2027 정원 내 138명(일반 110·사회통합 28, 6학급), 1단계 2배수, 면접 40점 - 공식 원문 미대조라 값은 비움.",
+    "k": {
+      "name_ko": "인천국제고등학교",
+      "short": null,
+      "city": "인천",
+      "area": "중구 영종",
+      "grades": "고등학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학교 공식 요강 원문 미확인이라 값 비움"
+      ]
+    }
+  },
+  {
+    "q": "세종국제고등학교|세종",
+    "status": "ok",
+    "name_en": "Sejong Global High School",
+    "name_ko": "세종국제고등학교",
+    "short": "세종국제고",
+    "country": "한국",
+    "city": "세종",
+    "area": null,
+    "website": "https://sjgl.sjeduhs.kr/sjgl-h/main.do",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": null,
+    "notes": "한국 학교(공립 국제고). 학교 공지에 '2027학년도 신입생 입학전형요강 공고 안내'(2026.9.11) 게시 확인, 고입정보포털 PDF(https://hischool.go.kr/FileDown.do?atchFileId=FILE_000000000047348&fileSn=0)는 내려받았으나 텍스트 추출 실패. 사설 자료상 정원 내 100명(일반 80 중 세종 지역우수자 24 우선, 사회통합 20), 정원 외 6명 이내 - 공식 원문 미대조라 값은 비움.",
+    "k": {
+      "name_ko": "세종국제고등학교",
+      "short": null,
+      "city": "세종",
+      "area": null,
+      "grades": "고등학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "공식 요강 PDF 텍스트 추출 실패로 값 비움"
+      ]
+    }
+  },
+  {
+    "q": "대구국제고등학교|대구",
+    "status": "ok",
+    "name_en": "Daegu International High School",
+    "name_ko": "대구국제고등학교",
+    "short": "대구국제고",
+    "country": "한국",
+    "city": "대구",
+    "area": null,
+    "website": "https://dhi.dge.hs.kr/",
+    "founded": null,
+    "grades": null,
+    "system": {
+      "v": "Korean",
+      "src": null
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "1단계: 영어 내신 성적 + 출결(감점) 160점, 해당 전형 1.5배수",
+        "2단계: 1단계 점수 160 + 면접 40 = 200점"
+      ],
+      "src": "https://dhi.dge.hs.kr/dhih/cf/fileDownload.do?fileKey=1221d34d706092119f6ece5e9c7800a7"
+    },
+    "admission_steps": {
+      "v": [
+        "지원 자격: 대구 및 국제고 없는 타 시·도 중학교 졸업예정자 또는 동등 학력자",
+        "일반·사회통합·특례입학 중 1개 전형 지원",
+        "1단계 1.5배수 선발",
+        "2단계 면접",
+        "최종 합격"
+      ],
+      "src": "https://dhi.dge.hs.kr/dhih/cf/fileDownload.do?fileKey=1221d34d706092119f6ece5e9c7800a7"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "2027학년도 모집: 120명(학급당 20명, 6학급, 남녀공학) - 일반 96, 사회통합 24(기회균등 12·사회다양성 12), 정원 외 특례입학 2명",
+      "src": "https://dhi.dge.hs.kr/dhih/cf/fileDownload.do?fileKey=1221d34d706092119f6ece5e9c7800a7"
+    },
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "특례입학전형 정원의 2% 이내(2명). 국가보훈 교육지원대상자는 정원 외 3% 이내 선발 가능",
+      "src": "https://dhi.dge.hs.kr/dhih/cf/fileDownload.do?fileKey=1221d34d706092119f6ece5e9c7800a7"
+    },
+    "notes": "한국 학교(공립 국제고). 외국어 과목·교육과정은 이번에 미확인.",
+    "k": {
+      "name_ko": "대구국제고등학교",
+      "short": null,
+      "city": "대구",
+      "area": null,
+      "grades": "고등학교 과정",
+      "year_start": null,
+      "founded": null,
+      "system": "한국 교육과정",
+      "tests": [
+        "영어 내신 160점+출결 감점(1단계, 1.5배수)",
+        "면접 40점(2단계)"
+      ],
+      "steps": [
+        "1단계: 영어 내신·출결 (1.5배수 선발)",
+        "2단계: 면접",
+        "최종 합격"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "대구 및 국제고가 없는 다른 시·도 중학교 졸업예정자 또는 동등 학력자가 지원할 수 있어요.",
+      "cutoff": null,
+      "students": "2027학년도 120명(6학급, 남녀공학): 일반 96, 사회통합 24. 정원 외 특례 2명",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  }
+]

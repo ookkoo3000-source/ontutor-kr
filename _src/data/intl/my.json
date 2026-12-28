@@ -1,0 +1,3767 @@
+[
+  {
+    "q": "International School of Kuala Lumpur",
+    "status": "ok",
+    "name_en": "The International School of Kuala Lumpur",
+    "name_ko": "쿠알라룸푸르 국제학교",
+    "short": "ISKL",
+    "country": "말레이시아",
+    "city": "쿠알라룸푸르",
+    "area": "Ampang Hilir",
+    "website": "https://www.iskl.edu.my/",
+    "founded": {
+      "v": 1965,
+      "src": "https://www.iskl.edu.my/about-us"
+    },
+    "grades": {
+      "v": "Prep Reception – Grade 12 (students aged 3-18)",
+      "src": "https://www.iskl.edu.my/admissions/age-grade-calculator"
+    },
+    "system": {
+      "v": "Mixed (North American frameworks + IB DP)",
+      "src": "https://www.iskl.edu.my/about-us"
+    },
+    "programmes": {
+      "v": [
+        "IB DP",
+        "AP",
+        "ISKL High School Diploma",
+        "Global Impact Diploma (2027-2028부터)",
+        "PRAXIS (Grade 9)"
+      ],
+      "src": [
+        "https://www.iskl.edu.my/about-us",
+        "https://www.iskl.edu.my/learning/high-school",
+        "https://docs.google.com/document/d/1bG0vfme0uYkf5K8m4U0LwvW7itzsB9oo9BN0pUM3ReM/edit?usp=sharing"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "English A Language & Literature SL/HL",
+        "English A Literature SL/HL",
+        "English B HL",
+        "Chinese/Korean/Spanish A Language & Literature SL/HL",
+        "Chinese B SL/HL",
+        "Malay B SL",
+        "French B SL/HL",
+        "Spanish B SL/HL",
+        "Language ab initio SL (Spanish; French not offered 2026-2027)",
+        "Business and Management SL/HL",
+        "Economics SL/HL",
+        "Environmental Systems & Societies SL/HL",
+        "History SL/HL",
+        "Psychology SL/HL",
+        "Biology SL/HL",
+        "Chemistry SL/HL",
+        "Physics SL/HL",
+        "Computer Science SL/HL",
+        "Mathematics: Applications & Interpretation SL/HL",
+        "Mathematics: Analysis & Approaches SL/HL",
+        "Visual Arts SL/HL",
+        "Film SL/HL",
+        "Theatre SL/HL"
+      ],
+      "src": "https://docs.google.com/document/d/1bG0vfme0uYkf5K8m4U0LwvW7itzsB9oo9BN0pUM3ReM/edit?usp=sharing"
+    },
+    "ap_courses": {
+      "v": [
+        "AP Calculus AB",
+        "AP Computer Science A",
+        "AP Statistics",
+        "AP United States History",
+        "AP World History: Modern"
+      ],
+      "src": "https://docs.google.com/document/d/1bG0vfme0uYkf5K8m4U0LwvW7itzsB9oo9BN0pUM3ReM/edit?usp=sharing"
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": "https://www.iskl.edu.my/admissions/frequently-asked-questions"
+    },
+    "results": {
+      "v": "average 97% IB Diploma pass rate (연도 미표기)",
+      "src": "https://www.iskl.edu.my/learning/ib"
+    },
+    "year_start": {
+      "v": "8월 (August to December / January to June 두 학기)",
+      "src": "https://www.iskl.edu.my/admissions/frequently-asked-questions"
+    },
+    "age_cutoff": {
+      "v": "Early Childhood~Grade 1은 생년월 기준 월별 cutoff로 배정 (Age-Grade Calculator 제공, 2026-2027 기준)",
+      "src": "https://www.iskl.edu.my/admissions/age-grade-calculator"
+    },
+    "admission_tests": {
+      "v": [
+        "WIDA (all grades)",
+        "placement assessments",
+        "Prep Reception~Prep Senior screening 필수"
+      ],
+      "src": "https://www.iskl.edu.my/admissions/admissions-essentials"
+    },
+    "admission_steps": {
+      "v": [
+        "OpenApply 온라인 지원",
+        "지원비 납부",
+        "3년치 성적표·여권·교사 추천서 PDF 업로드",
+        "입학위원회 심사",
+        "입학 결정"
+      ],
+      "src": "https://www.iskl.edu.my/admissions/how-to-apply"
+    },
+    "application_fee": {
+      "v": "RM 1,800 (non-refundable)",
+      "src": "https://www.iskl.edu.my/admissions/how-to-apply"
+    },
+    "eal": {
+      "v": "EAL 운영. Elementary는 다양한 영어 수준 학생을 제한된 인원 수용, Middle·High는 최소 영어 수준 필요(언어 평가·정원 따라 입학)",
+      "src": "https://www.iskl.edu.my/admissions/frequently-asked-questions"
+    },
+    "language_policy": {
+      "v": "World Language 프로그램; HS에서 Chinese, Malay, French, Spanish, Korean(모국어 A) 등 개설",
+      "src": "https://docs.google.com/document/d/1bG0vfme0uYkf5K8m4U0LwvW7itzsB9oo9BN0pUM3ReM/edit?usp=sharing"
+    },
+    "students": {
+      "v": "over 1,800 students aged 3-18 (연도 미표기, 현재 About 페이지)",
+      "src": "https://www.iskl.edu.my/about-us"
+    },
+    "nationalities": {
+      "v": "over 60 nationalities; 한 국적이 25% 초과 불가",
+      "src": "https://www.iskl.edu.my/about-us"
+    },
+    "accreditation": {
+      "v": [
+        "CIS",
+        "WASC"
+      ],
+      "src": "https://www.iskl.edu.my/about-us"
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://www.iskl.edu.my/admissions/frequently-asked-questions"
+    },
+    "korean_note": {
+      "v": "국적 상한: 어떤 국적도 전체 학생의 25%를 넘을 수 없음. 비말레이시아 학생은 부모 취업비자 연계 비자 필요(학생비자 미지원). 학생은 부모 또는 법정후견인과 거주해야 함",
+      "src": "https://www.iskl.edu.my/admissions/frequently-asked-questions"
+    },
+    "notes": "PYP·MYP·IGCSE 미운영(FAQ 명시). AP는 학생 수요 있을 때 개설. 1989년부터 IB DP 인가.",
+    "k": {
+      "name_ko": "쿠알라룸푸르 국제학교",
+      "short": "ISKL",
+      "city": "쿠알라룸푸르",
+      "area": "Ampang Hilir",
+      "grades": "Prep Reception~Grade 12 (3~18세)",
+      "year_start": "8월",
+      "founded": 1965,
+      "system": "복합",
+      "tests": [
+        "WIDA (전 학년)",
+        "배치 평가",
+        "Prep Reception~Prep Senior 스크리닝 (필수)"
+      ],
+      "steps": [
+        "OpenApply 온라인 지원",
+        "지원비 납부",
+        "3년치 성적표·여권·교사 추천서 PDF 업로드",
+        "입학위원회 심사",
+        "입학 결정"
+      ],
+      "fee": "RM 1,800 (환불 불가)",
+      "eal": "초등은 영어 수준이 다양한 학생을 제한된 인원만 받아요. 중등은 최소 영어 수준이 필요해요.",
+      "knote": "말레이시아 국적이 아닌 학생은 부모의 취업비자와 연계된 비자가 필요해요. 학생비자는 지원하지 않아요. 학생은 부모나 법정후견인과 함께 살아야 해요.",
+      "cutoff": "Early Childhood~Grade 1은 생년월 기준 월별 cutoff로 배정해요 (2026-27 기준).",
+      "students": "1,800명 이상 (3~18세, 연도 미표기)",
+      "nationalities": "60개국 이상, 한 국적이 전체 학생의 25%를 넘을 수 없어요.",
+      "results": "IB 디플로마 평균 합격률 97%예요 (연도 미표기).",
+      "langp": "고등부에서 중국어, 말레이어, 프랑스어, 스페인어, 한국어(모국어 A) 등을 선택할 수 있어요.",
+      "dp": [
+        "English A Language & Literature SL/HL",
+        "English A Literature SL/HL",
+        "English B HL",
+        "Chinese/Korean/Spanish A Language & Literature SL/HL",
+        "Chinese B SL/HL",
+        "Malay B SL",
+        "French B SL/HL",
+        "Spanish B SL/HL",
+        "Language ab initio SL",
+        "Business and Management SL/HL",
+        "Economics SL/HL",
+        "Environmental Systems & Societies SL/HL",
+        "History SL/HL",
+        "Psychology SL/HL",
+        "Biology SL/HL",
+        "Chemistry SL/HL",
+        "Physics SL/HL",
+        "Computer Science SL/HL",
+        "Mathematics: Applications & Interpretation SL/HL",
+        "Mathematics: Analysis & Approaches SL/HL",
+        "Visual Arts SL/HL",
+        "Film SL/HL",
+        "Theatre SL/HL"
+      ],
+      "ap": [
+        "AP Calculus AB",
+        "AP Computer Science A",
+        "AP Statistics",
+        "AP United States History",
+        "AP World History: Modern"
+      ],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Garden International School",
+    "status": "ok",
+    "name_en": "Garden International School",
+    "name_ko": "가든 국제학교",
+    "short": "GIS",
+    "country": "말레이시아",
+    "city": "쿠알라룸푸르",
+    "area": "Mont Kiara",
+    "website": "https://www.gardenschool.edu.my/",
+    "founded": {
+      "v": 1951,
+      "src": "https://www.gardenschool.edu.my/about-gis/gis-history/"
+    },
+    "grades": {
+      "v": "Nursery – Year 13 (ages 3–18)",
+      "src": "https://www.gardenschool.edu.my/admissions/admissions-information/"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.gardenschool.edu.my/learning/secondary/"
+    },
+    "programmes": {
+      "v": [
+        "English National Curriculum (KS1–KS3)",
+        "IGCSE",
+        "AS/A Level",
+        "GIS Sixth Form Diploma"
+      ],
+      "src": [
+        "https://www.gardenschool.edu.my/learning/secondary/",
+        "https://www.gardenschool.edu.my/learning/secondary/year-10-11-curriculum/",
+        "https://www.gardenschool.edu.my/learning/secondary/year-12-13-curriculum/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "IGCSE Mathematics / Fast Track Mathematics",
+        "IGCSE English Language",
+        "IGCSE English Literature",
+        "IGCSE Co-ordinated Science",
+        "IGCSE Accounting",
+        "IGCSE Art",
+        "IGCSE Business",
+        "IGCSE Computer Sciences",
+        "IGCSE DT Resistant Materials",
+        "IGCSE DT Graphics",
+        "IGCSE Drama",
+        "IGCSE Economics",
+        "IGCSE Geography",
+        "IGCSE History",
+        "IGCSE ICT",
+        "IGCSE Music",
+        "IGCSE Photography",
+        "IGCSE Physical Education",
+        "IGCSE Sociology",
+        "IGCSE Malay",
+        "IGCSE Mandarin",
+        "IGCSE French",
+        "IGCSE Spanish",
+        "A Level English Literature",
+        "A Level Mathematics",
+        "A Level Further Mathematics",
+        "A Level Biology",
+        "A Level Chemistry",
+        "A Level Physics",
+        "A Level History",
+        "A Level Geography",
+        "A Level Psychology",
+        "A Level Sociology",
+        "A Level Business",
+        "A Level Computer Sciences",
+        "A Level Economics",
+        "A Level Art and Design",
+        "A Level Photography",
+        "A Level DT – Product Design",
+        "A Level Drama and Theatre Studies",
+        "A Level Music",
+        "A Level Malay",
+        "A Level Mandarin",
+        "A Level French",
+        "A Level Spanish"
+      ],
+      "src": "https://www.gardenschool.edu.my/learning/secondary/year-12-13-curriculum/"
+    },
+    "results": {
+      "v": "2026: A Level 45% A*, 74% A*–A, 91% A*–B; IGCSE 41% A*, 70% A*–A, 88% A*–B",
+      "src": "https://www.gardenschool.edu.my/gis-news/celebrating-excellence-gis-academic-highlights-2026/"
+    },
+    "year_start": {
+      "v": "8월 (2026/27 Term 1: 13 Aug 2026 시작)",
+      "src": "https://www.gardenschool.edu.my/admissions/admissions-information/"
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": "https://www.gardenschool.edu.my/admissions/admissions-information/"
+    },
+    "admission_tests": {
+      "v": [
+        "meeting with academic staff",
+        "online diagnostic",
+        "in-class observation",
+        "Sixth Form: IGCSE(또는 동등) 선수 성적 요건"
+      ],
+      "src": "https://www.gardenschool.edu.my/admissions/application-process/"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서 제출",
+        "서류 첨부(사진·출생증명서·여권/비자·성적표 등, 비영어 서류는 공인 번역)",
+        "지원비 납부",
+        "평가·관찰·면담",
+        "학교 기록과 비공개 추천서 검토",
+        "입학 제안 또는 wait pool"
+      ],
+      "src": "https://www.gardenschool.edu.my/admissions/application-process/"
+    },
+    "application_fee": {
+      "v": "RM1,590 (inclusive of service tax, non-refundable)",
+      "src": "https://www.gardenschool.edu.my/admissions/application-process/"
+    },
+    "eal": {
+      "v": "정규 수업 안에서 EAL 지원. 더 집중 지원이 필요한 5~9세는 1년 과정 Academic English Pathway(AEP) 운영",
+      "src": "https://www.gardenschool.edu.my/learning/english-as-an-additional-language/"
+    },
+    "language_policy": {
+      "v": "World Languages: Malay, Mandarin, French, Spanish (IGCSE·A Level)",
+      "src": "https://www.gardenschool.edu.my/learning/secondary/year-10-11-curriculum/"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "students aged 3–18 come from over 65 countries (현재 페이지)",
+      "src": "https://www.gardenschool.edu.my/our-community/our-students/"
+    },
+    "accreditation": {
+      "v": [
+        "CIS",
+        "COBIS",
+        "AIMS (member)",
+        "Apple Distinguished School"
+      ],
+      "src": "https://www.gardenschool.edu.my/about-gis/awards-accreditations-and-affiliations/"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "입학 안내 한국어 자료(application information booklet) 제공. wait pool 선발 시 학급·학교 국적 균형을 고려",
+      "src": "https://www.gardenschool.edu.my/admissions/application-process/"
+    },
+    "notes": "Taylor's Schools 계열. 학생 수, 연령 기준일, 기숙사 여부는 공식 페이지에서 확인 못함. 연중 입학(학사력 따라).",
+    "k": {
+      "name_ko": "가든 국제학교",
+      "short": "GIS",
+      "city": "쿠알라룸푸르",
+      "area": "Mont Kiara",
+      "grades": "Nursery~Year 13 (3~18세)",
+      "year_start": "8월",
+      "founded": 1951,
+      "system": "영국식",
+      "tests": [
+        "담당 교사 면담",
+        "온라인 진단 평가",
+        "교실 관찰",
+        "Sixth Form은 IGCSE 등 선수 성적 요건"
+      ],
+      "steps": [
+        "온라인 지원서 제출",
+        "서류 첨부 (사진·출생증명서·여권 또는 비자·성적표 등)",
+        "지원비 납부",
+        "평가·관찰·면담",
+        "학교 기록과 추천서 검토",
+        "입학 제안 또는 대기자 명단"
+      ],
+      "fee": "RM1,590 (서비스세 포함, 환불 불가)",
+      "eal": "정규 수업 안에서 EAL 지원을 해요. 5~9세 중 집중 지원이 필요한 학생은 1년 과정 Academic English Pathway를 들을 수 있어요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": "3~18세 학생이 65개국 이상에서 와요 (현재 페이지 기준)",
+      "results": "2026 A Level A* 45%, A*~A 74%, A*~B 91%예요. IGCSE A* 41%, A*~A 70%예요.",
+      "langp": "World Languages로 말레이어, 중국어, 프랑스어, 스페인어를 IGCSE·A Level까지 배울 수 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "IGCSE Mathematics / Fast Track Mathematics",
+        "IGCSE English Language",
+        "IGCSE English Literature",
+        "IGCSE Co-ordinated Science",
+        "IGCSE Accounting",
+        "IGCSE Art",
+        "IGCSE Business",
+        "IGCSE Computer Sciences",
+        "IGCSE DT Resistant Materials",
+        "IGCSE DT Graphics",
+        "IGCSE Drama",
+        "IGCSE Economics",
+        "IGCSE Geography",
+        "IGCSE History",
+        "IGCSE ICT",
+        "IGCSE Music",
+        "IGCSE Photography",
+        "IGCSE Physical Education",
+        "IGCSE Sociology",
+        "IGCSE Malay",
+        "IGCSE Mandarin",
+        "IGCSE French",
+        "IGCSE Spanish",
+        "A Level English Literature",
+        "A Level Mathematics",
+        "A Level Further Mathematics",
+        "A Level Biology",
+        "A Level Chemistry",
+        "A Level Physics",
+        "A Level History",
+        "A Level Geography",
+        "A Level Psychology",
+        "A Level Sociology",
+        "A Level Business",
+        "A Level Computer Sciences",
+        "A Level Economics",
+        "A Level Art and Design",
+        "A Level Photography",
+        "A Level DT – Product Design",
+        "A Level Drama and Theatre Studies",
+        "A Level Music",
+        "A Level Malay",
+        "A Level Mandarin",
+        "A Level French",
+        "A Level Spanish"
+      ],
+      "flags": [
+        "학생 수와 기숙 여부 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "The Alice Smith School",
+    "status": "ok",
+    "name_en": "Alice Smith School",
+    "name_ko": "앨리스 스미스 스쿨",
+    "short": "Alice Smith",
+    "country": "말레이시아",
+    "city": "쿠알라룸푸르",
+    "area": "Primary: Jalan Bellamy / Secondary: Equine Park (캠퍼스 2곳)",
+    "website": "https://www.alice-smith.edu.my/",
+    "founded": {
+      "v": null,
+      "src": "https://www.alice-smith.edu.my/discover/our-purpose"
+    },
+    "grades": {
+      "v": "Preschool – Year 13 / Sixth Form (ages 3 to 18; Primary campus 3–11, Secondary campus 11–18)",
+      "src": "https://www.alice-smith.edu.my/join/admissions"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.alice-smith.edu.my/join/admissions"
+    },
+    "programmes": {
+      "v": [
+        "English National Curriculum",
+        "IGCSE/GCSE",
+        "A Level",
+        "EPQ"
+      ],
+      "src": [
+        "https://www.alice-smith.edu.my/join/admissions",
+        "https://www.alice-smith.edu.my/learn/secondary/learning-and-teaching",
+        "https://www.alice-smith.edu.my/learn/sixth-form/learning-and-teaching"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "(I)GCSE Art & Design",
+        "(I)GCSE Business Studies",
+        "(I)GCSE Computing",
+        "(I)GCSE Design Technology",
+        "(I)GCSE Digital Photography",
+        "(I)GCSE Drama",
+        "(I)GCSE English",
+        "(I)GCSE Geography",
+        "(I)GCSE History",
+        "(I)GCSE Bahasa Malaysia",
+        "(I)GCSE Mandarin",
+        "(I)GCSE French",
+        "(I)GCSE Spanish",
+        "(I)GCSE Mathematics",
+        "(I)GCSE Media Studies",
+        "(I)GCSE Music",
+        "(I)GCSE Physical Education",
+        "(I)GCSE Psychology",
+        "(I)GCSE Biology",
+        "(I)GCSE Chemistry",
+        "(I)GCSE Physics",
+        "A Level Art & Design",
+        "A Level Digital Photography",
+        "A Level Biology",
+        "A Level Business Studies",
+        "A Level Chemistry",
+        "A Level Design Technology",
+        "A Level Drama and Theatre Studies",
+        "A Level Economics",
+        "A Level English Language",
+        "A Level English Literature",
+        "A Level Further Maths",
+        "A Level Geography",
+        "A Level History",
+        "A Level Computer Science",
+        "A Level French",
+        "A Level Mandarin",
+        "A Level Spanish",
+        "A Level Mathematics",
+        "A Level Media Studies",
+        "A Level Music",
+        "A Level Physical Education",
+        "A Level Physics",
+        "A Level Psychology",
+        "Extended Project Qualification (EPQ)"
+      ],
+      "src": "https://www.alice-smith.edu.my/learn/sixth-form/learning-and-teaching"
+    },
+    "results": {
+      "v": "Class of 2026 A Level: 77% A*–B, 50% A*–A; IGCSE: 82.6% A*–B, 69% A*–A, Value Added +0.8",
+      "src": "https://www.alice-smith.edu.my/learn/secondary/academic-results"
+    },
+    "year_start": {
+      "v": "8월 (2026-2027 Term 1: 20 August 시작)",
+      "src": "https://www.alice-smith.edu.my/join/term-dates"
+    },
+    "age_cutoff": {
+      "v": "Students placed according to their age on the 31st of August",
+      "src": "https://www.alice-smith.edu.my/join/admissions"
+    },
+    "admission_tests": {
+      "v": [
+        "비영어권 학생: 영어 전문가 또는 Learning Support 담당자 짧은 인터뷰(대면/온라인)",
+        "나이에 따라 unaided writing 요청 가능"
+      ],
+      "src": "https://www.alice-smith.edu.my/join/admissions"
+    },
+    "admission_steps": {
+      "v": [
+        "Application(온라인 지원서)",
+        "Assessment",
+        "Admission"
+      ],
+      "src": "https://www.alice-smith.edu.my/join/admissions"
+    },
+    "application_fee": {
+      "v": "RM 1,500 (Enrolment fee RM20,000 별도, 2026-2027)",
+      "src": "https://www.alice-smith.edu.my/join/tuition-and-fees"
+    },
+    "eal": {
+      "v": "영어 지원이 필요한 합격생은 MLL(Multilingual Learner) 프로그램 참여 조건으로 입학, 충분한 수준 도달 전 중단 시 입학 취소. 추가 비용(Year 7–13 학기당 RM4,500)",
+      "src": "https://www.alice-smith.edu.my/join/admissions"
+    },
+    "language_policy": {
+      "v": "Bahasa Malaysia, Mandarin, French, Spanish (Secondary); A Level French, Mandarin, Spanish",
+      "src": "https://www.alice-smith.edu.my/learn/secondary/learning-and-teaching"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "COBIS (accredited member)",
+        "FOBISIA (founding member)",
+        "ISC",
+        "EARCOS",
+        "CIS (member)"
+      ],
+      "src": "https://www.alice-smith.edu.my/discover/accreditation"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "부모·보호자가 영어 비원어민이면 학교 활동에 참여할 수 있다는 서약(declaration) 요구",
+      "src": "https://www.alice-smith.edu.my/join/admissions"
+    },
+    "notes": "non-selective, not-for-profit 학교로 공식 표기. 설립연도는 공식 'Our Purpose' 페이지에 연도 표기 없어 null(말레이시아 최초 영국계 국제학교로만 기재). 학생·국적 수 미확인.",
+    "k": {
+      "name_ko": "앨리스 스미스 스쿨",
+      "short": "Alice Smith",
+      "city": "쿠알라룸푸르",
+      "area": "Jalan Bellamy(초등), Equine Park(중등)",
+      "grades": "Preschool~Year 13 (3~18세)",
+      "year_start": "8월",
+      "founded": null,
+      "system": "영국식",
+      "tests": [
+        "비영어권 학생은 영어 전문가나 학습지원 담당자와 짧은 인터뷰",
+        "나이에 따라 서면 작성 테스트 요청 가능"
+      ],
+      "steps": [
+        "온라인 지원서 제출",
+        "평가",
+        "입학 결정"
+      ],
+      "fee": "RM 1,500 (등록비 RM20,000은 별도, 2026-27)",
+      "eal": "영어 지원이 필요한 합격생은 다국어 학습자(MLL) 프로그램에 참여해야 해요. 충분한 수준에 도달하기 전에 그만두면 입학이 취소될 수 있어요. 추가 비용은 학기당 RM4,500이에요.",
+      "knote": "부모나 보호자가 영어 비원어민이면 학교 활동에 참여할 수 있다는 서약서를 내야 해요.",
+      "cutoff": "8월 31일 기준 나이로 학년을 배정해요.",
+      "students": null,
+      "nationalities": null,
+      "results": "2026 A Level A*~B 77%, A*~A 50%예요. IGCSE A*~B 82.6%, A*~A 69%예요.",
+      "langp": "중등부에서 말레이어, 중국어, 프랑스어, 스페인어를 배우고, A Level에서는 프랑스어·중국어·스페인어를 선택할 수 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "IGCSE Art & Design",
+        "IGCSE Business Studies",
+        "IGCSE Computing",
+        "IGCSE Design Technology",
+        "IGCSE Digital Photography",
+        "IGCSE Drama",
+        "IGCSE English",
+        "IGCSE Geography",
+        "IGCSE History",
+        "IGCSE Bahasa Malaysia",
+        "IGCSE Mandarin",
+        "IGCSE French",
+        "IGCSE Spanish",
+        "IGCSE Mathematics",
+        "IGCSE Media Studies",
+        "IGCSE Music",
+        "IGCSE Physical Education",
+        "IGCSE Psychology",
+        "IGCSE Biology",
+        "IGCSE Chemistry",
+        "IGCSE Physics",
+        "A Level Art & Design",
+        "A Level Digital Photography",
+        "A Level Biology",
+        "A Level Business Studies",
+        "A Level Chemistry",
+        "A Level Design Technology",
+        "A Level Drama and Theatre Studies",
+        "A Level Economics",
+        "A Level English Language",
+        "A Level English Literature",
+        "A Level Further Maths",
+        "A Level Geography",
+        "A Level History",
+        "A Level Computer Science",
+        "A Level French",
+        "A Level Mandarin",
+        "A Level Spanish",
+        "A Level Mathematics",
+        "A Level Media Studies",
+        "A Level Music",
+        "A Level Physical Education",
+        "A Level Physics",
+        "A Level Psychology",
+        "Extended Project Qualification (EPQ)"
+      ],
+      "flags": [
+        "설립 연도 원문 없음",
+        "학생 수와 국적 수 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Mont'Kiara International School",
+    "status": "ok",
+    "name_en": "Mont'Kiara International School",
+    "name_ko": "몽키아라 국제학교",
+    "short": "M'KIS",
+    "country": "말레이시아",
+    "city": "쿠알라룸푸르",
+    "area": "Mont'Kiara",
+    "website": "https://www.mkis.edu.my/",
+    "founded": {
+      "v": 1994,
+      "src": "https://www.mkis.edu.my/about-us"
+    },
+    "grades": {
+      "v": "Pre-K Age 3 – Grade 12",
+      "src": "https://www.mkis.edu.my/application-process"
+    },
+    "system": {
+      "v": "Mixed (IB Continuum + US High School Diploma)",
+      "src": "https://www.mkis.edu.my/ib-diploma-programme"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "US High School Diploma"
+      ],
+      "src": [
+        "https://www.mkis.edu.my/school-faqs",
+        "https://www.mkis.edu.my/ib-diploma-programme"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "English Language and Literature HL/SL",
+        "Mandarin A SL/HL",
+        "French B HL/SL",
+        "French Ab Initio SL",
+        "Chinese B HL/SL",
+        "Spanish B HL/SL",
+        "Spanish Ab Initio SL",
+        "Malay (Bahasa) ab initio (Grade 11, FAQ)",
+        "Business Management HL/SL",
+        "Economics HL/SL",
+        "Geography HL/SL",
+        "History HL/SL",
+        "Psychology HL/SL",
+        "Biology HL/SL",
+        "Chemistry HL/SL",
+        "Computer Science HL/SL",
+        "Physics HL/SL",
+        "Mathematics: Analysis & Approaches HL/SL",
+        "Mathematics: Applications & Interpretation HL/SL",
+        "Dance HL/SL",
+        "Music HL/SL",
+        "Theatre HL/SL",
+        "Visual Arts HL/SL"
+      ],
+      "src": "https://www.mkis.edu.my/ib-diploma-programme"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "Class of 2026: IB Diploma Awarded 30, M'KIS pass rate 100%, M'KIS average score 35 (global average 31), highest score 45",
+      "src": "https://www.mkis.edu.my/results--achievements"
+    },
+    "year_start": {
+      "v": "8월 (August through June, 2학기제)",
+      "src": "https://www.mkis.edu.my/school-faqs"
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "assessment (대면 전 학년, Grades 3–12 온라인 가능)",
+        "필요 시 EAL test 등 추가 평가"
+      ],
+      "src": "https://www.mkis.edu.my/school-faqs"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서(OpenApply)·필수 서류 제출",
+        "입학팀 검토",
+        "assessment 일정 잡기",
+        "48시간 내 결과 안내",
+        "Letter of Offer"
+      ],
+      "src": "https://www.mkis.edu.my/school-faqs"
+    },
+    "application_fee": {
+      "v": "RM1,802 inclusive of 6% SST (non-refundable)",
+      "src": "https://www.mkis.edu.my/school-fees-2026---2027"
+    },
+    "eal": {
+      "v": "Pre-K3~KG는 정식 EAL 수업 없음(언어 환경 몰입), Grades 1–5 EAL 수업(EAL 교실 또는 담임반), Grades 6–10 EAL 교실 수업",
+      "src": "https://www.mkis.edu.my/school-faqs"
+    },
+    "language_policy": {
+      "v": "Grade 1부터 World Language 선택: French, Mandarin, Spanish. Grade 11에 Bahasa IB ab initio 추가",
+      "src": "https://www.mkis.edu.my/school-faqs"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "students and faculty representing close to 50 nationalities (현재 페이지)",
+      "src": "https://www.mkis.edu.my/school-faqs"
+    },
+    "accreditation": {
+      "v": [
+        "IB authorized",
+        "WASC",
+        "MQA certified",
+        "MOE licensed"
+      ],
+      "src": "https://www.mkis.edu.my/school-faqs"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "Nord Anglia Education 계열. 연령 기준일·학생 수 공식 페이지에서 확인 못함.",
+    "k": {
+      "name_ko": "몽키아라 국제학교",
+      "short": "M'KIS",
+      "city": "쿠알라룸푸르",
+      "area": "Mont'Kiara",
+      "grades": "Pre-K(만 3세)~Grade 12",
+      "year_start": "8월",
+      "founded": 1994,
+      "system": "복합",
+      "tests": [
+        "대면 평가 (전 학년, 3~12학년은 온라인 가능)",
+        "필요 시 EAL 테스트 등 추가 평가"
+      ],
+      "steps": [
+        "온라인 지원서 제출 및 필수 서류 업로드",
+        "입학팀 검토",
+        "평가 일정 잡기",
+        "48시간 내 결과 안내",
+        "입학 제안서(Letter of Offer) 발송"
+      ],
+      "fee": "RM1,802 (SST 6% 포함, 환불 불가)",
+      "eal": "Pre-K3~KG는 정식 EAL 수업 없이 언어 환경에 몰입해요. 1~5학년은 EAL 교실 또는 담임반에서 수업을 받고, 6~10학년은 EAL 교실 수업을 받아요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": "약 50개국 (현재 페이지 기준)",
+      "results": "2026 졸업생 IB 30명 전원 합격, 학교 평균 35점(세계 평균 31점), 최고 45점이에요.",
+      "langp": "1학년부터 프랑스어, 중국어, 스페인어 중에서 제2외국어를 고를 수 있어요. 11학년에 말레이어 IB ab initio가 추가돼요.",
+      "dp": [
+        "English Language and Literature HL/SL",
+        "Mandarin A SL/HL",
+        "French B HL/SL",
+        "French Ab Initio SL",
+        "Chinese B HL/SL",
+        "Spanish B HL/SL",
+        "Spanish Ab Initio SL",
+        "Malay (Bahasa) ab initio",
+        "Business Management HL/SL",
+        "Economics HL/SL",
+        "Geography HL/SL",
+        "History HL/SL",
+        "Psychology HL/SL",
+        "Biology HL/SL",
+        "Chemistry HL/SL",
+        "Computer Science HL/SL",
+        "Physics HL/SL",
+        "Mathematics: Analysis & Approaches HL/SL",
+        "Mathematics: Applications & Interpretation HL/SL",
+        "Dance HL/SL",
+        "Music HL/SL",
+        "Theatre HL/SL",
+        "Visual Arts HL/SL"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "연령 기준일과 학생 수 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Nexus International School Malaysia",
+    "status": "ok",
+    "name_en": "Nexus International School Malaysia",
+    "name_ko": "넥서스 국제학교 말레이시아",
+    "short": "Nexus",
+    "country": "말레이시아",
+    "city": "푸트라자야",
+    "area": "Presint 15",
+    "website": "https://www.nexus.edu.my/",
+    "founded": {
+      "v": null,
+      "src": "https://www.nexus.edu.my/"
+    },
+    "grades": {
+      "v": "Early Years – Year 13 (learners aged 3 to 18)",
+      "src": "https://www.nexus.edu.my/"
+    },
+    "system": {
+      "v": "Mixed (British-based IPC/IGCSE + IB DP/CP)",
+      "src": "https://www.nexus.edu.my/about-nexus/accreditation-awards/"
+    },
+    "programmes": {
+      "v": [
+        "International Primary Curriculum (IPC)",
+        "IGCSE",
+        "IB DP",
+        "IB CP",
+        "BTEC International Level 3 (IBCP 내 Business, Enterprise and Entrepreneurship)"
+      ],
+      "src": [
+        "https://www.nexus.edu.my/innovative-learning/international-baccalaureate/",
+        "https://www.nexus.edu.my/innovative-learning/igcse/",
+        "https://www.nexus.edu.my/about-nexus/accreditation-awards/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": "https://www.nexus.edu.my/innovative-learning/international-baccalaureate/"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": "https://www.nexus.edu.my/innovative-learning/igcse/"
+    },
+    "results": {
+      "v": "2026: IB Diploma average score 34 (world average 30.9), 18% 40+ points, 2 learners 45 points, 7 Bilingual Diploma; IGCSE 100% pass, 45% A*-A, 71% A*-B, 95% A*-C",
+      "src": "https://www.nexus.edu.my/innovative-learning/academic-results/"
+    },
+    "year_start": {
+      "v": "8월 (August to June, 연중 입학 가능)",
+      "src": "https://www.nexus.edu.my/admissions/application-process/"
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "학년별 assessment(학업 교직원 면담 포함 가능)"
+      ],
+      "src": "https://www.nexus.edu.my/admissions/application-process/"
+    },
+    "admission_steps": {
+      "v": [
+        "Application Checklist 확인 후 온라인 지원",
+        "지원비 납부",
+        "입학팀 assessment 일정",
+        "평가 결과·성적표·IGCSE/IB 과목 선택·영어 수준·행동·정원 종합 검토",
+        "입학 결정"
+      ],
+      "src": "https://www.nexus.edu.my/admissions/application-process/"
+    },
+    "application_fee": {
+      "v": "RM1,300 (non-refundable, non-transferable)",
+      "src": "https://www.nexus.edu.my/admissions/application-process/"
+    },
+    "eal": {
+      "v": "정규 수업 안 EAL 지원 + 11~15세 대상 1년 집중 Academic English Pathway(AEP)",
+      "src": "https://www.nexus.edu.my/innovative-learning/english-as-an-additional-language/"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "CIS (since 2010)",
+        "IB (DP authorised March 2012)",
+        "Cambridge Assessment International Education",
+        "Pearson Edexcel",
+        "AQA",
+        "International Primary Curriculum",
+        "Australian Boarding Schools Association",
+        "FOBISIA (affiliation)",
+        "AIMS",
+        "College Board (affiliation)"
+      ],
+      "src": "https://www.nexus.edu.my/about-nexus/accreditation-awards/"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.nexus.edu.my/boarding/"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "Taylor's Schools 계열. 기숙사 10~18세(주간/학기 기숙, 2026 연간 학비+기숙 패키지 RM115,000~145,000). DP 개설 과목표는 별도 페이지에서 미확인. 홈페이지에 'Celebrating 15 years'만 있어 설립연도 null.",
+    "k": {
+      "name_ko": "넥서스 국제학교 말레이시아",
+      "short": "Nexus",
+      "city": "푸트라자야",
+      "area": "Presint 15",
+      "grades": "Early Years~Year 13 (3~18세)",
+      "year_start": "8월",
+      "founded": null,
+      "system": "복합",
+      "tests": [
+        "학년별 평가 (학업 교직원 면담 포함 가능)"
+      ],
+      "steps": [
+        "Application Checklist 확인 후 온라인 지원",
+        "지원비 납부",
+        "입학팀 평가 일정 잡기",
+        "평가 결과·성적표·과목 선택·영어 수준·정원 종합 검토",
+        "입학 결정"
+      ],
+      "fee": "RM1,300 (환불·양도 불가)",
+      "eal": "정규 수업 안에서 EAL을 지원하고, 11~15세 대상 1년 집중 Academic English Pathway(AEP)가 있어요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": "2026 IB 디플로마 평균 34점(세계 평균 30.9점), 40점 이상 18%예요. IGCSE 100% 합격, A*~A 45%예요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "설립 연도 원문 없음 ('Celebrating 15 years' 표기)"
+      ]
+    }
+  },
+  {
+    "q": "Sunway International School",
+    "status": "ok",
+    "name_en": "Sunway International Schools (Sunway City Kuala Lumpur campus, SISKL)",
+    "name_ko": "선웨이 국제학교",
+    "short": "SIS",
+    "country": "말레이시아",
+    "city": "셀랑고르 수방자야(선웨이 시티)",
+    "area": "Sunway City / USJ 1",
+    "website": "https://sunwayschools.edu.my/siskl",
+    "founded": {
+      "v": 2008,
+      "src": "https://sunwayschools.edu.my/about-sis"
+    },
+    "grades": {
+      "v": "Kindergarten (4-6 years) – Grade 11 (Canadian) / Year 1 – Year 13 (Cambridge, MCS-led Sixth Form) / IBDP",
+      "src": "https://sunwayschools.edu.my/siskl/admissions/admission-overview"
+    },
+    "system": {
+      "v": "Mixed (Canadian Ontario + Cambridge British + IB DP)",
+      "src": "https://sunwayschools.edu.my/about-sis"
+    },
+    "programmes": {
+      "v": [
+        "Canadian Ontario Curriculum / OSSD",
+        "Cambridge IGCSE (Sunway Cambridge International Programme)",
+        "A Level (MCS-led Sixth Form)",
+        "IB DP"
+      ],
+      "src": [
+        "https://sunwayschools.edu.my/about-sis",
+        "https://sunwayschools.edu.my/siskl/admissions/admission-overview"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "English Language & Literature",
+        "Mandarin Literature",
+        "French ab initio",
+        "Mandarin B",
+        "Business Management",
+        "Economics",
+        "Environmental Systems & Societies",
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Mathematics: Analysis & Approaches",
+        "Mathematics: Applications & Interpretation (subject to minimum class size)",
+        "Music"
+      ],
+      "src": "https://sunwayschools.edu.my/siskl/canadian-school/ibdp"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": "1월 (Canadian·IBDP Year 1 입학 1월; Cambridge Primary 7월; High School·Upper Secondary·Sixth Form 1월/7월)",
+      "src": "https://sunwayschools.edu.my/siskl/admissions/admission-overview"
+    },
+    "age_cutoff": {
+      "v": "Kindergarten 4 - 6 years old (Canadian)",
+      "src": "https://sunwayschools.edu.my/siskl/admissions/admission-overview"
+    },
+    "admission_tests": {
+      "v": [
+        "Readiness Assessment (Grade 3 / Year 4 이상)",
+        "Interview(s) (Sixth Form·IBDP)",
+        "Sixth Form·IBDP: SPM, IGCSE, O Levels, OSSD Grade 10 또는 동등 이수"
+      ],
+      "src": "https://sunwayschools.edu.my/siskl/admissions/admission-overview"
+    },
+    "admission_steps": {
+      "v": [
+        "Application Form·Preliminary Review Form·서류 준비",
+        "등록비(부분)와 서류 제출",
+        "Readiness Assessment·면접",
+        "서면 입학 제안",
+        "제안 수락 및 납부"
+      ],
+      "src": "https://sunwayschools.edu.my/siskl/admissions/admission-overview"
+    },
+    "application_fee": {
+      "v": null,
+      "src": "https://sunwayschools.edu.my/siskl/admissions/admission-overview"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "Licensed Ontario offshore school",
+        "IB World School"
+      ],
+      "src": "https://sunwayschools.edu.my/about-sis"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://sunwayschools.edu.my/siskl/boarding-facilities/welcome-to-sis-house"
+    },
+    "korean_note": {
+      "v": "외국인 학생은 MOE 승인과 말레이시아 이민국 Student Visa 필요. MM2H·Dependent Pass·PR 보유자는 지원 시 알려야 함(Permission to Study 절차 상이)",
+      "src": "https://sunwayschools.edu.my/siskl/admissions/admission-overview"
+    },
+    "notes": "Sunway Education Group(Jeffrey Cheah Foundation) 소속, 2023년 1월 새 캠퍼스 이전. 조호르(SISJ) 캠퍼스 별도. 지원비 금액은 페이지에 미표기.",
+    "k": {
+      "name_ko": "선웨이 국제학교",
+      "short": "SIS",
+      "city": "셀랑고르 수방자야",
+      "area": "Sunway City / USJ 1",
+      "grades": "Kindergarten~Year 13 (캐나다식·케임브리지·IB DP 과정)",
+      "year_start": "1월",
+      "founded": 2008,
+      "system": "복합",
+      "tests": [
+        "Readiness Assessment (3학년 이상)",
+        "면접 (Sixth Form·IB DP)"
+      ],
+      "steps": [
+        "지원서·예비 검토서·서류 준비",
+        "등록비 일부와 서류 제출",
+        "Readiness Assessment·면접",
+        "서면 입학 제안",
+        "제안 수락 및 납부"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "외국인 학생은 교육부 승인과 말레이시아 이민국 학생 비자가 필요해요. MM2H·Dependent Pass·영주권 보유자는 지원 시 알려야 해요.",
+      "cutoff": "Kindergarten은 만 4~6세 기준이에요 (캐나다 과정).",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [
+        "English Language & Literature",
+        "Mandarin Literature",
+        "French ab initio",
+        "Mandarin B",
+        "Business Management",
+        "Economics",
+        "Environmental Systems & Societies",
+        "Biology",
+        "Chemistry",
+        "Physics",
+        "Mathematics: Analysis & Approaches",
+        "Mathematics: Applications & Interpretation",
+        "Music"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "과정별로 1월·7월 입학이 섞여 있어 대표값만 적었어요",
+        "지원비 금액 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Taylor's International School Kuala Lumpur",
+    "status": "ok",
+    "name_en": "Taylor's International School Kuala Lumpur",
+    "name_ko": "테일러스 국제학교 쿠알라룸푸르",
+    "short": "Taylor's KL (TIS)",
+    "country": "말레이시아",
+    "city": "쿠알라룸푸르",
+    "area": "Taman Maluri (Cheras)",
+    "website": "https://tis.edu.my/kuala-lumpur-campus/",
+    "founded": {
+      "v": 1991,
+      "src": "https://tis.edu.my/about-tis/our-heritage/"
+    },
+    "grades": {
+      "v": "Early Years – Year 11 (students aged 3 to 16)",
+      "src": "https://tis.edu.my/kuala-lumpur-campus/"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://tis.edu.my/kuala-lumpur-campus/"
+    },
+    "programmes": {
+      "v": [
+        "International Early Years Curriculum (IEYC)",
+        "International Primary Curriculum (IPC)",
+        "British curriculum (KS3)",
+        "IGCSE"
+      ],
+      "src": [
+        "https://tis.edu.my/kuala-lumpur-campus/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": "https://tis.edu.my/learning/secondary-school/"
+    },
+    "results": {
+      "v": "IGCSE 2024 (KL & Puchong 합산): A*–A 52%~59%, A*–B 74%~79%, A*–C 90%~92%",
+      "src": "https://tis.edu.my/learning/student-academic-results/"
+    },
+    "year_start": {
+      "v": "1월 (southern hemisphere school year; 2027 Term 1: 7 January 2027)",
+      "src": "https://tis.edu.my/admissions/admissions-overview/"
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": "https://tis.edu.my/admissions/admissions-overview/"
+    },
+    "admission_tests": {
+      "v": [
+        "classroom observations",
+        "short interview",
+        "standardized assessment in English and Mathematics"
+      ],
+      "src": "https://tis.edu.my/admissions/application-process/"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서 제출+지원비",
+        "Application Review(연령별 assessment)",
+        "Letter of Offer → 수락, Registration·Deposit 납부",
+        "입학"
+      ],
+      "src": "https://tis.edu.my/admissions/application-process/"
+    },
+    "application_fee": {
+      "v": "RM1,000 (non-refundable)",
+      "src": "https://tis.edu.my/admissions/application-process/"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "trilingual fluency in English, Bahasa Malaysia and Mandarin 강조; Taylor's Bilingual Programme 페이지 별도",
+      "src": "https://tis.edu.my/kuala-lumpur-campus/"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "Cambridge International Education (CIE)",
+        "International Curriculum Association (ICA)",
+        "AIMS (affiliation)",
+        "Quantum Learning Distinguished School"
+      ],
+      "src": "https://tis.edu.my/about-tis/accreditation-awards/"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "1991년 Sekolah Sri Garden으로 설립 후 Taylor's International School로 개명. KL 캠퍼스는 16세(Year 11)까지, 이후 Taylor's College 등 그룹 Pre-U(A-Level, IB, HSC 등)로 진학. Puchong 캠퍼스 별도. 연령 배정표는 PDF로만 제공.",
+    "k": {
+      "name_ko": "테일러스 국제학교 쿠알라룸푸르",
+      "short": "Taylor's KL",
+      "city": "쿠알라룸푸르",
+      "area": "Taman Maluri (Cheras)",
+      "grades": "Early Years~Year 11 (3~16세)",
+      "year_start": "1월",
+      "founded": 1991,
+      "system": "영국식",
+      "tests": [
+        "교실 관찰",
+        "짧은 면접",
+        "영어·수학 표준 평가"
+      ],
+      "steps": [
+        "온라인 지원서 제출 및 지원비 납부",
+        "연령별 평가 심사",
+        "입학 제안서(Letter of Offer) 수락",
+        "등록비·보증금 납부",
+        "입학"
+      ],
+      "fee": "RM1,000 (환불 불가)",
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": "2024 IGCSE (쿠알라룸푸르·푸총 합산): A*~A 52~59%, A*~B 74~79%, A*~C 90~92%예요.",
+      "langp": "영어, 말레이어, 중국어 3개 국어 능력을 강조해요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "IGCSE 결과가 두 캠퍼스 합산 범위로 적혀 있어요"
+      ]
+    }
+  },
+  {
+    "q": "British International School of Kuala Lumpur",
+    "status": "ok",
+    "name_en": "The British International School of Kuala Lumpur",
+    "name_ko": "쿠알라룸푸르 영국국제학교",
+    "short": "BSKL",
+    "country": "말레이시아",
+    "city": "셀랑고르 페탈링자야",
+    "area": "Bandar Utama",
+    "website": "https://www.nordangliaeducation.com/bskl-kuala-lumpur",
+    "founded": {
+      "v": 2009,
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/about-us"
+    },
+    "grades": {
+      "v": "Pre-nursery – Year 13 (ages 2 to 18)",
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/admissions/tuition-fees"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/admissions"
+    },
+    "programmes": {
+      "v": [
+        "EYFS",
+        "English National Curriculum",
+        "IGCSE",
+        "A Level",
+        "EPQ"
+      ],
+      "src": [
+        "https://www.nordangliaeducation.com/bskl-kuala-lumpur/admissions",
+        "https://www.nordangliaeducation.com/bskl-kuala-lumpur/academic-excellence/a-levels"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "A Level Art",
+        "A Level Biology",
+        "A Level Business Studies",
+        "A Level Chemistry",
+        "A Level Computer Science",
+        "A Level Drama and Theatre Studies",
+        "A Level Economics",
+        "A Level English Literature",
+        "A Level French",
+        "A Level Geography",
+        "A Level Graphic Communication",
+        "A Level History",
+        "A Level Maths",
+        "A Level Media Studies",
+        "A Level Music",
+        "A Level PE",
+        "A Level Physics",
+        "A Level Psychology",
+        "A Level Spanish",
+        "Extended Project Qualification"
+      ],
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/academic-excellence/a-levels"
+    },
+    "results": {
+      "v": "2022: A-level 100% pass, 68% A+ or A grades; IGCSE class of 2022 80% A+ or A (About Us 기재)",
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/about-us"
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "학년 배정 나이 기준일 1st Sept (2026-27 학비표 'Age (1st Sept)')",
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/admissions/tuition-fees"
+    },
+    "admission_tests": {
+      "v": [
+        "age-appropriate assessment",
+        "EAL test (영어 비모국어)",
+        "Early Years: in-class taster session 또는 온라인 인터뷰",
+        "Primary: Head of Primary 인터뷰 가능",
+        "Secondary: computerised assessment(교내/온라인), Head of Secondary 인터뷰 가능"
+      ],
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/admissions/entry-requirements"
+    },
+    "admission_steps": {
+      "v": [
+        "문의(enquiry)",
+        "방문 또는 가상 투어",
+        "온라인 지원서+교사 추천인 지정+지원비",
+        "여권/IC·최근 성적표(영문)·의료/학습 관련 서류 제출",
+        "평가·인터뷰",
+        "7-10 working days 내 입학 제안"
+      ],
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/admissions/entry-requirements"
+    },
+    "application_fee": {
+      "v": "RM1,500 (RM1,590 inclusive of 6% SST), non-refundable",
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/admissions/tuition-fees"
+    },
+    "eal": {
+      "v": "영어 말하기·읽기·쓰기 도움이 필요한 학생에게 EAL 지원",
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/faqs"
+    },
+    "language_policy": {
+      "v": "Pre-nursery~Year 6 Mandarin·Spanish, Secondary Mandarin·Spanish·French",
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/faqs"
+    },
+    "students": {
+      "v": "more than 1,200 students (About Us, 연도 미표기)",
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/about-us"
+    },
+    "nationalities": {
+      "v": "63 different countries (About Us, 연도 미표기)",
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/about-us"
+    },
+    "accreditation": {
+      "v": [
+        "COBIS",
+        "FOBISIA",
+        "Cambridge International Examinations",
+        "Pearson Edexcel",
+        "Malaysian MOE licensed"
+      ],
+      "src": "https://www.nordangliaeducation.com/bskl-kuala-lumpur/about-us"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "Nord Anglia Education 계열. 연중 입학. 2016년 secondary 캠퍼스 신설. IGCSE 개설 과목 전체 목록은 페이지에서 미확인.",
+    "k": {
+      "name_ko": "쿠알라룸푸르 영국국제학교",
+      "short": "BSKL",
+      "city": "페탈링자야",
+      "area": "Bandar Utama",
+      "grades": "Pre-Nursery~Year 13 (2~18세)",
+      "year_start": null,
+      "founded": 2009,
+      "system": "영국식",
+      "tests": [
+        "연령별 평가",
+        "EAL 테스트 (영어 비모국어)",
+        "유아: 체험 수업 또는 온라인 인터뷰",
+        "초등: 초등 담당자 인터뷰 가능",
+        "중등: 컴퓨터 평가와 중등 담당자 인터뷰 가능"
+      ],
+      "steps": [
+        "문의",
+        "방문 또는 가상 투어",
+        "온라인 지원서·교사 추천인 지정·지원비 제출",
+        "여권·신분증·최근 성적표 제출",
+        "평가·인터뷰",
+        "7~10 영업일 내 입학 제안"
+      ],
+      "fee": "RM1,500 (RM1,590, SST 6% 포함, 환불 불가)",
+      "eal": "영어 말하기·읽기·쓰기 도움이 필요한 학생에게 EAL 지원을 해요.",
+      "knote": null,
+      "cutoff": "학년 배정은 9월 1일 기준 나이로 해요.",
+      "students": "1,200명 이상 (연도 미표기)",
+      "nationalities": "63개국 (연도 미표기)",
+      "results": "2022 A Level 100% 합격, A·A+ 비율 68%예요. IGCSE A·A+ 비율 80%예요.",
+      "langp": "유아~6학년은 중국어·스페인어, 중등은 중국어·스페인어·프랑스어를 배워요.",
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "A Level Art",
+        "A Level Biology",
+        "A Level Business Studies",
+        "A Level Chemistry",
+        "A Level Computer Science",
+        "A Level Drama and Theatre Studies",
+        "A Level Economics",
+        "A Level English Literature",
+        "A Level French",
+        "A Level Geography",
+        "A Level Graphic Communication",
+        "A Level History",
+        "A Level Maths",
+        "A Level Media Studies",
+        "A Level Music",
+        "A Level PE",
+        "A Level Physics",
+        "A Level Psychology",
+        "A Level Spanish",
+        "Extended Project Qualification"
+      ],
+      "flags": [
+        "IGCSE 과목 전체 목록 원문 없음",
+        "결과 연도가 2022년으로 오래됐어요"
+      ]
+    }
+  },
+  {
+    "q": "IGB International School",
+    "status": "ok",
+    "name_en": "IGB International School",
+    "name_ko": "IGB 국제학교",
+    "short": "IGBIS",
+    "country": "말레이시아",
+    "city": "셀랑고르 숭가이불로",
+    "area": "Sierramas",
+    "website": "https://igbis.edu.my/",
+    "founded": {
+      "v": 2014,
+      "src": "https://igbis.edu.my/about-us/welcome-to-igb-international-school-igbis/"
+    },
+    "grades": {
+      "v": "Early Years – Grade 12",
+      "src": "https://igbis.edu.my/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://igbis.edu.my/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "IB CP",
+        "IGBIS High School Diploma"
+      ],
+      "src": [
+        "https://igbis.edu.my/",
+        "https://igbis.edu.my/secondary/high-school-diploma-programme/"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "English A Language & Literature SL/HL",
+        "Chinese A Language & Literature SL/HL",
+        "Korean A Language & Literature SL/HL",
+        "Japanese A Language and Literature SL/HL",
+        "Malay A Literature SL/HL",
+        "Literature Self-taught SL",
+        "English B SL/HL",
+        "Chinese Mandarin B SL/HL",
+        "Spanish B SL/HL",
+        "Spanish Ab Initio SL",
+        "Economics SL/HL",
+        "Geography SL/HL",
+        "History SL/HL",
+        "Psychology SL/HL",
+        "Business Management SL/HL",
+        "Biology SL/HL",
+        "Physics SL/HL",
+        "Design Technology SL/HL",
+        "Chemistry SL/HL",
+        "Sports Exercise Health Sciences SL/HL",
+        "Mathematics: Analysis & Approaches SL/HL",
+        "Mathematics: Applications & Interpretation SL",
+        "Visual Arts SL/HL",
+        "Music SL/HL",
+        "Theatre SL/HL"
+      ],
+      "src": "https://igbis.edu.my/secondary/ib-diploma-programme-g11-12/"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "IB DP 2025: average 35 points (world average 30.6), 100% awarded the Diploma, 17% scored 40+, 21% Bilingual Diploma, class average 5.5 (world 4.9)",
+      "src": "https://igbis.edu.my/secondary/diploma-career-related-programme-results/"
+    },
+    "year_start": {
+      "v": "8월 (first semester early/mid August, second semester early/mid January; rolling admission)",
+      "src": "https://igbis.edu.my/admissions/application-process/"
+    },
+    "age_cutoff": {
+      "v": "generally placed according to their age on 1st September of the year of entry",
+      "src": "https://igbis.edu.my/admissions/age-grade-placement/"
+    },
+    "admission_tests": {
+      "v": [
+        "Early Years: 평가 없이 20~30분 인터뷰",
+        "KG~Grade 2: 약 30분 평가 + 20~30분 인터뷰",
+        "Grade 3 이상: 약 2.5시간 평가 + 30분 인터뷰",
+        "Division Principal 인터뷰(부모 동반)"
+      ],
+      "src": "https://igbis.edu.my/admissions/application-process/"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서",
+        "지원비 RM1000 납부",
+        "medical form",
+        "최근 24개월(2학년도) 성적표(비영문은 공증 번역)",
+        "여권/MyKad 등 서류",
+        "평가·인터뷰",
+        "2~3 working days 내 결과(ESOL·학습지원 필요 시 연장)",
+        "입학위원회 결정"
+      ],
+      "src": "https://igbis.edu.my/admissions/application-process/"
+    },
+    "application_fee": {
+      "v": "RM 1000",
+      "src": "https://igbis.edu.my/admissions/application-process/"
+    },
+    "eal": {
+      "v": "English Language Support (ESOL) 운영. 필요 시 지원서를 해당 부서가 추가 검토",
+      "src": "https://igbis.edu.my/admissions/application-process/"
+    },
+    "language_policy": {
+      "v": "DP에서 Korean A·Japanese A·Chinese A·Malay A 등 모국어 과목 개설",
+      "src": "https://igbis.edu.my/secondary/ib-diploma-programme-g11-12/"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "IB World School",
+        "CIS (accredited May 2018)"
+      ],
+      "src": "https://igbis.edu.my/about-us/accreditations/"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "IB DP에서 Korean A Language & Literature SL/HL 개설",
+      "src": "https://igbis.edu.my/secondary/ib-diploma-programme-g11-12/"
+    },
+    "notes": "말레이시아 유일 IB 4개 프로그램(PYP·MYP·DP·CP) 전체 인가 학교로 홈페이지 기재. founded는 'Since 2014' 문구 기준.",
+    "k": {
+      "name_ko": "IGB 국제학교",
+      "short": "IGBIS",
+      "city": "숭가이불로",
+      "area": "Sierramas",
+      "grades": "Early Years~Grade 12",
+      "year_start": "8월",
+      "founded": 2014,
+      "system": "IB",
+      "tests": [
+        "Early Years: 평가 없이 20~30분 인터뷰",
+        "KG~2학년: 약 30분 평가와 20~30분 인터뷰",
+        "3학년 이상: 약 2.5시간 평가와 30분 인터뷰",
+        "학부모 동반 Division Principal 인터뷰"
+      ],
+      "steps": [
+        "온라인 지원서 제출",
+        "지원비 RM1,000 납부",
+        "의료 양식 제출",
+        "최근 2년 성적표 제출 (비영문은 공증 번역)",
+        "여권·MyKad 등 서류 제출",
+        "평가 및 인터뷰",
+        "2~3 영업일 내 결과 안내",
+        "입학위원회 결정"
+      ],
+      "fee": "RM 1,000",
+      "eal": "영어 언어 지원(ESOL)이 있어요. 필요하면 지원서를 해당 부서에서 추가로 검토해요.",
+      "knote": null,
+      "cutoff": "보통 입학 연도 9월 1일 기준 나이로 학년을 배정해요.",
+      "students": null,
+      "nationalities": null,
+      "results": "2025 IB DP 평균 35점(세계 평균 30.6점), 전원 디플로마 수여, 40점 이상 17%예요.",
+      "langp": "DP에서 한국어, 중국어, 일본어, 말레이어 모국어 A 과목을 개설해요.",
+      "dp": [
+        "English A Language & Literature SL/HL",
+        "Chinese A Language & Literature SL/HL",
+        "Korean A Language & Literature SL/HL",
+        "Japanese A Language and Literature SL/HL",
+        "Malay A Literature SL/HL",
+        "Literature Self-taught SL",
+        "English B SL/HL",
+        "Chinese Mandarin B SL/HL",
+        "Spanish B SL/HL",
+        "Spanish Ab Initio SL",
+        "Economics SL/HL",
+        "Geography SL/HL",
+        "History SL/HL",
+        "Psychology SL/HL",
+        "Business Management SL/HL",
+        "Biology SL/HL",
+        "Physics SL/HL",
+        "Design Technology SL/HL",
+        "Chemistry SL/HL",
+        "Sports Exercise Health Sciences SL/HL",
+        "Mathematics: Analysis & Approaches SL/HL",
+        "Mathematics: Applications & Interpretation SL",
+        "Visual Arts SL/HL",
+        "Music SL/HL",
+        "Theatre SL/HL"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Fairview International School Kuala Lumpur",
+    "status": "ok",
+    "name_en": "Fairview International School Kuala Lumpur",
+    "name_ko": "페어뷰 국제학교 쿠알라룸푸르",
+    "short": "Fairview KL (FISKL)",
+    "country": "말레이시아",
+    "city": "쿠알라룸푸르",
+    "area": "Wangsa Maju",
+    "website": "https://fairview.edu.my/our-campuses/location-kuala-lumpur/",
+    "founded": {
+      "v": 1978,
+      "src": "https://fairview.edu.my/our-campuses/location-kuala-lumpur/"
+    },
+    "grades": {
+      "v": "pre-school to Year 13 (Reception age 4-5, PYP 5-11, MYP 11-17, DP 16-19)",
+      "src": "https://fairview.edu.my/school-admission/admission-information/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://fairview.edu.my/our-campuses/location-kuala-lumpur/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://fairview.edu.my/our-campuses/location-kuala-lumpur/"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "English Language and Literature",
+        "Mandarin Ab Initio",
+        "Mandarin Language B",
+        "Psychology",
+        "Business Studies (Business Management)",
+        "Economics",
+        "Physics",
+        "Biology",
+        "Chemistry",
+        "Mathematics",
+        "Visual Arts"
+      ],
+      "src": "https://fairview.edu.my/our-programmes/ib-diploma-programme/"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "100% pass rate for 7 consecutive years (네트워크 DP 페이지, 연도 미표기)",
+      "src": "https://fairview.edu.my/our-programmes/ib-diploma-programme/"
+    },
+    "year_start": {
+      "v": "8월 (IBDP scholarship 'commencing in August every year' 기준)",
+      "src": "https://fairview.edu.my/our-campuses/location-kuala-lumpur/"
+    },
+    "age_cutoff": {
+      "v": "Age of Admission: Reception 4-5, PYP 5-11, MYP 11-17, DP 16-19 (기준일 미표기)",
+      "src": "https://fairview.edu.my/school-admission/admission-information/"
+    },
+    "admission_tests": {
+      "v": [
+        "placement test",
+        "interview (학생·부모 면담)"
+      ],
+      "src": "https://fairview.edu.my/school-admission/admission-information/"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서 작성",
+        "필요 서류와 함께 제출(3년치 성적표·이전 학교 추천서 등)",
+        "지원비 RM1000 납부",
+        "placement test·면담",
+        "1주 내 Letter of Offer(정원 따라)"
+      ],
+      "src": "https://fairview.edu.my/school-admission/admission-information/"
+    },
+    "application_fee": {
+      "v": "RM 1000.00 (non-refundable)",
+      "src": "https://fairview.edu.my/school-admission/admission-information/"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "more than 2000 students (Fairview 전체 네트워크 기준, KL 단독 아님)",
+      "src": "https://fairview.edu.my/about-us/"
+    },
+    "nationalities": {
+      "v": "over 65 nations (전체 네트워크 기준)",
+      "src": "https://fairview.edu.my/about-us/"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School"
+      ],
+      "src": "https://fairview.edu.my/our-campuses/location-kuala-lumpur/"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "KL·Subang Jaya·Ipoh·Penang·Johor Bahru 캠퍼스 네트워크, KL이 본교(HQ). Cambridge 과정은 별도 브랜드(fairviewcambridge.edu.my). 인증기관(CIS 등) 표기 확인 못함.",
+    "k": {
+      "name_ko": "페어뷰 국제학교 쿠알라룸푸르",
+      "short": "Fairview KL",
+      "city": "쿠알라룸푸르",
+      "area": "Wangsa Maju",
+      "grades": "Pre-school~Year 13",
+      "year_start": "8월",
+      "founded": 1978,
+      "system": "IB",
+      "tests": [
+        "배치 시험 (placement test)",
+        "학생·부모 면담"
+      ],
+      "steps": [
+        "온라인 지원서 작성",
+        "3년치 성적표·이전 학교 추천서 등 서류 제출",
+        "지원비 RM1,000 납부",
+        "배치 시험 및 면담",
+        "정원에 따라 1주 내 입학 제안서(Letter of Offer) 발송"
+      ],
+      "fee": "RM 1,000 (환불 불가)",
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "2,000명 이상 (전체 네트워크 기준)",
+      "nationalities": "65개국 이상 (전체 네트워크 기준)",
+      "results": "7년 연속 DP 100% 합격 (연도 미표기)",
+      "langp": null,
+      "dp": [
+        "English Language and Literature",
+        "Mandarin Ab Initio",
+        "Mandarin Language B",
+        "Psychology",
+        "Business Studies (Business Management)",
+        "Economics",
+        "Physics",
+        "Biology",
+        "Chemistry",
+        "Mathematics",
+        "Visual Arts"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학생 수는 쿠알라룸푸르 단독이 아니라 전체 네트워크 기준이에요",
+        "학년 배정 기준일 원문 없음",
+        "인증기관 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Marlborough College Malaysia",
+    "status": "ok",
+    "name_en": "Marlborough College Malaysia",
+    "name_ko": "말버러 칼리지 말레이시아",
+    "short": "MCM",
+    "country": "말레이시아",
+    "city": "조호르 이스칸다르 푸테리",
+    "area": "Iskandar Puteri (Johor)",
+    "website": "https://www.marlboroughcollegemalaysia.org/",
+    "founded": {
+      "v": 2012,
+      "src": "https://www.marlboroughcollegemalaysia.org/about-us/masters-welcome/"
+    },
+    "grades": {
+      "v": "Pre-Prep (Reception) – Sixth Form (pupils aged 3 to 18)",
+      "src": "https://www.marlboroughcollegemalaysia.org/admissions/apply/"
+    },
+    "system": {
+      "v": "Mixed (British National Curriculum + IGCSE + IB DP)",
+      "src": "https://www.marlboroughcollegemalaysia.org/academic/curriculum/"
+    },
+    "programmes": {
+      "v": [
+        "English National Curriculum",
+        "IGCSE",
+        "Pre-IB Programme (Age 16)",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.marlboroughcollegemalaysia.org/academic/curriculum/",
+        "https://www.marlboroughcollegemalaysia.org/sixth-form/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": "https://www.marlboroughcollegemalaysia.org/sixth-form/"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "IGCSE English Language",
+        "IGCSE English Literature",
+        "IGCSE Mathematics",
+        "IGCSE Sciences",
+        "+ 4개 선택 과목(매년 갱신 목록)"
+      ],
+      "src": "https://www.marlboroughcollegemalaysia.org/academic/curriculum/"
+    },
+    "results": {
+      "v": null,
+      "src": "https://www.marlboroughcollegemalaysia.org/academic/aims-results/"
+    },
+    "year_start": {
+      "v": "8월 (January·April 입학도 정원 따라 가능)",
+      "src": "https://www.marlboroughcollegemalaysia.org/admissions/frequently-asked-questions/"
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "Pre-Prep: 교실 체험 중 관찰 평가",
+        "English paper (20-30분 또는 40분)",
+        "two/three 10-minute interviews",
+        "Cognitive Abilities Test (CAT)",
+        "EAL Test (OPT) if necessary",
+        "대면 또는 온라인 원격 시험"
+      ],
+      "src": "https://www.marlboroughcollegemalaysia.org/admissions/apply/"
+    },
+    "admission_steps": {
+      "v": [
+        "Initial Enquiry",
+        "Visit the School",
+        "Registration Form + 등록비",
+        "Entrance Assessments",
+        "Entry Offers and Acceptances(acceptance fee·refundable deposit 납부)"
+      ],
+      "src": "https://www.marlboroughcollegemalaysia.org/admissions/apply/"
+    },
+    "application_fee": {
+      "v": "registration fee MYR2,000 (non-refundable)",
+      "src": "https://www.marlboroughcollegemalaysia.org/admissions/apply/"
+    },
+    "eal": {
+      "v": "Year 4~8 EAL 수업, Shell(Year 9) 주 4회 EAL. Years 5–8 대상 Accelerated English Programme(AEP), 추가 비용",
+      "src": "https://www.marlboroughcollegemalaysia.org/academic/english-language-support/"
+    },
+    "language_policy": {
+      "v": "Pre-Prep·Prep에서 Mandarin 수업",
+      "src": "https://www.marlboroughcollegemalaysia.org/academic/curriculum/"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "current pupils representing over 40 nationalities",
+      "src": "https://www.marlboroughcollegemalaysia.org/admissions/international-pupils/"
+    },
+    "accreditation": {
+      "v": [
+        "COBIS (Triple Beacon Status)",
+        "Boarding Schools' Association (BSA International School of the Year)"
+      ],
+      "src": "https://www.marlboroughcollegemalaysia.org/"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.marlboroughcollegemalaysia.org/boarding/boarding-overview/"
+    },
+    "korean_note": {
+      "v": "부모가 해외 거주하는 기숙생은 말레이시아 또는 싱가포르 거주 guardian 필수. 국제 지원자도 동일 입학 절차",
+      "src": "https://www.marlboroughcollegemalaysia.org/admissions/frequently-asked-questions/"
+    },
+    "notes": "영국 Marlborough College 자매학교, 기숙·통학 겸용. DP 개설 과목표·결과 수치는 공식 페이지에서 확인 못함.",
+    "k": {
+      "name_ko": "말버러 칼리지 말레이시아",
+      "short": "MCM",
+      "city": "조호르",
+      "area": "이스칸다르 푸테리",
+      "grades": "Pre-Prep(Reception)~Sixth Form (3~18세)",
+      "year_start": "8월",
+      "founded": 2012,
+      "system": "복합",
+      "tests": [
+        "Pre-Prep: 교실 체험 중 관찰 평가",
+        "영어 시험 (20~40분)",
+        "10분 면접 2~3회",
+        "인지능력 검사 (CAT)",
+        "필요 시 EAL 테스트 (OPT)"
+      ],
+      "steps": [
+        "첫 문의",
+        "학교 방문",
+        "등록 양식 및 등록비 제출",
+        "입학 평가",
+        "입학 제안 및 수락 (수락금·보증금 납부)"
+      ],
+      "fee": "MYR 2,000 (환불 불가)",
+      "eal": "Year 4~8은 EAL 수업이 있고, Shell(Year 9)은 주 4회 EAL 수업을 받아요. Year 5~8은 추가 비용이 드는 Accelerated English Programme도 있어요.",
+      "knote": "부모가 해외에 거주하는 기숙생은 말레이시아나 싱가포르에 거주하는 보호자가 있어야 해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": "40개국 이상",
+      "results": null,
+      "langp": "Pre-Prep과 Prep에서 중국어 수업을 해요.",
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "IGCSE English Language",
+        "IGCSE English Literature",
+        "IGCSE Mathematics",
+        "IGCSE Sciences"
+      ],
+      "flags": [
+        "IGCSE 과목 목록이 일부만 있고 나머지는 매년 바뀌는 선택 과목이에요"
+      ]
+    }
+  },
+  {
+    "q": "Raffles American School",
+    "status": "ok",
+    "name_en": "Raffles American School",
+    "name_ko": "래플스 아메리칸 스쿨",
+    "short": "RAS",
+    "country": "말레이시아",
+    "city": "조호르 이스칸다르 푸테리",
+    "area": "Jalan Raffles, Iskandar Puteri",
+    "website": "https://raffles-american-school.edu.my/",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Pre-K3 – Grade 12",
+      "src": "https://raffles-american-school.edu.my/admissions/grade-level-placement/"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://raffles-american-school.edu.my/about/accreditation/"
+    },
+    "programmes": {
+      "v": [
+        "American curriculum",
+        "AP",
+        "AP Capstone",
+        "US High School Diploma (RAS High School Diploma)"
+      ],
+      "src": [
+        "https://raffles-american-school.edu.my/academics/high-school/",
+        "https://raffles-american-school.edu.my/about/accreditation/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": [
+        "AP English Language",
+        "AP English Literature",
+        "AP Precalculus",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Statistics",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Environmental Science",
+        "AP Physics 1",
+        "AP Physics 2",
+        "AP Physics C: Mechanics",
+        "AP Chinese",
+        "AP Human Geography",
+        "AP World History: Modern",
+        "AP Business with Personal Finance",
+        "AP Microeconomics",
+        "AP Macroeconomics",
+        "AP Psychology",
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "AP Cybersecurity",
+        "AP 2-D Design",
+        "AP 3-D Design",
+        "AP Drawing",
+        "AP Art History",
+        "AP Music Theory",
+        "AP Seminar",
+        "AP Research"
+      ],
+      "src": "https://raffles-american-school.edu.my/academics/high-school/"
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": "8월 (2026–27 first day of school 18 August 2026)",
+      "src": "https://raffles-american-school.edu.my/student-life/calendar/"
+    },
+    "age_cutoff": {
+      "v": "The birthday cut-off is 1 September",
+      "src": "https://raffles-american-school.edu.my/admissions/grade-level-placement/"
+    },
+    "admission_tests": {
+      "v": [
+        "screening",
+        "interview with child and family",
+        "English assessment (모든 신입생)"
+      ],
+      "src": "https://raffles-american-school.edu.my/admissions/"
+    },
+    "admission_steps": {
+      "v": [
+        "학년 배치 확인 후 온라인 지원(서류 업로드·양식 작성)",
+        "지원비 납부",
+        "인터뷰·스크리닝",
+        "인터뷰 후 2일 내 결정",
+        "합격 수락 후 placement fee·registration·tuition 청구",
+        "New Student Orientation"
+      ],
+      "src": "https://raffles-american-school.edu.my/admissions/"
+    },
+    "application_fee": {
+      "v": "RM 1,060 incl. 6% SST, non-refundable",
+      "src": "https://raffles-american-school.edu.my/admissions/"
+    },
+    "eal": {
+      "v": "ELL: K~G5는 담임반 내 지원+소그룹, MS·HS는 제2외국어 대신 ELL 수업. English Immersion Program(EIP): Grade 3 이상 신규 영어학습자 대상 1년 집중 과정(추가 비용 없음)",
+      "src": "https://raffles-american-school.edu.my/academics/english-language-programs/"
+    },
+    "language_policy": {
+      "v": "World language 2 credits 졸업 요건; AP Chinese 개설",
+      "src": "https://raffles-american-school.edu.my/academics/high-school/"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "WASC (full accreditation)",
+        "EARCOS (full member)",
+        "College Board AP"
+      ],
+      "src": "https://raffles-american-school.edu.my/about/accreditation/"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://raffles-american-school.edu.my/admissions/"
+    },
+    "korean_note": {
+      "v": "입학팀이 English, Korean, Malay, Mandarin으로 상담",
+      "src": "https://raffles-american-school.edu.my/admissions/"
+    },
+    "notes": "기숙은 선택(optional). 졸업 25 credits. PSAT·SAT·AP 시험 교내 응시(공식 SAT test center). 설립연도·학생 수 공식 페이지에서 확인 못함.",
+    "k": {
+      "name_ko": "래플스 아메리칸 스쿨",
+      "short": "RAS",
+      "city": "조호르",
+      "area": "Jalan Raffles, 이스칸다르 푸테리",
+      "grades": "Pre-K3~Grade 12",
+      "year_start": "8월",
+      "founded": null,
+      "system": "미국식",
+      "tests": [
+        "스크리닝",
+        "학생·가족 인터뷰",
+        "영어 평가 (모든 신입생)"
+      ],
+      "steps": [
+        "학년 배치 확인 후 온라인 지원 (서류 업로드·양식 작성)",
+        "지원비 납부",
+        "인터뷰·스크리닝",
+        "인터뷰 후 2일 내 결정",
+        "합격 수락 후 배치비·등록비·학비 청구",
+        "신입생 오리엔테이션"
+      ],
+      "fee": "RM 1,060 (SST 6% 포함, 환불 불가)",
+      "eal": "K~5학년은 담임반 안에서 지원과 소그룹 수업을 받아요. 중·고등은 제2외국어 대신 ELL 수업을 들어요. 3학년 이상 신규 영어학습자는 1년 집중 과정인 English Immersion Program을 추가 비용 없이 들을 수 있어요.",
+      "knote": "입학팀은 영어, 한국어, 말레이어, 중국어로 상담해요.",
+      "cutoff": "생일 기준일은 9월 1일이에요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "졸업 요건으로 외국어 2학점이 필요하고, AP 중국어를 개설해요.",
+      "dp": [],
+      "ap": [
+        "AP English Language",
+        "AP English Literature",
+        "AP Precalculus",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Statistics",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Environmental Science",
+        "AP Physics 1",
+        "AP Physics 2",
+        "AP Physics C: Mechanics",
+        "AP Chinese",
+        "AP Human Geography",
+        "AP World History: Modern",
+        "AP Business with Personal Finance",
+        "AP Microeconomics",
+        "AP Macroeconomics",
+        "AP Psychology",
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "AP Cybersecurity",
+        "AP 2-D Design",
+        "AP 3-D Design",
+        "AP Drawing",
+        "AP Art History",
+        "AP Music Theory",
+        "AP Seminar",
+        "AP Research"
+      ],
+      "uk": [],
+      "flags": [
+        "설립 연도와 학생 수 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Epsom College in Malaysia",
+    "status": "ok",
+    "name_en": "Epsom College Malaysia",
+    "name_ko": "엡섬 칼리지 말레이시아",
+    "short": "Epsom",
+    "country": "말레이시아",
+    "city": "느그리슴빌란 반다르 엔스텍",
+    "area": "Bandar Enstek (KL 시내에서 약 40분)",
+    "website": "https://www.epsomcollege.edu.my/",
+    "founded": {
+      "v": 2014,
+      "src": "https://www.epsomcollege.edu.my/about-us/our-history/"
+    },
+    "grades": {
+      "v": "EYFS – Sixth Form (Year 13)",
+      "src": "https://www.epsomcollege.edu.my/admissions/welcome-to-admissions/"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.epsomcollege.edu.my/learning/curriculum-overview/"
+    },
+    "programmes": {
+      "v": [
+        "EYFS",
+        "English National Curriculum",
+        "IGCSE",
+        "A Level (Pearson Edexcel)",
+        "BTEC Business",
+        "EPQ",
+        "IB CP (2026~)"
+      ],
+      "src": [
+        "https://www.epsomcollege.edu.my/learning/curriculum-overview/",
+        "https://www.epsomcollege.edu.my/learning/sixth-form-a-level/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "A Level Accounting",
+        "A Level Art & Design",
+        "A Level Biology",
+        "A Level Business",
+        "A Level Chemistry",
+        "A Level Computer Science",
+        "A Level Drama",
+        "A Level Economics",
+        "A Level English Literature",
+        "A Level French",
+        "A Level Geography",
+        "A Level History",
+        "A Level Mandarin",
+        "A Level Mathematics & Further Mathematics",
+        "A Level Music",
+        "A Level Politics",
+        "A Level Physical Education",
+        "A Level Physics",
+        "A Level Psychology",
+        "A Level Spanish",
+        "BTEC Business",
+        "Extended Project Qualification (EPQ)"
+      ],
+      "src": "https://www.epsomcollege.edu.my/learning/sixth-form-a-level/"
+    },
+    "results": {
+      "v": "2026: IGCSE 85% A*-B, A-Level 72% A*-B",
+      "src": "https://www.epsomcollege.edu.my/learning/exam-results-destinations/"
+    },
+    "year_start": {
+      "v": "8월 (main intake August, 학기 중 입학은 정원 따라)",
+      "src": "https://www.epsomcollege.edu.my/admissions/welcome-to-admissions/"
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "Entrance Test Part 1: computerised baseline test(수학·학습능력·문해력)",
+        "Part 2: English level test",
+        "Part 3: Essay Writing",
+        "interview(s) (shortlisted)"
+      ],
+      "src": "https://www.epsomcollege.edu.my/admissions/how-to-apply/"
+    },
+    "admission_steps": {
+      "v": [
+        "Research·Open Day·College Tour",
+        "온라인 지원(최근 성적표, IC/여권)",
+        "Entrance Test",
+        "Interviews",
+        "Letter of Offer",
+        "Acceptance of Offer",
+        "Payments",
+        "Orientation Day"
+      ],
+      "src": "https://www.epsomcollege.edu.my/admissions/how-to-apply/"
+    },
+    "application_fee": {
+      "v": null,
+      "src": "https://www.epsomcollege.edu.my/admissions/fees/"
+    },
+    "eal": {
+      "v": "Key Stage 3에서 tailored EAL support as appropriate; English Mandarin Immersion 프로그램 별도 학비 항목 존재",
+      "src": "https://www.epsomcollege.edu.my/learning/curriculum-overview/"
+    },
+    "language_policy": {
+      "v": "KS1부터 foreign language; A Level French, Mandarin, Spanish",
+      "src": "https://www.epsomcollege.edu.my/learning/sixth-form-a-level/"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "COBIS (Double Beacon Awards)"
+      ],
+      "src": "https://www.epsomcollege.edu.my/about-us/inspections-and-reviews/"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.epsomcollege.edu.my/admissions/fees/"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "영국 Epsom College 유일 자매학교. Full/Weekday Boarding·Day School 학비표 별도. 지원비 금액은 페이지 본문에 미표기(링크 문서로만).",
+    "k": {
+      "name_ko": "엡섬 칼리지 말레이시아",
+      "short": "Epsom",
+      "city": "느그리슴빌란",
+      "area": "반다르 엔스텍 (쿠알라룸푸르에서 약 40분)",
+      "grades": "EYFS~Year 13 (Sixth Form)",
+      "year_start": "8월",
+      "founded": 2014,
+      "system": "영국식",
+      "tests": [
+        "입학 시험 1부: 컴퓨터 기초 평가 (수학·학습 능력·문해력)",
+        "2부: 영어 수준 테스트",
+        "3부: 에세이 쓰기",
+        "면접 (선발된 학생)"
+      ],
+      "steps": [
+        "캠퍼스 방문 또는 설명회 참석",
+        "온라인 지원 (최근 성적표, 신분증·여권)",
+        "입학 시험",
+        "면접",
+        "입학 제안서 발송 및 수락",
+        "납부",
+        "오리엔테이션"
+      ],
+      "fee": null,
+      "eal": "Key Stage 3에서 필요에 따라 맞춤 영어 지원을 해요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": "2026 IGCSE A*~B 85%, A Level A*~B 72%예요.",
+      "langp": "KS1부터 외국어를 배우고, A Level에서는 프랑스어·중국어·스페인어를 선택할 수 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "A Level Accounting",
+        "A Level Art & Design",
+        "A Level Biology",
+        "A Level Business",
+        "A Level Chemistry",
+        "A Level Computer Science",
+        "A Level Drama",
+        "A Level Economics",
+        "A Level English Literature",
+        "A Level French",
+        "A Level Geography",
+        "A Level History",
+        "A Level Mandarin",
+        "A Level Mathematics & Further Mathematics",
+        "A Level Music",
+        "A Level Politics",
+        "A Level Physical Education",
+        "A Level Physics",
+        "A Level Psychology",
+        "A Level Spanish",
+        "BTEC Business",
+        "Extended Project Qualification (EPQ)"
+      ],
+      "flags": [
+        "지원비 금액 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Kolej Tuanku Ja'afar",
+    "status": "ok",
+    "name_en": "Kolej Tuanku Ja'afar",
+    "name_ko": "콜레즈 투안쿠 자아파르",
+    "short": "KTJ",
+    "country": "말레이시아",
+    "city": "느그리슴빌란 만틴",
+    "area": "Mantin (Negeri Sembilan)",
+    "website": "https://ktj.edu.my/",
+    "founded": {
+      "v": 1989,
+      "src": "https://ktj.edu.my/about-us/our-history"
+    },
+    "grades": {
+      "v": "Early Years – Year 13 (Upper Sixth), students aged 3 to 19",
+      "src": "https://ktj.edu.my/admissions/admissions-process"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://ktj.edu.my/about-us/welcome-to-kolej-tuanku-ja-afar"
+    },
+    "programmes": {
+      "v": [
+        "Early Years",
+        "International Primary Curriculum (IPC)",
+        "Key Stage 3",
+        "IGCSE",
+        "A Level",
+        "18-month A Level pathway",
+        "EPQ (AQA)"
+      ],
+      "src": [
+        "https://ktj.edu.my/admissions/admissions-process",
+        "https://ktj.edu.my/ktj-sixth-form/sixth-form-curriculum"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "IGCSE English",
+        "IGCSE Mathematics",
+        "IGCSE Biology",
+        "IGCSE Chemistry",
+        "IGCSE Physics",
+        "A Level Accounting",
+        "A Level Art",
+        "A Level Biology",
+        "A Level Business Studies",
+        "A Level Chemistry",
+        "A Level Computer Science",
+        "A Level Drama",
+        "A Level Economics",
+        "A Level English Language",
+        "A Level English Literature",
+        "A Level Further Mathematics",
+        "A Level Geography",
+        "A Level History",
+        "A Level Mathematics",
+        "A Level Music",
+        "A Level Physics",
+        "A Level Psychology",
+        "Extended Project Qualification (EPQ)"
+      ],
+      "src": "https://ktj.edu.my/ktj-sixth-form/sixth-form-curriculum"
+    },
+    "results": {
+      "v": "2026: A Level 37% A*, 87% A*–B; IGCSE 50%+ A*/A, 75%+ A*–B, 9 in 10 A*–C",
+      "src": "https://ktj.edu.my/about-us/academic-results"
+    },
+    "year_start": {
+      "v": "8월 (Lower Sixth August intake·January intake 언급; 연령표 1 Sept–31 Aug 기준)",
+      "src": "https://ktj.edu.my/admissions/admissions-process"
+    },
+    "age_cutoff": {
+      "v": "학년 연령 범위 1st Sept – 31st Aug (예: Year 1 = 1st Sept 2020 - 31st Aug 2021 출생)",
+      "src": "https://ktj.edu.my/admissions/admissions-process"
+    },
+    "admission_tests": {
+      "v": [
+        "Early Years~Year 2: informal speaking and writing test(trial session)",
+        "Years 3-6: CAT4 + writing test",
+        "Years 7-10: CAT4 + 필요 시 writing(20분)·speaking(10분) test",
+        "CAT4 온라인(Google Meet/Skype) 가능",
+        "Lower Sixth: 4A+2B 이상 성적(8월 입학) / A·A* 위주(1월 입학)"
+      ],
+      "src": "https://ktj.edu.my/admissions/admissions-process"
+    },
+    "admission_steps": {
+      "v": [
+        "오픈 이벤트·캠퍼스 방문",
+        "온라인 지원서 + 등록비 RM500",
+        "입학 담당자 안내로 entry requirements 평가",
+        "입학 결정(정원 초과 시 wait pool 우선순위 적용)"
+      ],
+      "src": "https://ktj.edu.my/admissions/admissions-process"
+    },
+    "application_fee": {
+      "v": "registration fee RM500",
+      "src": "https://ktj.edu.my/admissions/admissions-process"
+    },
+    "eal": {
+      "v": "Student Support에 English language support 포함(필요 학생)",
+      "src": "https://ktj.edu.my/ktj-secondary/secondary-curriculum"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "students from over 24 countries",
+      "src": "https://ktj.edu.my/about-us/our-history"
+    },
+    "accreditation": {
+      "v": [
+        "CIS"
+      ],
+      "src": "https://ktj.edu.my/about-us/welcome-to-kolej-tuanku-ja-afar"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://ktj.edu.my/boarding/welcome-to-boarding"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "1989년 느그리슴빌란 왕실이 설립, 1991년 첫 학생 입학. 기숙·통학 겸용 British-style 학교. Form 5(Year 11) 신규 지원은 보통 받지 않음. Sixth Form에서 IELTS·SAT 수업 운영.",
+    "k": {
+      "name_ko": "콜레즈 투안쿠 자아파르",
+      "short": "KTJ",
+      "city": "느그리슴빌란",
+      "area": "만틴",
+      "grades": "Early Years~Year 13 (3~19세)",
+      "year_start": "8월",
+      "founded": 1989,
+      "system": "영국식",
+      "tests": [
+        "Early Years~Year 2: 비공식 말하기·쓰기 테스트 (체험 수업)",
+        "Years 3~6: CAT4와 쓰기 테스트",
+        "Years 7~10: CAT4, 필요 시 쓰기(20분)·말하기(10분) 테스트",
+        "CAT4 온라인 가능",
+        "Lower Sixth: 4A+2B 이상 성적(8월 입학), A·A* 위주(1월 입학)"
+      ],
+      "steps": [
+        "오픈 이벤트 또는 캠퍼스 방문",
+        "온라인 지원서와 등록비 RM500 납부",
+        "입학 담당자와 입학 요건 평가",
+        "입학 결정 (정원 초과 시 대기자 우선순위 적용)"
+      ],
+      "fee": "RM500 (등록비)",
+      "eal": "학생 지원 안에 영어 언어 지원이 포함돼요.",
+      "knote": null,
+      "cutoff": "학년 연령 범위는 9월 1일~8월 31일 출생 기준이에요. 예: Year 1은 2020년 9월 1일~2021년 8월 31일 출생이에요.",
+      "students": null,
+      "nationalities": "24개국 이상",
+      "results": "2026 A Level A* 37%, A*~B 87%예요. IGCSE A*·A 50% 이상, A*~B 75% 이상이에요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "IGCSE English",
+        "IGCSE Mathematics",
+        "IGCSE Biology",
+        "IGCSE Chemistry",
+        "IGCSE Physics",
+        "A Level Accounting",
+        "A Level Art",
+        "A Level Biology",
+        "A Level Business Studies",
+        "A Level Chemistry",
+        "A Level Computer Science",
+        "A Level Drama",
+        "A Level Economics",
+        "A Level English Language",
+        "A Level English Literature",
+        "A Level Further Mathematics",
+        "A Level Geography",
+        "A Level History",
+        "A Level Mathematics",
+        "A Level Music",
+        "A Level Physics",
+        "A Level Psychology",
+        "Extended Project Qualification (EPQ)"
+      ],
+      "flags": []
+    }
+  },
+  {
+    "q": "Dalat International School Penang",
+    "status": "ok",
+    "name_en": "Dalat International School",
+    "name_ko": "달랏 국제학교 (페낭)",
+    "short": "Dalat",
+    "country": "말레이시아",
+    "city": "페낭",
+    "area": "Tanjung Bunga",
+    "website": "https://www.dalat.org/",
+    "founded": {
+      "v": 1929,
+      "src": "https://resources.finalsite.net/images/v1790927184/dalatorg/wsahwvswawey8khpdskj/SchoolProfile26-27.pdf"
+    },
+    "grades": {
+      "v": "Preschool (P3, 36 months) – Grade 12",
+      "src": "https://www.dalat.org/admissions"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://resources.finalsite.net/images/v1790927184/dalatorg/wsahwvswawey8khpdskj/SchoolProfile26-27.pdf"
+    },
+    "programmes": {
+      "v": [
+        "American college-preparatory curriculum",
+        "AP",
+        "US High School Diploma (24 credits)"
+      ],
+      "src": [
+        "https://resources.finalsite.net/images/v1790927184/dalatorg/wsahwvswawey8khpdskj/SchoolProfile26-27.pdf"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": [
+        "AP English Literature",
+        "AP English Language",
+        "AP Calculus",
+        "AP Statistics",
+        "AP Art & Design",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Physics",
+        "AP World History",
+        "AP Economics",
+        "AP Chinese Language",
+        "AP Computer Science"
+      ],
+      "src": "https://resources.finalsite.net/images/v1790927184/dalatorg/wsahwvswawey8khpdskj/SchoolProfile26-27.pdf"
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "2026-2027 profile: AP 329 tests, 98% scored 3-5, 86% 4-5, 50% 5; 2025-2026 SAT average 1310 (EBRW 637, Math 673); Class of 2026 median GPA 3.79",
+      "src": "https://resources.finalsite.net/images/v1790927184/dalatorg/wsahwvswawey8khpdskj/SchoolProfile26-27.pdf"
+    },
+    "year_start": {
+      "v": "8월 (August Intake Semester 1; January Intake Semester 2)",
+      "src": "https://www.dalat.org/admissions"
+    },
+    "age_cutoff": {
+      "v": "Elementary students must be age-appropriate for their grade level by August 1 of their enrollment year",
+      "src": "https://www.dalat.org/admissions"
+    },
+    "admission_tests": {
+      "v": [
+        "Placement Test (Kindergarten – Grade 12)",
+        "Remote test 가능",
+        "MAP (Grades K-10 학내 평가)"
+      ],
+      "src": "https://www.dalat.org/admissions/fee-structure"
+    },
+    "admission_steps": {
+      "v": [
+        "지원 기간 내 OpenApply 지원(8월 입학: 1/15–3/1, 1월 입학: 8/15–10/1)",
+        "지원비 납부",
+        "Placement Test",
+        "입학 결정",
+        "등록비·Position Holding Deposit 납부"
+      ],
+      "src": "https://www.dalat.org/admissions"
+    },
+    "application_fee": {
+      "v": "Application Fee RM 800.00 (non-refundable) + Placement Test Fee RM 300.00 (Remote Test Fee RM 150.00 if applicable)",
+      "src": "https://www.dalat.org/admissions/fee-structure"
+    },
+    "eal": {
+      "v": "EAL 프로그램 운영(정규반 적응 목표). EAL Support 1회 비용 K–G3 RM3,000, G4–8 RM5,000. EAL 필요 학생은 학년별 정원 제한",
+      "src": "https://www.dalat.org/admissions/fee-structure"
+    },
+    "language_policy": {
+      "v": "AP Chinese Language 개설",
+      "src": "https://resources.finalsite.net/images/v1790927184/dalatorg/wsahwvswawey8khpdskj/SchoolProfile26-27.pdf"
+    },
+    "students": {
+      "v": "725 students (P3-12), High School 262 (2026-2027 School Profile)",
+      "src": "https://resources.finalsite.net/images/v1790927184/dalatorg/wsahwvswawey8khpdskj/SchoolProfile26-27.pdf"
+    },
+    "nationalities": {
+      "v": "26 countries represented (2026-2027); East Asia 46.9%, Southeast Asia 24.7%, North America 21.7%",
+      "src": "https://resources.finalsite.net/images/v1790927184/dalatorg/wsahwvswawey8khpdskj/SchoolProfile26-27.pdf"
+    },
+    "accreditation": {
+      "v": [
+        "ACSI (Exemplary accreditation)",
+        "WASC",
+        "EARCOS (member)",
+        "AIMS (member)"
+      ],
+      "src": "https://resources.finalsite.net/images/v1790927184/dalatorg/wsahwvswawey8khpdskj/SchoolProfile26-27.pdf"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.dalat.org/admissions"
+    },
+    "korean_note": {
+      "v": "학생은 부모·페낭 내 법정후견인과 거주하거나 Dalat 기숙사 거주 필수. 비말레이시아 학생은 교육부·이민국 student pass 필요. 재학생 출신지역 동아시아 46.9%",
+      "src": "https://www.dalat.org/admissions"
+    },
+    "notes": "기독교(Biblical worldview) 학교, 고교 매년 Bible 1 credit·봉사 10시간 필수. 1929년 설립(베트남 달랏에서 시작한 역사는 공식 프로필에 '1929'만 기재).",
+    "k": {
+      "name_ko": "달랏 국제학교 페낭",
+      "short": "Dalat",
+      "city": "페낭",
+      "area": "Tanjung Bunga",
+      "grades": "Preschool(P3, 36개월)~Grade 12",
+      "year_start": "8월",
+      "founded": 1929,
+      "system": "미국식",
+      "tests": [
+        "배치 시험 (유치원~12학년)",
+        "원격 시험 가능",
+        "MAP (K~10학년 교내 평가)"
+      ],
+      "steps": [
+        "지원 기간 안에 OpenApply 온라인 지원 (8월 입학 1/15~3/1, 1월 입학 8/15~10/1)",
+        "지원비 납부",
+        "배치 시험",
+        "입학 결정",
+        "등록비·자리 보증금 납부"
+      ],
+      "fee": "RM 800 (환불 불가) + 배치 시험비 RM 300 (원격 시험은 RM 150)",
+      "eal": "EAL 프로그램을 운영해요. EAL 지원 비용은 K~3학년 RM3,000, 4~8학년 RM5,000이에요. 학년별 정원이 제한돼요.",
+      "knote": "학생은 부모나 페낭 내 법정후견인과 살거나 Dalat 기숙사에 살아야 해요. 말레이시아 국적이 아닌 학생은 교육부와 이민국의 학생 허가가 필요해요.",
+      "cutoff": "초등 학생은 입학 연도 8월 1일 기준으로 학년에 맞는 나이여야 해요.",
+      "students": "725명 (P3~12), 고교 262명 (2026-27)",
+      "nationalities": "26개국 (2026-27)",
+      "results": "2025-26 SAT 평균 1310점, 2026 졸업생 GPA 중간값 3.79예요.",
+      "langp": "AP 중국어를 개설해요.",
+      "dp": [],
+      "ap": [
+        "AP English Literature",
+        "AP English Language",
+        "AP Calculus",
+        "AP Statistics",
+        "AP Art & Design",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Physics",
+        "AP World History",
+        "AP Economics",
+        "AP Chinese Language",
+        "AP Computer Science"
+      ],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Uplands International School Penang",
+    "status": "ok",
+    "name_en": "The International School of Penang (Uplands)",
+    "name_ko": "업랜즈 국제학교 (페낭)",
+    "short": "Uplands",
+    "country": "말레이시아",
+    "city": "페낭",
+    "area": "Batu Ferringhi",
+    "website": "https://uplands.org/",
+    "founded": {
+      "v": 1955,
+      "src": "https://uplands.org/about-us/"
+    },
+    "grades": {
+      "v": "Reception – Year 13 (ages 4-18)",
+      "src": "https://uplands.org/school-fees"
+    },
+    "system": {
+      "v": "Mixed (IB + Cambridge IGCSE)",
+      "src": "https://uplands.org/why-uplands"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IGCSE",
+        "High School Diploma",
+        "IB DP"
+      ],
+      "src": [
+        "https://uplands.org/why-uplands",
+        "https://uplands.org/ib-diploma"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "English Language and Literature A SL/HL",
+        "English Literature A SL/HL",
+        "Chinese Language and Literature A SL/HL",
+        "Malay A Language and Literature SL/HL",
+        "Language A: Literature Self-taught SL",
+        "English B HL",
+        "French B SL/HL",
+        "German B SL/HL",
+        "Spanish B SL/HL",
+        "Chinese B SL/HL",
+        "Spanish ab initio SL",
+        "Economics SL/HL",
+        "Geography SL/HL",
+        "Psychology SL/HL",
+        "History SL/HL",
+        "Business Management SL/HL",
+        "Chemistry SL/HL",
+        "Biology SL/HL",
+        "Physics SL/HL",
+        "Computer Science SL/HL",
+        "Design and Technology SL/HL",
+        "Mathematics: Analysis and Approaches SL/HL",
+        "Mathematics: Applications and Interpretation SL/HL",
+        "Film SL/HL",
+        "Music SL/HL",
+        "Theatre SL/HL",
+        "Visual Arts SL/HL"
+      ],
+      "src": "https://uplands.org/ib-diploma"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "IGCSE First Language English",
+        "IGCSE English as a Second Language",
+        "(그 외 개설 과목 목록은 페이지 미기재)"
+      ],
+      "src": "https://uplands.org/eal"
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": "https://uplands.org/application-procedure"
+    },
+    "admission_tests": {
+      "v": [
+        "학교 방문 assessment(3~4시간, interview and assessment tasks)",
+        "영어 수준 요건: Year 7 B level, Years 9·10 최소 C level"
+      ],
+      "src": "https://uplands.org/application-procedure"
+    },
+    "admission_steps": {
+      "v": [
+        "Year Group Reference Chart로 학년 확인",
+        "Admissions Checklist 서류 준비 후 OpenApply 온라인 지원",
+        "Assessment(학기 중 예약제)",
+        "Admissions Committee 심사"
+      ],
+      "src": "https://uplands.org/application-procedure"
+    },
+    "application_fee": {
+      "v": "Primary (Reception to Year 6) RM800; Secondary (Year 7 to Year 13) RM848 (non-refundable)",
+      "src": "https://uplands.org/school-fees"
+    },
+    "eal": {
+      "v": "Primary: EAL 교사의 withdrawal·in-class 지원(소규모 혼합연령). Secondary: Years 7-9 외국어 대신 EAL 수업, Years 10-11 IGCSE ESL 선택 가능, IBDP English B 선택",
+      "src": "https://uplands.org/eal"
+    },
+    "language_policy": {
+      "v": "DP 언어: Chinese A, Malay A, French B, German B, Spanish B, Chinese B, Spanish ab initio",
+      "src": "https://uplands.org/ib-diploma"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "40 Nationalities represented",
+      "src": "https://uplands.org/why-uplands"
+    },
+    "accreditation": {
+      "v": [
+        "CIS (fully accredited member)",
+        "IB World School",
+        "FOBISIA (association)"
+      ],
+      "src": "https://uplands.org/accreditations-associations/"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "1955년 Penang Hill에서 기숙 초등학교로 시작. DP 과목은 'tentative subject choice (최소 4명 수요 시)'로 공식 기재. 현재 기숙사 운영 여부는 확인 못함.",
+    "k": {
+      "name_ko": "업랜즈 국제학교 페낭",
+      "short": "Uplands",
+      "city": "페낭",
+      "area": "Batu Ferringhi",
+      "grades": "Reception~Year 13 (4~18세)",
+      "year_start": null,
+      "founded": 1955,
+      "system": "복합",
+      "tests": [
+        "학교 방문 평가 (3~4시간, 면접과 과제)"
+      ],
+      "steps": [
+        "Year Group Reference Chart로 학년 확인",
+        "Admissions Checklist 서류 준비 후 OpenApply 온라인 지원",
+        "학기 중 예약제 평가",
+        "입학위원회 심사"
+      ],
+      "fee": "초등(Reception~Year 6) RM 800, 중등(Year 7~13) RM 848 (환불 불가)",
+      "eal": "초등은 EAL 교사가 수업 중이나 별도 지원을 해요. 중등 7~9학년은 외국어 대신 EAL 수업을 들어요. 10~11학년은 IGCSE ESL을 선택할 수 있어요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": "40개국 이상",
+      "results": null,
+      "langp": "DP에서 중국어 A, 말레이어 A, 프랑스어 B, 독일어 B, 스페인어 B 등을 개설해요.",
+      "dp": [
+        "English Language and Literature A SL/HL",
+        "English Literature A SL/HL",
+        "Chinese Language and Literature A SL/HL",
+        "Malay A Language and Literature SL/HL",
+        "Language A: Literature Self-taught SL",
+        "English B HL",
+        "French B SL/HL",
+        "German B SL/HL",
+        "Spanish B SL/HL",
+        "Chinese B SL/HL",
+        "Spanish ab initio SL",
+        "Economics SL/HL",
+        "Geography SL/HL",
+        "Psychology SL/HL",
+        "History SL/HL",
+        "Business Management SL/HL",
+        "Chemistry SL/HL",
+        "Biology SL/HL",
+        "Physics SL/HL",
+        "Computer Science SL/HL",
+        "Design and Technology SL/HL",
+        "Mathematics: Analysis and Approaches SL/HL",
+        "Mathematics: Applications and Interpretation SL/HL",
+        "Film SL/HL",
+        "Music SL/HL",
+        "Theatre SL/HL",
+        "Visual Arts SL/HL"
+      ],
+      "ap": [],
+      "uk": [
+        "IGCSE First Language English",
+        "IGCSE English as a Second Language"
+      ],
+      "flags": [
+        "학생 수 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "St. Christopher's International Primary School Penang",
+    "status": "ok",
+    "name_en": "St. Christopher's International School",
+    "name_ko": "세인트 크리스토퍼 국제학교 (페낭)",
+    "short": "SCIPS",
+    "country": "말레이시아",
+    "city": "페낭",
+    "area": "Nunn Road (George Town)",
+    "website": "https://scips.org.my/",
+    "founded": {
+      "v": 1963,
+      "src": "https://scips.org.my/welcome-2/scips-2/"
+    },
+    "grades": {
+      "v": "Foundation/Nursery – Year 8 (Early Years, Infants, Juniors, Prep)",
+      "src": "https://scips.org.my/admissions/school-fees-2/"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://scips.org.my/welcome-2/scips-2/"
+    },
+    "programmes": {
+      "v": [
+        "British-based curriculum (Early Years, Key Stage 1-3)"
+      ],
+      "src": [
+        "https://scips.org.my/welcome-2/scips-2/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "BSO inspection June 2024 (third voluntary inspection; 이전 2017, 2020): 'The curriculum is rich and inspiring and engages pupils'",
+      "src": "https://scips.org.my/welcome-2/bso-2/"
+    },
+    "year_start": {
+      "v": "8월 (2026-2027 Term 1: Wednesday 26th August 2026)",
+      "src": "https://scips.org.my/school-life/academic-year-dates/"
+    },
+    "age_cutoff": {
+      "v": "AGE ON 31ST OF AUGUST 기준 학년 배정 (3 Nursery, 4 Reception, 5 Year 1 ... 10 Year 6); 상위 학년 배정 없음",
+      "src": "https://scips.org.my/admissions/year-guide/"
+    },
+    "admission_tests": {
+      "v": [
+        "필요 시 assessment(학습·언어 지원 필요 여부 판단)"
+      ],
+      "src": "https://scips.org.my/admissions/"
+    },
+    "admission_steps": {
+      "v": [
+        "Register your Interest",
+        "학교 방문(교장/선임 면담·투어)",
+        "Application Form(사진·출생증명서·최근 12개월 성적표·여권/NRIC)",
+        "Assessment(필요 시)",
+        "Admission: 자리 있으면 offer, Proforma of Acceptance 서명, 등록비·회원비 납부, 비말레이시아인은 student visa 필요",
+        "자리 없으면 waiting list"
+      ],
+      "src": "https://scips.org.my/admissions/"
+    },
+    "application_fee": {
+      "v": "Registration Fee RM1,500 (Nursery/Reception/Year 1) / RM3,500 (Year 2 to Year 8), Membership per family RM650, Administration Fee RM300 (모두 non-refundable, 2025/2026)",
+      "src": "https://scips.org.my/admissions/school-fees-2/"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "enrolment of 620+ children",
+      "src": "https://scips.org.my/welcome-2/scips-2/"
+    },
+    "nationalities": {
+      "v": "families of over 38 different nationalities",
+      "src": "https://scips.org.my/welcome-2/scips-2/"
+    },
+    "accreditation": {
+      "v": [
+        "British Schools Overseas (BSO) inspected 2024",
+        "FOBISIA"
+      ],
+      "src": "https://scips.org.my/welcome-2/bso-2/"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "초등(Nursery~Year 8 Prep) 학교, non-denominational·not-for-profit. 학비에 compulsory trips and residentials 포함(수련활동). 기숙사 여부 공식 표기 없음.",
+    "k": {
+      "name_ko": "세인트 크리스토퍼 국제학교 페낭",
+      "short": "SCIPS",
+      "city": "페낭",
+      "area": "Nunn Road (조지타운)",
+      "grades": "Nursery~Year 8",
+      "year_start": "8월",
+      "founded": 1963,
+      "system": "영국식",
+      "tests": [
+        "필요 시 학습·언어 지원 필요 여부를 확인하는 평가"
+      ],
+      "steps": [
+        "관심 등록 (Register your Interest)",
+        "학교 방문 (교장·선임 면담, 투어)",
+        "지원서 제출 (사진·출생증명서·최근 12개월 성적표·여권 또는 NRIC)",
+        "평가 (필요 시)",
+        "자리가 있으면 입학 제안, 없으면 대기자 명단"
+      ],
+      "fee": "Nursery~Year 1 RM1,500 / Year 2~8 RM3,500 (환불 불가, 2025/26) + 가족 회원비 RM650, 행정비 RM300",
+      "eal": null,
+      "knote": null,
+      "cutoff": "8월 31일 기준 나이로 학년을 배정해요 (3세 Nursery, 4세 Reception, 5세 Year 1, 10세 Year 6).",
+      "students": "620명 이상",
+      "nationalities": "38개국 이상",
+      "results": "2024 BSO 점검에서 교육과정이 풍부하고 학생들을 참여시킨다는 평가를 받았어요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Sri KDU International School",
+    "status": "ok",
+    "name_en": "Sri KDU International School Kota Damansara",
+    "name_ko": "스리 KDU 국제학교 (코타 다만사라)",
+    "short": "Sri KDU",
+    "country": "말레이시아",
+    "city": "셀랑고르 페탈링자야",
+    "area": "Kota Damansara",
+    "website": "https://srikdu.edu.my/kota-damansara-international/",
+    "founded": {
+      "v": 2011,
+      "src": "https://srikdu.edu.my/kota-damansara-international/"
+    },
+    "grades": {
+      "v": "Early Years – Sixth Form (A-Levels)",
+      "src": "https://srikdu.edu.my/kota-damansara-international/"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://srikdu.edu.my/kota-damansara-international/"
+    },
+    "programmes": {
+      "v": [
+        "EYFS",
+        "UK National Curriculum (Primary)",
+        "IGCSE / Cambridge ICE",
+        "A Level"
+      ],
+      "src": [
+        "https://srikdu.edu.my/kota-damansara-international/",
+        "https://srikdu.edu.my/kota-damansara-international/results-and-reports/",
+        "https://srikdu.edu.my/kota-damansara-international/a-levels/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "A Level Biology",
+        "A Level Chemistry",
+        "A Level Chinese Language & Literature",
+        "A Level Computer Science",
+        "A Level Economics",
+        "A Level English",
+        "A Level Further Mathematics",
+        "A Level History",
+        "A Level Mathematics",
+        "A Level Physics"
+      ],
+      "src": "https://srikdu.edu.my/kota-damansara-international/a-levels/"
+    },
+    "results": {
+      "v": null,
+      "src": "https://srikdu.edu.my/kota-damansara-international/results-and-reports/"
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "Early Years~Year 3: Head of Primary 면담(general assessment)",
+        "Years 4-12: age appropriate entrance exam",
+        "CAT4 assessment (Prospectus 2026/27)"
+      ],
+      "src": "https://srikdu.edu.my/kota-damansara-international/admission/"
+    },
+    "admission_steps": {
+      "v": [
+        "Enquiry(투어·상담 예약)",
+        "Application Form·서류 제출+지원비",
+        "Assessment (CAT4)",
+        "Letter of Offer → Registration·Deposit 납부(Enrolment)",
+        "최종 합격은 Principal 결정"
+      ],
+      "src": "https://srikdu.edu.my/homepage/wp-content/uploads/2026/06/2026-2027_SriKDU_Prospectus_lo.pdf"
+    },
+    "application_fee": {
+      "v": "RM1,500 (Malaysian·International 동일, non-refundable; 2026/2027 intake)",
+      "src": "https://srikdu.edu.my/kota-damansara-international/fee-structure/"
+    },
+    "eal": {
+      "v": "Academic English Pathway: Primary Years 3-6, Secondary Years 7-9, 신입 Years 7-8 Introductory Programme",
+      "src": "https://srikdu.edu.my/kota-damansara-international/academic-english-pathway/"
+    },
+    "language_policy": {
+      "v": "Chinese Studies Programme, A Level Chinese Language & Literature",
+      "src": "https://srikdu.edu.my/kota-damansara-international/a-levels/"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "COBIS (Accredited Member)"
+      ],
+      "src": "https://srikdu.edu.my/kota-damansara-international/accreditation/"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "Sri KDU Schools(XCL Education 계열)의 플래그십 국제학교 캠퍼스로 'Since 2011' 표기(Sri KDU Kota Damansara 브랜드는 'since 2003'). Subang Jaya·Klang·Penang 국제학교 캠퍼스 별도. 연중 입학.",
+    "k": {
+      "name_ko": "스리 KDU 국제학교 코타 다만사라",
+      "short": "Sri KDU",
+      "city": "셀랑고르 페탈링자야",
+      "area": "Kota Damansara",
+      "grades": "Early Years~Sixth Form (A Level)",
+      "year_start": null,
+      "founded": 2011,
+      "system": "영국식",
+      "tests": [
+        "Early Years~Year 3: 교장 면담 (일반 평가)",
+        "Years 4~12: 연령별 입학 시험",
+        "CAT4 평가"
+      ],
+      "steps": [
+        "문의 (투어·상담 예약)",
+        "지원서 및 서류 제출, 지원비 납부",
+        "평가 (CAT4)",
+        "입학 제안서 발송 후 등록·보증금 납부",
+        "최종 합격은 교장이 결정"
+      ],
+      "fee": "RM 1,500 (환불 불가, 2026/27 입학)",
+      "eal": "Academic English Pathway로 초등 3~6학년, 중등 7~9학년을 지원하고, 신입 7~8학년은 Introductory Programme을 들어요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "중국어 학습 프로그램과 A Level 중국어 문학 과목을 운영해요.",
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "A Level Biology",
+        "A Level Chemistry",
+        "A Level Chinese Language & Literature",
+        "A Level Computer Science",
+        "A Level Economics",
+        "A Level English",
+        "A Level Further Mathematics",
+        "A Level History",
+        "A Level Mathematics",
+        "A Level Physics"
+      ],
+      "flags": [
+        "'Since 2011'과 브랜드 설립 '2003'이 섞여 있어요"
+      ]
+    }
+  },
+  {
+    "q": "Australian International School Malaysia",
+    "status": "ok",
+    "name_en": "Australian International School Malaysia",
+    "name_ko": "말레이시아 호주국제학교",
+    "short": "AISM",
+    "country": "말레이시아",
+    "city": "셀랑고르 스리 켐방안",
+    "area": "Seri Kembangan",
+    "website": "https://aism.edu.my/",
+    "founded": {
+      "v": null,
+      "src": "https://aism.edu.my/"
+    },
+    "grades": {
+      "v": "Nursery – Year 12 (aged 3 and above)",
+      "src": "https://aism.edu.my/admissions-overview/school-fees"
+    },
+    "system": {
+      "v": "Australian",
+      "src": "https://aism.edu.my/about-us/accreditation-awards/"
+    },
+    "programmes": {
+      "v": [
+        "NSW (Australian) curriculum",
+        "NSW Higher School Certificate (HSC) / ATAR"
+      ],
+      "src": [
+        "https://aism.edu.my/learning/pre-university",
+        "https://aism.edu.my/about-us/accreditation-awards/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "2024 Year 12 HSC: best results in AISM's history (수치 미기재)",
+      "src": "https://aism.edu.my/"
+    },
+    "year_start": {
+      "v": "1월 (Southern Hemisphere, January to December, 4 terms; 2026 Term 1: Wed 21 Jan 2026)",
+      "src": "https://aism.edu.my/admissions-overview"
+    },
+    "age_cutoff": {
+      "v": "For the 2026 school year, AISM accepts students born between 2008 and 2022 (상세는 Year Group Placement PDF)",
+      "src": "https://aism.edu.my/admissions-overview"
+    },
+    "admission_tests": {
+      "v": [
+        "Nursery·Preparation: 평가 없음, Readiness Checklist + 인터뷰",
+        "Foundation~Year 1: short literacy test",
+        "Year 2 이상: online English and Mathematics test(교내 또는 본국 감독하 응시)",
+        "Head of School 인터뷰(부모 동반, 해외는 온라인)"
+      ],
+      "src": "https://aism.edu.my/admissions-overview/application-process"
+    },
+    "admission_steps": {
+      "v": [
+        "Application Checklist 확인 후 온라인 지원+지원비",
+        "Application Review(평가·인터뷰)",
+        "입학 결정 및 등록(Admission Fee 납부)"
+      ],
+      "src": "https://aism.edu.my/admissions-overview/application-process"
+    },
+    "application_fee": {
+      "v": "RM1,300 (non-refundable)",
+      "src": "https://aism.edu.my/admissions-overview/application-process"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "NESA (NSW Education Standards Authority) registered and accredited",
+        "CIS (since 2013)",
+        "AISA (member)",
+        "Certified Visible Learning School"
+      ],
+      "src": "https://aism.edu.my/about-us/accreditation-awards/"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "Guardian Visa 신청 시 월 소득 증빙 필요, 셀랑고르주 기준 부모/보호자 계좌 최소 잔고 RM10,000 (이민국 재량)",
+      "src": "https://aism.edu.my/admissions-overview"
+    },
+    "notes": "말레이시아 최장수 호주계 국제학교로 'over 25 years' 표기(설립연도 숫자 미기재 → null). Admission Fee Nursery·Prep RM10,000 / Foundation~Year 12 RM20,000. 연중 입학.",
+    "k": {
+      "name_ko": "말레이시아 호주국제학교",
+      "short": "AISM",
+      "city": "셀랑고르",
+      "area": "스리 켐방안",
+      "grades": "Nursery~Year 12 (3세 이상)",
+      "year_start": "1월",
+      "founded": null,
+      "system": "호주식",
+      "tests": [
+        "Nursery·Preparation: 평가 없음 (준비 체크리스트와 인터뷰)",
+        "Foundation~Year 1: 짧은 읽기·쓰기 테스트",
+        "Year 2 이상: 온라인 영어·수학 시험 (교내 또는 본국 감독하)",
+        "교장 인터뷰 (부모 동반)"
+      ],
+      "steps": [
+        "입학 체크리스트 확인 후 온라인 지원 및 지원비 납부",
+        "지원서 검토",
+        "평가·인터뷰",
+        "입학 결정 및 등록 (입학비 납부)"
+      ],
+      "fee": "RM 1,300 (환불 불가)",
+      "eal": null,
+      "knote": "보호자 비자(Guardian Visa) 신청 시 월 소득 증빙이 필요하고, 셀랑고르 기준 부모 계좌에 최소 RM10,000 잔고가 필요해요 (이민국 재량).",
+      "cutoff": "2026학년도는 2008~2022년 출생 학생을 받아요. 자세한 기준은 학년 배치 PDF에 있어요.",
+      "students": null,
+      "nationalities": null,
+      "results": "2024년 Year 12 HSC 결과가 학교 역대 최고였어요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "설립 연도 원문 없음 (25년 이상 운영 표기)"
+      ]
+    }
+  },
+  {
+    "q": "Tenby International School Setia Eco Park",
+    "status": "ok",
+    "name_en": "Tenby International School Setia Eco Park (Tenby Schools Setia Eco Park)",
+    "name_ko": "텐비 국제학교 세티아 에코 파크",
+    "short": "Tenby SEP",
+    "country": "말레이시아",
+    "city": "셀랑고르 샤알람",
+    "area": "Setia Alam (Setia Eco Park)",
+    "website": "https://www.tenby.edu.my/setia-eco-park",
+    "founded": {
+      "v": 2008,
+      "src": "https://www.tenby.edu.my/setia-eco-park/faqs"
+    },
+    "grades": {
+      "v": "Early Years – Year 13 (ages 3-18; international + national curriculum)",
+      "src": "https://www.tenby.edu.my/setia-eco-park/faqs"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.tenby.edu.my/setia-eco-park/learning-journey/international-curriculum/secondary-international-curriculum"
+    },
+    "programmes": {
+      "v": [
+        "English National Curriculum (KS3)",
+        "IGCSE",
+        "Cambridge International AS & A Level",
+        "Malaysian National Curriculum (Sekolah Sri Tenby, 별도 스트림)"
+      ],
+      "src": [
+        "https://www.tenby.edu.my/setia-eco-park/learning-journey/international-curriculum/secondary-international-curriculum",
+        "https://www.tenby.edu.my/setia-eco-park/learning-journey/sixth-form"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": [
+        "IGCSE Mathematics",
+        "IGCSE English Literature",
+        "IGCSE English Language",
+        "IGCSE Science (Biology/Chemistry/Physics 중 최소 1)",
+        "A Level Fine Art",
+        "A Level Biology",
+        "A Level Chemistry",
+        "A Level Computer Science",
+        "A Level Graphic Communication & 3D Design",
+        "A Level Economics",
+        "A Level English Literature",
+        "A Level Further Mathematics",
+        "A Level Geography",
+        "A Level History",
+        "A Level Mathematics",
+        "A Level Physics",
+        "A Level Psychology",
+        "International Project Qualification"
+      ],
+      "src": "https://www.tenby.edu.my/setia-eco-park/learning-journey/sixth-form"
+    },
+    "results": {
+      "v": "A Levels 2025-2026: 54% of all grades A*–A, 72% A*–B; average grade A for four consecutive years",
+      "src": "https://www.tenby.edu.my/setia-eco-park/learning-journey/sixth-form"
+    },
+    "year_start": {
+      "v": "9월 (new terms start in January, April and September; 연중 입학)",
+      "src": "https://www.tenby.edu.my/setia-eco-park/admissions/how-to-apply"
+    },
+    "age_cutoff": {
+      "v": "Our academic year cut-off date is 31st August every year. Students entering Early Years must have turned 3 by the 1st of September",
+      "src": "https://www.tenby.edu.my/setia-eco-park/admissions/how-to-apply"
+    },
+    "admission_tests": {
+      "v": [
+        "standard assessment of cognitive abilities",
+        "assessment and/or interview (나이·서류에 따라)"
+      ],
+      "src": "https://www.tenby.edu.my/setia-eco-park/admissions/how-to-apply"
+    },
+    "admission_steps": {
+      "v": [
+        "Enquiry",
+        "Book a visit",
+        "Submit application",
+        "Application review(평가·인터뷰)",
+        "Offer (Successful / Not Ready Yet / Conditional)",
+        "Registration fee·deposit 납부로 자리 확정",
+        "전체 2~3주 소요"
+      ],
+      "src": "https://www.tenby.edu.my/setia-eco-park/admissions/how-to-apply"
+    },
+    "application_fee": {
+      "v": "Tenby International School RM2,000 per child, non-refundable (2026/2027 학비표). ※ How to apply FAQ에는 RM1,600으로 기재되어 불일치",
+      "src": "https://www.tenby.edu.my/setia-eco-park/admissions/tuition-fees"
+    },
+    "eal": {
+      "v": "The Learning Centre (TLC)에서 EAL class 제공(학생 기초 수준별)",
+      "src": "https://www.tenby.edu.my/setia-eco-park/faqs"
+    },
+    "language_policy": {
+      "v": "International: English·Malay 필수, French 또는 Mandarin 선택",
+      "src": "https://www.tenby.edu.my/setia-eco-park/faqs"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "students joining us from over 30 countries",
+      "src": "https://www.tenby.edu.my/setia-eco-park/admissions/how-to-apply"
+    },
+    "accreditation": {
+      "v": [
+        "FOBISIA (member)",
+        "Ministry of Education Malaysia (KPM) accredited (national curriculum)"
+      ],
+      "src": "https://www.tenby.edu.my/setia-eco-park/faqs"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "International Schools Partnership(ISP) 계열. Tenby Schools 그룹은 1960년 시작, SEP 캠퍼스는 2008년. 국제(Tenby International School)·국가(Sekolah Sri Tenby) 이중 스트림. 지원비 페이지 간 불일치(RM2,000 vs RM1,600).",
+    "k": {
+      "name_ko": "텐비 국제학교 세티아 에코 파크",
+      "short": "Tenby SEP",
+      "city": "샤알람",
+      "area": "세티아 에코 파크",
+      "grades": "Early Years~Year 13 (3~18세)",
+      "year_start": null,
+      "founded": 2008,
+      "system": "영국식",
+      "tests": [
+        "인지능력 표준 평가",
+        "평가 및/또는 면접 (나이와 서류에 따라)"
+      ],
+      "steps": [
+        "문의",
+        "방문 예약",
+        "지원서 제출",
+        "지원 검토 (평가·면접)",
+        "입학 제안 (합격, 준비 덜 됨, 조건부)",
+        "등록비·보증금 납부로 자리 확정 (전체 2~3주)"
+      ],
+      "fee": "RM 2,000 (환불 불가, 2026/27 학비표)",
+      "eal": "The Learning Centre(TLC)에서 EAL 수업을 제공해요 (학생 기초 수준별).",
+      "knote": null,
+      "cutoff": "학년 기준일은 매년 8월 31일이에요. Early Years 입학생은 9월 1일까지 만 3세가 되어야 해요.",
+      "students": null,
+      "nationalities": "30개국 이상",
+      "results": "2025-26 A Level A*~A 54%, A*~B 72%예요. 4년 연속 평균 A등급이에요.",
+      "langp": "영어와 말레이어는 필수이고, 프랑스어 또는 중국어를 선택할 수 있어요.",
+      "dp": [],
+      "ap": [],
+      "uk": [
+        "IGCSE Mathematics",
+        "IGCSE English Literature",
+        "IGCSE English Language",
+        "IGCSE Science",
+        "A Level Fine Art",
+        "A Level Biology",
+        "A Level Chemistry",
+        "A Level Computer Science",
+        "A Level Graphic Communication & 3D Design",
+        "A Level Economics",
+        "A Level English Literature",
+        "A Level Further Mathematics",
+        "A Level Geography",
+        "A Level History",
+        "A Level Mathematics",
+        "A Level Physics",
+        "A Level Psychology",
+        "International Project Qualification"
+      ],
+      "flags": [
+        "지원비가 RM2,000과 RM1,600으로 표기가 달라요",
+        "학기 시작 월 원문이 불명확해 null 처리"
+      ]
+    }
+  }
+]

@@ -1,0 +1,2941 @@
+[
+  {
+    "q": "NLCS Jeju|제주",
+    "status": "ok",
+    "name_en": "North London Collegiate School Jeju",
+    "name_ko": "노스런던컬리지잇스쿨 제주",
+    "short": "NLCS 제주",
+    "country": "한국",
+    "city": "제주 서귀포시",
+    "area": "대정읍 제주영어교육도시",
+    "website": "https://www.nlcsjeju.co.kr/",
+    "founded": {
+      "v": 2011,
+      "src": "https://www.nlcsjeju.co.kr/our-school/about"
+    },
+    "grades": {
+      "v": "Reception–Year 13 (ages 4 to 18)",
+      "src": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/02/MD002-English-Admissions-Policy_January-2026.pdf"
+    },
+    "system": {
+      "v": "British + IB",
+      "src": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf"
+    },
+    "programmes": {
+      "v": [
+        "IGCSE (Year 10–11)",
+        "IB DP (Year 12–13)",
+        "Korean High School Diploma",
+        "NLCS Jeju High School Diploma"
+      ],
+      "src": [
+        "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf",
+        "https://www.ibo.org/school/007092"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "English Language & Literature HL/SL",
+        "English Literature HL/SL",
+        "English Literature and Performance SL",
+        "Korean Language & Literature HL/SL",
+        "Korean Literature HL/SL",
+        "Chinese Language & Literature HL/SL",
+        "English B HL/SL",
+        "Korean B HL/SL",
+        "French B HL/SL",
+        "French ab initio SL",
+        "Spanish B HL/SL",
+        "Spanish ab initio SL",
+        "Mandarin B HL/SL",
+        "Mandarin ab initio SL",
+        "Latin HL/SL",
+        "Economics HL/SL",
+        "Geography HL/SL",
+        "History HL/SL",
+        "Global Politics HL/SL",
+        "Philosophy HL/SL",
+        "Psychology HL/SL",
+        "Environmental Systems and Societies HL/SL",
+        "Biology HL/SL",
+        "Chemistry HL/SL",
+        "Physics HL/SL",
+        "Computer Science HL/SL",
+        "Design & Technology",
+        "Sports, Exercise and Health Science HL/SL",
+        "Mathematics: Analysis and Approaches HL/SL",
+        "Mathematics: Applications and Interpretation HL/SL",
+        "Visual Arts HL/SL",
+        "Music HL/SL",
+        "Theatre HL/SL",
+        "Dance HL/SL"
+      ],
+      "src": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf"
+    },
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "2026 IB 평균 37.1점, 만점자 5명, IB 과목 7점 34%·6~7점 76%; IGCSE 2026 A*/9 45.0%, A*-A/9-7 75.2% (School Profile 2026-27)",
+      "src": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf"
+    },
+    "year_start": {
+      "v": "8월 (Applications are open for August 2027 entry)",
+      "src": "https://www.nlcsjeju.co.kr/admissions/apply"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "English and Mathematics written tests (Y1–2)",
+        "Class observation",
+        "CAT4 or MAP Growth (Y3~)",
+        "PTE English Test",
+        "Online 1:1 English interview"
+      ],
+      "src": "https://www.nlcsjeju.co.kr/admissions/assessment"
+    },
+    "admission_steps": {
+      "v": [
+        "지원서 제출 및 전형료 납부",
+        "학년별 평가 및 서류 검토",
+        "교장·NLCS International 심사 후 합격 통보 및 수락",
+        "2026-27 중도입학: Reception–Year 9 수시, Year 10–13 불가 / 2027-28: Reception–Year 12 수시, Year 11·13 입학 불가"
+      ],
+      "src": "https://www.nlcsjeju.co.kr/admissions/admissions-overview"
+    },
+    "application_fee": {
+      "v": "₩400,000",
+      "src": "https://www.nlcsjeju.co.kr/admissions/apply"
+    },
+    "eal": null,
+    "language_policy": {
+      "v": "언어 수업 외 모든 수업 영어, 학교·기숙사에서 항상 영어 사용 요구",
+      "src": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/02/MD002-English-Admissions-Policy_January-2026.pdf"
+    },
+    "students": {
+      "v": "Y10–Y13 학생 457명 (School Profile 2026-27)",
+      "src": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf"
+    },
+    "nationalities": {
+      "v": "Y10–13 기준 한국 88.18%, 중국 6.78%, 기타 5.03% (2026-27)",
+      "src": "https://www.nlcsjeju.co.kr/wp-content/uploads/2026/09/26.09.10-NLCS_Jeju_School_Profile_2026-2027_260910-1.pdf"
+    },
+    "accreditation": null,
+    "boarding": {
+      "v": true,
+      "src": "https://www.nlcsjeju.co.kr/our-school/about"
+    },
+    "korean_note": {
+      "v": "제주 국제학교(제주특별법 근거): 내국인 입학자격 제한 없음(해외 거주 요건 없음), 내국인 입학 비율 제한 없음(교육부 외국교육기관·외국인학교 종합안내 제도비교표). 학교: 외국 학생도 한국 학생과 같은 방식으로 지원",
+      "src": "https://isi.go.kr/EgovPageLink.do?link=isi%2Fkr%2FserviceIntro%2Fservice04&menuId=A004"
+    },
+    "notes": "EAL·연령 기준·인증기관은 이번 조사에서 공식 페이지 확인 못 함",
+    "k": {
+      "name_ko": "노스런던컬리지잇스쿨 제주",
+      "short": "NLCS 제주",
+      "city": "제주",
+      "area": "대정읍 제주영어교육도시",
+      "grades": "Reception~Year 13 (4~18세)",
+      "year_start": "8월",
+      "founded": 2011,
+      "system": "복합",
+      "tests": [
+        "영어·수학 필기 (Y1~2)",
+        "수업 관찰",
+        "CAT4 또는 MAP Growth (Y3~)",
+        "PTE English",
+        "온라인 1:1 영어 면접"
+      ],
+      "steps": [
+        "지원서 제출 및 전형료 납부",
+        "학년별 평가 및 서류 검토",
+        "심사 후 합격 통보 및 수락"
+      ],
+      "fee": "₩400,000",
+      "eal": null,
+      "knote": "제주 국제학교라 내국인 입학 자격 제한과 내국인 비율 제한이 없어요.",
+      "cutoff": null,
+      "students": "457명 (Y10~Y13, 2026-27)",
+      "nationalities": "Y10~13 기준 한국 88.18%, 중국 6.78%, 기타 5.03% (2026-27)",
+      "results": "2026 IB 평균 37.1점이고, IGCSE A*~A 75.2%예요.",
+      "langp": "언어 수업 외 모든 수업이 영어이고, 학교와 기숙사에서도 영어 사용이 요구돼요.",
+      "dp": [
+        "English Language & Literature HL/SL",
+        "English Literature HL/SL",
+        "English Literature and Performance SL",
+        "Korean Language & Literature HL/SL",
+        "Korean Literature HL/SL",
+        "Chinese Language & Literature HL/SL",
+        "English B HL/SL",
+        "Korean B HL/SL",
+        "French B HL/SL",
+        "French ab initio SL",
+        "Spanish B HL/SL",
+        "Spanish ab initio SL",
+        "Mandarin B HL/SL",
+        "Mandarin ab initio SL",
+        "Latin HL/SL",
+        "Economics HL/SL",
+        "Geography HL/SL",
+        "History HL/SL",
+        "Global Politics HL/SL",
+        "Philosophy HL/SL",
+        "Psychology HL/SL",
+        "Environmental Systems and Societies HL/SL",
+        "Biology HL/SL",
+        "Chemistry HL/SL",
+        "Physics HL/SL",
+        "Computer Science HL/SL",
+        "Design & Technology",
+        "Sports, Exercise and Health Science HL/SL",
+        "Mathematics: Analysis and Approaches HL/SL",
+        "Mathematics: Applications and Interpretation HL/SL",
+        "Visual Arts HL/SL",
+        "Music HL/SL",
+        "Theatre HL/SL",
+        "Dance HL/SL"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "EAL, 연령 기준, 인증기관 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Branksome Hall Asia|제주",
+    "status": "ok",
+    "name_en": "Branksome Hall Asia",
+    "name_ko": "브랭섬홀 아시아",
+    "short": "BHA",
+    "country": "한국",
+    "city": "제주 서귀포시",
+    "area": "제주영어교육도시",
+    "website": "https://www.branksome.asia/",
+    "founded": {
+      "v": 2012,
+      "src": "https://www.branksome.asia/who-we-are"
+    },
+    "grades": {
+      "v": "JK Prep–Grade 12",
+      "src": "https://www.branksome.asia/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.branksome.asia/who-we-are"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.branksome.asia/who-we-are",
+        "https://www.ibo.org/en/school/049159"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "IB Diploma Pass Rate 100% (홈페이지 BHA at a Glance, 연도 미표기)",
+      "src": "https://www.branksome.asia/"
+    },
+    "year_start": {
+      "v": "8월 (Entry Date: August 2027)",
+      "src": "http://www.branksome.asia/admissions/admissions-process"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "G2 이상: conversational English, English reading, writing, Math, mother tongue 평가",
+        "G6 이상: 개별 인터뷰",
+        "부모 인터뷰",
+        "Duolingo English 점수(2026-27 지원자·해외 지원자)"
+      ],
+      "src": "https://www.branksome.asia/bhaadmissions/faq"
+    },
+    "admission_steps": {
+      "v": [
+        "Parent Portal 계정 생성",
+        "온라인 지원서 제출",
+        "전형료 납부 및 서류 제출(여권 또는 가족관계증명서, 최근 2년 성적표, 자필 Student Profile, 영어·수학 교사 추천서, Parent Statement)",
+        "제주 캠퍼스 평가",
+        "결과 통보",
+        "등록"
+      ],
+      "src": "http://www.branksome.asia/admissions/admissions-process"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": {
+      "v": "true: 2026-27 기준 여학생 6–12학년, 남학생 6–10학년 기숙 가능",
+      "src": "https://www.branksome.asia/admissions/boarding-international-students"
+    },
+    "korean_note": {
+      "v": "제주 국제학교(제주특별법 근거): 내국인 입학자격 제한 없음(해외 거주 요건 없음), 내국인 입학 비율 제한 없음(교육부 외국교육기관·외국인학교 종합안내 제도비교표)",
+      "src": "https://isi.go.kr/EgovPageLink.do?link=isi%2Fkr%2FserviceIntro%2Fservice04&menuId=A004"
+    },
+    "notes": "설립 당시 여학교였으나 현재 기숙은 남녀 모두 가능(학교 안내). DP 과목 목록·EAL·전형료 금액·인증기관은 공식 페이지에서 확인 못 함",
+    "k": {
+      "name_ko": "브랭섬홀 아시아",
+      "short": "BHA",
+      "city": "제주",
+      "area": "제주영어교육도시",
+      "grades": "JK Prep~Grade 12",
+      "year_start": "8월",
+      "founded": 2012,
+      "system": "IB",
+      "tests": [
+        "영어 회화·읽기·쓰기, 수학, 모국어 평가 (G2 이상)",
+        "개별 인터뷰 (G6 이상)",
+        "부모 인터뷰",
+        "Duolingo English 점수 (일부 지원자)"
+      ],
+      "steps": [
+        "Parent Portal 계정 생성",
+        "온라인 지원서 제출",
+        "전형료 납부 및 서류 제출",
+        "제주 캠퍼스 평가",
+        "결과 통보 및 등록"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "제주 국제학교라 내국인 입학 자격 제한과 비율 제한이 없어요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": "IB 디플로마 합격률 100%예요 (연도 미표기).",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "IB 과목 목록과 EAL 원문 없음",
+        "결과 연도 미표기"
+      ]
+    }
+  },
+  {
+    "q": "Korea International School Jeju|제주",
+    "status": "ok",
+    "name_en": "Korea International School Jeju",
+    "name_ko": "한국국제학교 제주",
+    "short": "KIS 제주",
+    "country": "한국",
+    "city": "제주 서귀포시",
+    "area": "대정읍 제주영어교육도시",
+    "website": "https://kis.ac/",
+    "founded": {
+      "v": "2010년 설립, 2011년 개교",
+      "src": "https://kis.ac/governance-of-kisj"
+    },
+    "grades": {
+      "v": "Junior Kindergarten–Grade 12",
+      "src": "http://kis.ac/2026-27-admissions-process"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://kis.ac/admissions"
+    },
+    "programmes": {
+      "v": [
+        "US college preparatory",
+        "AP",
+        "AP Capstone (Grades 11–12)"
+      ],
+      "src": [
+        "https://kis.ac/admissions"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": [
+        "AP Seminar",
+        "AP Research",
+        "AP English Language",
+        "AP English Literature",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Statistics",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Environmental Science",
+        "AP Physics 1",
+        "AP Physics C – Mechanics",
+        "AP Physics C – Electricity and Magnetism",
+        "AP Chinese",
+        "AP Spanish",
+        "AP Comparative Government and Politics",
+        "AP Human Geography",
+        "AP World History: Modern",
+        "AP US History",
+        "AP Psychology",
+        "AP Microeconomics",
+        "AP Macroeconomics",
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "AP 2-D Design",
+        "AP 3-D Design",
+        "AP Drawing",
+        "AP Music Theory"
+      ],
+      "src": "https://kis.ac/wp-content/uploads/2025/08/KISJ-High-School-Course-Guide-2025-2026-.pdf"
+    },
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": {
+      "v": "2026-27: 한국 학교 출신은 1~12월생 기준(예 Grade 1: 2019.01~2019.12), 국제학교 출신은 8~7월생 기준(Grade 1: 2019.08~2020.07). 국제학교 기준은 해외 인가학교·국내 외국인학교·교육부 인가 국제학교 재학생만 적용",
+      "src": "http://kis.ac/2026-27-admissions-process"
+    },
+    "admission_tests": {
+      "v": [
+        "on-site admissions assessment",
+        "interview"
+      ],
+      "src": "http://kis.ac/2026-27-admissions-process"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서 제출",
+        "필수 서류 업로드",
+        "서류 확인 후 접수 완료",
+        "전형료 납부(환불 불가)",
+        "교내 입학시험 및 인터뷰",
+        "3~4주 내 문자로 결과 안내",
+        "등록금 납부",
+        "입학 확정"
+      ],
+      "src": "http://kis.ac/2026-27-admissions-process"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "1k+ students (학교 소개, 연도 미표기)",
+      "src": "https://kis.ac/governance-of-kisjeju"
+    },
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": {
+      "v": true,
+      "src": "https://kis.ac/governance-of-kisjeju"
+    },
+    "korean_note": {
+      "v": "제주 국제학교(제주특별법 근거): 내국인 입학자격 제한 없음(해외 거주 요건 없음), 내국인 입학 비율 제한 없음(교육부 외국교육기관·외국인학교 종합안내 제도비교표). 학교: 해외 거주 한국 국적자(이중국적 포함)·외국인은 비대면 입학 전형 가능",
+      "src": "https://isi.go.kr/EgovPageLink.do?link=isi%2Fkr%2FserviceIntro%2Fservice04&menuId=A004"
+    },
+    "notes": "YBM 계열. 고교 홈페이지는 AP 25개라 적고 2025-26 Course Guide에는 28개 목록(위 목록은 Course Guide 기준). 인증기관명은 확인 못 함",
+    "k": {
+      "name_ko": "한국국제학교 제주",
+      "short": "KIS 제주",
+      "city": "제주",
+      "area": "대정읍 제주영어교육도시",
+      "grades": "Junior Kindergarten~Grade 12",
+      "year_start": null,
+      "founded": null,
+      "system": "미국식",
+      "tests": [
+        "교내 입학 시험",
+        "인터뷰"
+      ],
+      "steps": [
+        "온라인 지원서 제출",
+        "필수 서류 업로드",
+        "전형료 납부 (환불 불가)",
+        "교내 입학시험 및 인터뷰",
+        "3~4주 내 결과 문자 안내",
+        "등록금 납부 및 입학 확정"
+      ],
+      "fee": "환불 불가 전형료 (금액 원문 없음)",
+      "eal": null,
+      "knote": "제주 국제학교라 내국인 입학 자격 제한이 없어요. 해외 거주 한국 국적자도 비대면으로 지원할 수 있어요.",
+      "cutoff": "2026-27 기준 한국 학교 출신은 1~12월생, 국제학교 출신은 8~7월생 기준이에요.",
+      "students": "1,000명 이상 (연도 미표기)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [
+        "AP Seminar",
+        "AP Research",
+        "AP English Language",
+        "AP English Literature",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Statistics",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Environmental Science",
+        "AP Physics 1",
+        "AP Physics C – Mechanics",
+        "AP Physics C – Electricity and Magnetism",
+        "AP Chinese",
+        "AP Spanish",
+        "AP Comparative Government and Politics",
+        "AP Human Geography",
+        "AP World History: Modern",
+        "AP US History",
+        "AP Psychology",
+        "AP Microeconomics",
+        "AP Macroeconomics",
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "AP 2-D Design",
+        "AP 3-D Design",
+        "AP Drawing",
+        "AP Music Theory"
+      ],
+      "uk": [],
+      "flags": [
+        "개교 연도가 2010년 설립·2011년 개교로 나뉘어 null 처리",
+        "AP 과목 수가 홈페이지 25개, Course Guide 28개로 달라요"
+      ]
+    }
+  },
+  {
+    "q": "St. Johnsbury Academy Jeju|제주",
+    "status": "ok",
+    "name_en": "St. Johnsbury Academy Jeju",
+    "name_ko": "세인트존스베리아카데미 제주",
+    "short": "SJA 제주",
+    "country": "한국",
+    "city": "제주 서귀포시",
+    "area": "제주영어교육도시",
+    "website": "https://www.sjajeju.kr/",
+    "founded": {
+      "v": "2017 (2017년 개교)",
+      "src": "https://www.sjajeju.kr/academics/teaching-and-learning/director-of-curriculum-teaching-and-learning-message"
+    },
+    "grades": {
+      "v": "PreK–12 (PK3–Grade 12)",
+      "src": "https://www.sjajeju.kr/admissions/apply-now"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://www.sjajeju.kr/admissions/info-sessions"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "AP Capstone (AP Seminar, AP Research)",
+        "US High School Diploma"
+      ],
+      "src": [
+        "https://www.sjajeju.kr/academics/high-school/program-of-studies"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": [
+        "AP 2-D Art and Design",
+        "AP 3-D Art and Design",
+        "AP Drawing",
+        "AP Music Theory",
+        "AP English Language and Composition",
+        "AP English Literature and Composition",
+        "AP Comparative Government and Politics",
+        "AP Human Geography",
+        "AP Microeconomics",
+        "AP Macroeconomics",
+        "AP Psychology",
+        "AP United States History",
+        "AP World History: Modern",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "AP Precalculus",
+        "AP Statistics",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Environmental Science",
+        "AP Physics 1",
+        "AP Physics 2",
+        "AP Physics C: Electricity and Magnetism",
+        "AP Physics C: Mechanics",
+        "AP Chinese Language and Culture",
+        "AP Spanish Language and Culture",
+        "AP Research",
+        "AP Seminar"
+      ],
+      "src": "https://www.sjajeju.kr/academics/high-school/program-of-studies"
+    },
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "2024-25 AP 응시생의 96%가 3점 이상, 전체 시험 중 3점 이상 비율 94%",
+      "src": "https://www.sjajeju.kr/academics/high-school/program-of-studies"
+    },
+    "year_start": {
+      "v": "8월 (August 2027-2028 Entry)",
+      "src": "https://www.sjajeju.kr/admissions/apply-now"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "MAP Testing (Grades 3–11)",
+        "Interviews (All Grades)"
+      ],
+      "src": "https://www.sjajeju.kr/admissions/checklist"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서·사진",
+        "가족관계증명서 또는 여권",
+        "Parent Questionnaire",
+        "전형료",
+        "성적 공개 동의서 및 최근·직전 2년 성적표(G2–11)",
+        "교사 추천서(G2–6), 수학·영어·개인 추천서(G7–11)",
+        "MAP 시험(G3–11)",
+        "인터뷰",
+        "2027-28 정시 마감 2026-12-01, 이후 수시"
+      ],
+      "src": "https://www.sjajeju.kr/admissions/checklist"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "NEASC",
+        "Korean Ministry of Education"
+      ],
+      "src": "https://www.sjajeju.kr/about-st-johnsbury-academy-jeju/head-of-school-message"
+    },
+    "boarding": {
+      "v": "true: 기숙 Grade 6–12, 연 기숙사비 KRW 16,922,000(급식비 별도)",
+      "src": "https://www.sjajeju.kr/admissions/tuition-fees"
+    },
+    "korean_note": {
+      "v": "제주 국제학교(제주특별법 근거): 내국인 입학자격 제한 없음(해외 거주 요건 없음), 내국인 입학 비율 제한 없음(교육부 외국교육기관·외국인학교 종합안내 제도비교표)",
+      "src": "https://isi.go.kr/EgovPageLink.do?link=isi%2Fkr%2FserviceIntro%2Fservice04&menuId=A004"
+    },
+    "notes": "개교일은 2017년 10월(공식 공지: 9월 22일 교육청 최종 인가, 10월 23일 개교 예정). 홈 스쿨은 미국 버몬트 St. Johnsbury Academy",
+    "k": {
+      "name_ko": "세인트존스베리아카데미 제주",
+      "short": "SJA 제주",
+      "city": "제주",
+      "area": "제주영어교육도시",
+      "grades": "PreK~Grade 12",
+      "year_start": "8월",
+      "founded": 2017,
+      "system": "미국식",
+      "tests": [
+        "MAP 시험 (3~11학년)",
+        "인터뷰 (전 학년)"
+      ],
+      "steps": [
+        "온라인 지원서와 사진 제출",
+        "가족관계증명서 또는 여권 제출",
+        "Parent Questionnaire 작성",
+        "성적 공개 동의서와 성적표 제출",
+        "교사 추천서 제출",
+        "MAP 시험",
+        "인터뷰"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "제주 국제학교라 내국인 입학 자격 제한과 비율 제한이 없어요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": "2024-25 AP 응시생의 96%가 3점 이상을 받았어요.",
+      "langp": null,
+      "dp": [],
+      "ap": [
+        "AP 2-D Art and Design",
+        "AP 3-D Art and Design",
+        "AP Drawing",
+        "AP Music Theory",
+        "AP English Language and Composition",
+        "AP English Literature and Composition",
+        "AP Comparative Government and Politics",
+        "AP Human Geography",
+        "AP Microeconomics",
+        "AP Macroeconomics",
+        "AP Psychology",
+        "AP United States History",
+        "AP World History: Modern",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Computer Science A",
+        "AP Computer Science Principles",
+        "AP Precalculus",
+        "AP Statistics",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Environmental Science",
+        "AP Physics 1",
+        "AP Physics 2",
+        "AP Physics C: Electricity and Magnetism",
+        "AP Physics C: Mechanics",
+        "AP Chinese Language and Culture",
+        "AP Spanish Language and Culture",
+        "AP Research",
+        "AP Seminar"
+      ],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Chadwick International|인천 송도",
+    "status": "ok",
+    "name_en": "Chadwick International",
+    "name_ko": "채드윅 송도국제학교",
+    "short": "채드윅",
+    "country": "한국",
+    "city": "인천",
+    "area": "연수구 송도국제도시",
+    "website": "https://www.chadwickinternational.org/",
+    "founded": null,
+    "grades": {
+      "v": "Pre-K–Grade 12",
+      "src": "https://www.chadwickinternational.org/admission/apply-2027-28"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.chadwickinternational.org/about"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP (Pre-K–G5)",
+        "IB MYP (G6–10)",
+        "IB DP (G11–12)",
+        "IB CP (2025-26까지 개설)",
+        "Chadwick International Diploma"
+      ],
+      "src": [
+        "https://www.chadwickinternational.org/admission/faq",
+        "https://www.chadwickinternational.org/upper-school/upper-school-curriculum",
+        "https://www.ibo.org/en/school/007066"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (northern hemisphere calendar)",
+      "src": "https://www.chadwickinternational.org/admission/apply-2027-28"
+    },
+    "age_cutoff": {
+      "v": "2027-28: Sept.1–Aug.31 출생 기준 (예: Kindergarten Sept.1, 2021–Aug.31, 2022)",
+      "src": "https://www.chadwickinternational.org/admission/apply-2027-28"
+    },
+    "admission_tests": {
+      "v": [
+        "assessment test",
+        "English proficiency"
+      ],
+      "src": "https://www.chadwickinternational.org/admission/apply-2027-28"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원(2027-28: 2026-11-02 ~ 2027-01-19 12:00 KST)",
+        "학업 기록·교사 추천서 제출",
+        "평가 시험",
+        "심사; 한국 거주 외국인 가정 우선",
+        "한국 이주 중인 외국 여권 소지자는 빈자리 있을 때 수시"
+      ],
+      "src": "https://www.chadwickinternational.org/admission"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "1468 Students Enrolled (홈페이지 Quick Facts, 2026-12 확인)",
+      "src": "https://www.chadwickinternational.org/"
+    },
+    "nationalities": {
+      "v": "66 Global Nationalities (홈페이지 Quick Facts)",
+      "src": "https://www.chadwickinternational.org/"
+    },
+    "accreditation": {
+      "v": [
+        "WASC",
+        "IB World School",
+        "AEE",
+        "WAoS AFEC"
+      ],
+      "src": "https://www.chadwickinternational.org/about"
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://www.ibo.org/en/school/007066"
+    },
+    "korean_note": {
+      "v": "외국교육기관(경제자유구역 및 제주국제자유도시의 외국교육기관 설립·운영에 관한 특별법) 해당: 내국인 입학자격 제한 없음(해외 거주 요건 없음), 초·중등 내국인 비율 총 정원의 30%(시·도교육규칙으로 50%까지 확대 가능). 학교: 한국 여권·한국 거주 외국 여권 모두 같은 기간 지원, 한국 거주 외국인 가정 우선 고려",
+      "src": "https://isi.go.kr/EgovPageLink.do?link=isi%2Fkr%2FserviceIntro%2Fservice04&menuId=A004"
+    },
+    "notes": "설립(개교) 연도는 공식 페이지에서 직접 확인 못 함(IBO 기준 IB School since 2013-05-29, 자매교 Chadwick School 1935년 설립). DP 과목은 IBO 페이지에 일부 등록 과목만 표시돼 미기재. 기숙 없음(IBO: DAY)",
+    "k": {
+      "name_ko": "채드윅 송도국제학교",
+      "short": "채드윅",
+      "city": "인천",
+      "area": "연수구 송도국제도시",
+      "grades": "Pre-K~Grade 12",
+      "year_start": "8월",
+      "founded": null,
+      "system": "IB",
+      "tests": [
+        "평가 시험",
+        "영어 능력 평가"
+      ],
+      "steps": [
+        "온라인 지원 (2027-28: 2026.11.02~2027.01.19)",
+        "학업 기록과 교사 추천서 제출",
+        "평가 시험",
+        "심사 (한국 거주 외국인 가정 우선)"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "외국교육기관이라 내국인 입학 자격 제한이 없어요. 초·중등 내국인 비율은 정원의 30% 이내예요.",
+      "cutoff": "2027-28 기준 9월 1일~8월 31일 출생 기준이에요.",
+      "students": "1,468명 (홈페이지 기준)",
+      "nationalities": "66개국 (홈페이지 기준)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "설립 연도 공식 확인 안 됨",
+        "DP 과목 목록 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Cheongna Dalton School|인천 청라",
+    "status": "ok",
+    "name_en": "Cheongna Dalton School",
+    "name_ko": "청라달튼외국인학교",
+    "short": "달튼, CDS",
+    "country": "한국",
+    "city": "인천",
+    "area": "서구 청라국제도시",
+    "website": "https://www.daltonschool.kr/",
+    "founded": {
+      "v": "2011 (2011년 9월 1일 개교)",
+      "src": "https://www.daltonschool.kr/admission/greeting.php"
+    },
+    "grades": {
+      "v": "K–12",
+      "src": "https://www.daltonschool.kr/admission/greeting.php"
+    },
+    "system": {
+      "v": "American (U.S. college-preparatory, Dalton Plan)",
+      "src": "https://daltonschool.kr/academics/img/profile/2027/2026-2027_School_Profile.pdf"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "US High School Diploma",
+        "한국 학력 인정"
+      ],
+      "src": [
+        "https://daltonschool.kr/academics/img/profile/2027/2026-2027_School_Profile.pdf"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": [
+        "AP English Language",
+        "AP English Literature",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Statistics",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Physics",
+        "AP Computer Science A",
+        "AP Psychology",
+        "AP Macroeconomics",
+        "AP Microeconomics",
+        "AP U.S. History",
+        "AP Human Geography",
+        "AP World History: Modern",
+        "AP Comparative Government",
+        "AP Chinese",
+        "AP Spanish",
+        "AP Music Theory",
+        "AP Studio Art"
+      ],
+      "src": "https://daltonschool.kr/academics/img/profile/2027/2026-2027_School_Profile.pdf"
+    },
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": {
+      "v": [
+        "연 2회 모집(수시 없음)",
+        "입학요강 확인 후 지원",
+        "비인가 학교 학력은 인정 안 됨"
+      ],
+      "src": "https://www.daltonschool.kr/admission/faqs.php"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": {
+      "v": "외국어·국어 수업 외 영어로 수업",
+      "src": "https://daltonschool.kr/academics/img/profile/2027/2026-2027_School_Profile.pdf"
+    },
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "WASC",
+        "한국 정부 학력 인정"
+      ],
+      "src": "https://www.daltonschool.kr/admission/greeting.php"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "외국인학교. 지원 자격(하나 이상): (1) 부모 중 1명 이상 외국인(한국 국적 보유 이중국적자는 내국인) (2) 해외 체류 3년 이상(1,095일, 비연속 가능) (3) 해외 학교에서 3년에 해당하는 학제 수료·졸업(비연속 가능). (2)(3)은 입학 직전까지 충족해도 지원 가능. 법령상 해외거주 요건 내국인은 정원의 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "https://daltonschool.kr/admission/data/2027-28_Q1_Admissions_Guidelines_kor.pdf"
+    },
+    "notes": "국내 비영리재단(봉덕학원) 설립 첫 외국인학교. 프로필에는 AP 19개라고 적혀 있고 과목명은 묶음 표기(Economics Macro & Micro, Physics)라 위 목록은 이를 풀어 적음. 학생 수·전형료·평가 종류는 확인 못 함",
+    "k": {
+      "name_ko": "청라달튼외국인학교",
+      "short": "달튼",
+      "city": "인천",
+      "area": "서구 청라국제도시",
+      "grades": "K~12",
+      "year_start": null,
+      "founded": 2011,
+      "system": "미국식",
+      "tests": [],
+      "steps": [
+        "연 2회 모집 (수시 없음)",
+        "입학요강 확인 후 지원"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "부모 중 한 명 이상이 외국인이거나, 해외 3년 이상 체류 또는 해외 학교 3년 과정 이수 등의 조건을 갖춰야 해요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "외국어와 국어 수업 외에는 영어로 수업해요.",
+      "dp": [],
+      "ap": [
+        "AP English Language",
+        "AP English Literature",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Statistics",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Physics",
+        "AP Computer Science A",
+        "AP Psychology",
+        "AP Macroeconomics",
+        "AP Microeconomics",
+        "AP U.S. History",
+        "AP Human Geography",
+        "AP World History: Modern",
+        "AP Comparative Government",
+        "AP Chinese",
+        "AP Spanish",
+        "AP Music Theory",
+        "AP Studio Art"
+      ],
+      "uk": [],
+      "flags": [
+        "프로필은 AP 19개라고 하지만 목록은 묶음을 풀어 20개로 적혀 있어요"
+      ]
+    }
+  },
+  {
+    "q": "Calvin Manitoba International School|칼빈매니토바국제학교",
+    "status": "ok",
+    "name_en": "Calvin Manitoba International School",
+    "name_ko": "칼빈매니토바국제학교",
+    "short": "칼빈매니토바",
+    "country": "한국",
+    "city": "인천",
+    "area": "연수구 송도국제도시",
+    "website": "https://www.calvinschool.kr/",
+    "founded": {
+      "v": "2023 (2023년 9월 1일 개교)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=120&schoolType=ST03"
+    },
+    "grades": {
+      "v": "Kinder–Grade 12",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=120&schoolType=ST03"
+    },
+    "system": {
+      "v": "Canadian (Manitoba provincial curriculum)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=120&schoolType=ST03"
+    },
+    "programmes": {
+      "v": [
+        "Manitoba Curriculum (K–12)"
+      ],
+      "src": [
+        "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=120&schoolType=ST03"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "9월 (2026-27 입학일 2026.09.01)",
+      "src": "https://calvinschool.kr/application/admissions_guide/100?lang=kr"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "서류 심사",
+        "영어·수학 지필고사(영어는 읽기·쓰기 포함)",
+        "K–G2 모의수업",
+        "학생 면접(K–G2는 학생·학부모 면접)"
+      ],
+      "src": "https://calvinschool.kr/application/admissions_guide/100?lang=kr"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 원서·서류 제출(PDF), 전형료 납부",
+        "교사 추천서 제출",
+        "1차 서류 심사",
+        "2차 영어·수학 평가",
+        "3차 면접",
+        "최종 합격/대기/불합격",
+        "학비 납부 후 등록 (2026-27 정시: 2026.03.02~03.20 접수)"
+      ],
+      "src": "https://calvinschool.kr/application/admissions_guide/100?lang=kr"
+    },
+    "application_fee": {
+      "v": "400,000원 (환불 불가)",
+      "src": "https://calvinschool.kr/application/admissions_guide/100?lang=kr"
+    },
+    "eal": null,
+    "language_policy": {
+      "v": "수업 언어: English, Spanish, Korean (교육부 학교정보)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=120&schoolType=ST03"
+    },
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "외국교육기관(경제자유구역 특별법)으로 내국인 해외 거주 요건 없음, 초·중등 내국인 비율 정원의 30%(시·도교육규칙으로 50%까지). 학교 요강: 모집 학년 K–G11 내국인/외국인 공통, 내국인 전형은 선발 인원이 제한적이라 경쟁률 높음, 한국 국적 포함 복수국적자는 내국인 전형으로만 지원",
+      "src": "https://isi.go.kr/EgovPageLink.do?link=isi%2Fkr%2FserviceIntro%2Fservice04&menuId=A004"
+    },
+    "notes": "캐나다 위니펙 The Greater Winnipeg Society for Christian Education 설립, 인천시교육청 승인. 2027-28 정시 일정은 2027년 1~2월 공지 예정(학교 공지)",
+    "k": {
+      "name_ko": "칼빈매니토바국제학교",
+      "short": "칼빈매니토바",
+      "city": "인천",
+      "area": "연수구 송도국제도시",
+      "grades": "Kindergarten~Grade 12",
+      "year_start": "9월",
+      "founded": 2023,
+      "system": "캐나다식",
+      "tests": [
+        "서류 심사",
+        "영어·수학 지필고사",
+        "K~G2 모의수업",
+        "학생 면접"
+      ],
+      "steps": [
+        "온라인 원서·서류 제출 및 전형료 납부",
+        "교사 추천서 제출",
+        "1차 서류 심사",
+        "2차 영어·수학 평가",
+        "3차 면접",
+        "최종 합격·대기·불합격 통보",
+        "학비 납부 후 등록"
+      ],
+      "fee": "400,000원 (환불 불가)",
+      "eal": null,
+      "knote": "외국교육기관이라 내국인 해외 거주 요건이 없어요. 내국인은 초·중등 정원의 30% 이내예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "수업 언어는 영어, 스페인어, 한국어예요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Seoul Foreign School|서울",
+    "status": "ok",
+    "name_en": "Seoul Foreign School",
+    "name_ko": "서울외국인학교",
+    "short": "SFS",
+    "country": "한국",
+    "city": "서울",
+    "area": "서대문구 연희동",
+    "website": "https://www.seoulforeign.org/",
+    "founded": {
+      "v": 1912,
+      "src": "http://www.seoulforeign.org/"
+    },
+    "grades": {
+      "v": "Pre-K 2–Grade 12 (ages 2–18)",
+      "src": "https://www.seoulforeign.org/admissions"
+    },
+    "system": {
+      "v": "IB + British (English National Curriculum)",
+      "src": "https://www.seoulforeign.org/academics"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "English National Curriculum (British School, IEYC·IPC)"
+      ],
+      "src": [
+        "https://www.seoulforeign.org/academics",
+        "http://www.seoulforeign.org/academics/curriculum",
+        "https://ibo.org/en/school/000166"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "2021-22 SFS IB 평균 36점, 디플로마 후보 109명 중 98% 합격",
+      "src": "http://www.seoulforeign.org/"
+    },
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": {
+      "v": [
+        "자격 확인",
+        "온라인 지원",
+        "전형료 납부",
+        "출생증명서 또는 가족관계증명서(영문) 등 서류 제출"
+      ],
+      "src": "https://www.seoulforeign.org/admissions/application-process"
+    },
+    "application_fee": {
+      "v": "KRW 400,000 per applicant (non-refundable)",
+      "src": "https://www.seoulforeign.org/admissions/application-process"
+    },
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "1555 Students (홈페이지 By the Numbers, 연도 미표기)",
+      "src": "http://www.seoulforeign.org/"
+    },
+    "nationalities": {
+      "v": "55 Nationalities; 평균 50% 미국 국적, 나머지 50%가 55개국 (홈페이지, 연도 미표기)",
+      "src": "http://www.seoulforeign.org/"
+    },
+    "accreditation": {
+      "v": [
+        "WASC",
+        "ACSI member",
+        "Ofsted BSO (British School)",
+        "IB World School"
+      ],
+      "src": "https://www.seoulforeign.org/about/accreditation"
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://ibo.org/en/school/000166"
+    },
+    "korean_note": {
+      "v": "자격: A 부모 중 1명 이상 외국 여권만 보유 / B 부모 모두 한국 여권(이중국적 포함)이면 출생 후 해외 체류 1,095일 이상 또는 해외 6학기 재학 증빙(출입국사실증명) / C 귀화 부모 자녀로 일반학교 운영위원회 심의를 거친 경우. B 유형은 정부가 정한 내국인 정원을 넘으면 입학 불가. SFS는 학생비자 미지원",
+      "src": "https://www.seoulforeign.org/admissions/admissions-policy"
+    },
+    "notes": "홈페이지 숫자 표기가 1600/1555로 섞여 있음. 1980년 IB DP 인가. DP 과목 목록·EAL은 확인 못 함",
+    "k": {
+      "name_ko": "서울외국인학교",
+      "short": "SFS",
+      "city": "서울",
+      "area": "서대문구 연희동",
+      "grades": "Pre-K 2~Grade 12 (2~18세)",
+      "year_start": null,
+      "founded": 1912,
+      "system": "복합",
+      "tests": [],
+      "steps": [
+        "자격 확인",
+        "온라인 지원",
+        "전형료 납부",
+        "출생증명서 또는 가족관계증명서 등 서류 제출"
+      ],
+      "fee": "KRW 400,000 (1인당, 환불 불가)",
+      "eal": null,
+      "knote": "부모 중 한 명이 외국 여권이면 지원할 수 있어요. 부모가 모두 한국 여권이면 출생 후 해외 1,095일 이상 체류 등의 증빙이 필요해요. 정부가 정한 내국인 정원을 넘으면 입학할 수 없어요.",
+      "cutoff": null,
+      "students": "1,555명 (홈페이지 기준, 연도 미표기)",
+      "nationalities": "55개국 (연도 미표기)",
+      "results": "2021-22 IB 평균 36점, 디플로마 후보 109명 중 98%가 합격했어요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "홈페이지 학생 수가 1,600명과 1,555명으로 섞여 있어요"
+      ]
+    }
+  },
+  {
+    "q": "Yongsan International School of Seoul|서울",
+    "status": "ok",
+    "name_en": "Yongsan International School of Seoul",
+    "name_ko": "용산국제학교",
+    "short": "YISS",
+    "country": "한국",
+    "city": "서울",
+    "area": "용산구",
+    "website": "https://www.yisseoul.org/",
+    "founded": {
+      "v": "2006 (전신 International Christian School of Seoul, 1990년부터 운영)",
+      "src": "https://www.yisseoul.org/about/history"
+    },
+    "grades": {
+      "v": "Kindergarten–Grade 12",
+      "src": "https://www.yisseoul.org/admissions/apply"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://www.yisseoul.org/admissions/faq"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "US college preparatory"
+      ],
+      "src": [
+        "https://www.yisseoul.org/admissions/faq",
+        "https://www.yisseoul.org/academics/high"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": "27 AP Classes Offered (과목명 목록은 미확인)",
+      "src": "https://yisseoul.org/about"
+    },
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": {
+      "v": "2026-27: Kindergarten born before September 1, 2021; 1st Grade born before September 1, 2020",
+      "src": "https://yisseoul.openapply.com/apply"
+    },
+    "admission_tests": {
+      "v": [
+        "K·1학년: initial screening",
+        "2–12학년: 최근 12개월 표준시험 점수(MAP, ISEE, TerraNova/SAT-9, US State tests); 없으면 ISEE 권장",
+        "필요 시 English proficiency test"
+      ],
+      "src": "https://www.yisseoul.org/admissions/faq"
+    },
+    "admission_steps": {
+      "v": [
+        "자격 확인",
+        "필요 서류 준비",
+        "온라인 지원(OpenApply)"
+      ],
+      "src": "https://www.yisseoul.org/admissions/apply"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "비영어권 학생 대상 ELL 프로그램, 매년 제한 인원만 수용, 입학 시 영어 평가",
+      "src": "https://www.yisseoul.org/admissions/faq"
+    },
+    "language_policy": null,
+    "students": {
+      "v": "Enrollment Capacity 1010 (정원, 재학생 수 아님)",
+      "src": "https://yisseoul.org/about"
+    },
+    "nationalities": {
+      "v": "more than 50 countries",
+      "src": "https://www.yisseoul.org/admissions/faq"
+    },
+    "accreditation": {
+      "v": [
+        "WASC",
+        "ACSI",
+        "서울시교육청 인가"
+      ],
+      "src": "https://www.yisseoul.org/about/info"
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://www.yisseoul.org/admissions/apply"
+    },
+    "korean_note": {
+      "v": "서울시교육청 자격 요건 적용. Category 3(부모 모두 한국 국적 또는 학생이 한국 국적·이중국적): 출생~현재 출입국사실증명으로 해외 3년(1,095일 초과) 또는 해외 학교 6학기 이수 증빙. 우선순위: (1) 한국 거주 외국인 가정 (2) 기타 지원자. 학교 안내: 국내 학력 인정이 되지 않아 입학 후 국내 학교로 전·편입 불가(국내 대학 진학 시 검정고시 등 필요). 학생비자 미지원, 부모·법정후견인과 동거 필수",
+      "src": "https://www.yisseoul.org/admissions/faq"
+    },
+    "notes": "자격 서류 PDF는 학교가 링크한 Google Drive 문서(Admissions Eligibility Requirements 2627). NICS(Network of International Christian Schools) 소속 기독교 학교",
+    "k": {
+      "name_ko": "용산국제학교",
+      "short": "YISS",
+      "city": "서울",
+      "area": "용산구",
+      "grades": "Kindergarten~Grade 12",
+      "year_start": null,
+      "founded": 2006,
+      "system": "미국식",
+      "tests": [
+        "K·1학년: 초기 스크리닝",
+        "2~12학년: 최근 12개월 표준시험 점수 (MAP, ISEE 등)",
+        "필요 시 영어 능력 시험"
+      ],
+      "steps": [
+        "자격 확인",
+        "필요 서류 준비",
+        "온라인 지원 (OpenApply)"
+      ],
+      "fee": null,
+      "eal": "비영어권 학생을 위한 ELL 프로그램이 있어요. 매년 제한된 인원만 받고, 입학 시 영어 평가를 해요.",
+      "knote": "서울시교육청 자격 요건을 적용해요. 부모가 모두 한국 국적이면 해외 3년(1,095일 초과) 또는 해외 학교 6학기 이수 증빙이 필요해요. 한국 거주 외국인 가정을 우선 고려해요.",
+      "cutoff": "2026-27 기준 유치원은 2021년 9월 1일 이전 출생, 1학년은 2020년 9월 1일 이전 출생이에요.",
+      "students": "정원 1,010명 (재학생 수 아님)",
+      "nationalities": "50개국 이상",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "AP 과목명 목록 원문 없음 (27개 개설만 표기)"
+      ]
+    }
+  },
+  {
+    "q": "Dwight School Seoul|서울",
+    "status": "ok",
+    "name_en": "Dwight School Seoul",
+    "name_ko": "드와이트스쿨 서울",
+    "short": "드와이트",
+    "country": "한국",
+    "city": "서울",
+    "area": "마포구 상암동",
+    "website": "https://dwight.or.kr/",
+    "founded": {
+      "v": 2012,
+      "src": "https://dwight.or.kr/about/history-mission-philosophy"
+    },
+    "grades": {
+      "v": "Preschool 2–Grade 12",
+      "src": "https://dwight.or.kr/wp-content/uploads/2026/11/compressed__DSS_-26-27-School-Brochure.pdf"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://dwight.or.kr/academics"
+    },
+    "programmes": {
+      "v": [
+        "Early Childhood Division (Preschool 2–K)",
+        "IB PYP (G1–5)",
+        "IB MYP (G6–10)",
+        "IB DP (G11–12)"
+      ],
+      "src": [
+        "https://dwight.or.kr/wp-content/uploads/2026/11/compressed__DSS_-26-27-School-Brochure.pdf",
+        "https://ibo.org/en/school/049716"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "interview",
+        "assessment"
+      ],
+      "src": "https://dwight.or.kr/admission/admission-process"
+    },
+    "admission_steps": {
+      "v": [
+        "문의(자격 확인)",
+        "학교 방문/온라인 상담",
+        "온라인 지원",
+        "인터뷰 및 평가",
+        "심사·결정",
+        "합격 수락"
+      ],
+      "src": "https://dwight.or.kr/admission/admission-process"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "IBDP Year 1: 영어 능숙 또는 English bridge course 수강 의향 필요",
+      "src": "https://dwight.or.kr/academics/ib-diploma-program-dp"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "IB World School (IB Continuum)"
+      ],
+      "src": "https://dwight.or.kr/wp-content/uploads/2026/11/compressed__DSS_-26-27-School-Brochure.pdf"
+    },
+    "boarding": {
+      "v": false,
+      "src": "https://ibo.org/en/school/049716"
+    },
+    "korean_note": {
+      "v": "외국인학교 정부 요건 준수: 부모 중 1명 이상 외국 여권(한국 여권 보유 학생이어도 해외 거주 없이 가능) / 부모 모두 한국 여권이면 출생 후 해외 1,095일 이상 또는 해외 6학기 이상 재학(출입국사실증명) / 귀화 부모 자녀는 기본증명서와 재학 학교 확인서. 법령상 해외거주 요건 내국인은 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "https://dwight.or.kr/admission/admission-process"
+    },
+    "notes": "서울시가 선정한 모델 IB 학교(학교 설명). 미국 뉴욕 Dwight School(1872) 네트워크. 2024년 10월 IB 평가 완료",
+    "k": {
+      "name_ko": "드와이트스쿨 서울",
+      "short": "드와이트",
+      "city": "서울",
+      "area": "마포구 상암동",
+      "grades": "Preschool 2~Grade 12",
+      "year_start": null,
+      "founded": 2012,
+      "system": "IB",
+      "tests": [
+        "인터뷰",
+        "평가"
+      ],
+      "steps": [
+        "문의 및 자격 확인",
+        "학교 방문 또는 온라인 상담",
+        "온라인 지원",
+        "인터뷰 및 평가",
+        "심사 및 결정",
+        "합격 수락"
+      ],
+      "fee": null,
+      "eal": "IB DP 1학년은 영어가 능숙하거나 English bridge course를 들을 의향이 있어야 해요.",
+      "knote": "부모 중 한 명이 외국 여권이면 지원할 수 있어요. 부모가 모두 한국 여권이면 출생 후 해외 1,095일 이상 체류나 해외 6학기 이상 재학 증빙이 필요해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Dulwich College Seoul|서울",
+    "status": "ok",
+    "name_en": "Dulwich College Seoul",
+    "name_ko": "덜위치칼리지 서울영국학교",
+    "short": "덜위치",
+    "country": "한국",
+    "city": "서울",
+    "area": "서초구",
+    "website": "https://seoul.dulwich.org/",
+    "founded": {
+      "v": 2010,
+      "src": "https://assets.dulwich.org/dulwich/blocks/177907/p/0/download/2526-dcsl-school-profile.pdf"
+    },
+    "grades": {
+      "v": "Nursery–Year 13 (age 3 to 18)",
+      "src": "https://seoul.dulwich.org/admissions/admissions-overview"
+    },
+    "system": {
+      "v": "British + IB",
+      "src": "https://seoul.dulwich.org/admissions/admissions-overview"
+    },
+    "programmes": {
+      "v": [
+        "English National Curriculum (–Year 9)",
+        "IGCSE (Year 10–11)",
+        "IB DP (Year 12–13)"
+      ],
+      "src": [
+        "https://assets.dulwich.org/dulwich/blocks/177907/p/0/download/2526-dcsl-school-profile.pdf"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": {
+      "v": "2026 IB 평균 36.3(학교 결과 페이지 본문은 36.1), 40점 이상 35%; 2025 IB 평균 36.5, 19명 100% 합격, 45점 1명; 2026 IGCSE 28명, A* 38%, A*–A 74%, A*–B 91%",
+      "src": "https://seoul.dulwich.org/why-dulwich/our-college/academic-results"
+    },
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "Nursery–Year 2: 수업 관찰(해외 지원자는 Confidential Observation Report)",
+        "Year 3–12: CAT4, written English assessment, 교사 인터뷰"
+      ],
+      "src": "https://seoul.dulwich.org/admissions/apply/frequently-asked-questions"
+    },
+    "admission_steps": {
+      "v": [
+        "자격 확인",
+        "지원",
+        "평가·관찰",
+        "교장 등 심사 후 결정",
+        "IBDP 입학: IGCSE B 3개+C 2개 이상, HL 과목 대부분 B, HL 수학·물리는 IGCSE 수학 A"
+      ],
+      "src": "https://assets.dulwich.org/dulwich/blocks/6256/p/10/download-select/1-dcsl-admissions-guide-2026-27-sep-2026.pdf"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "모든 수업 영어, 비원어민은 필요한 영어 수준인지 평가(자격 요건과 별개)",
+      "src": "https://seoul.dulwich.org/admissions/apply/admissions-criteria"
+    },
+    "language_policy": null,
+    "students": {
+      "v": "715명, 그중 Class of 2026 25명 (2025-26 School Profile)",
+      "src": "https://assets.dulwich.org/dulwich/blocks/177907/p/0/download/2526-dcsl-school-profile.pdf"
+    },
+    "nationalities": {
+      "v": "over 40 different nationalities",
+      "src": "https://seoul.dulwich.org/admissions/admissions-overview"
+    },
+    "accreditation": null,
+    "boarding": {
+      "v": "false (co-educational day school)",
+      "src": "https://seoul.dulwich.org/admissions/admissions-overview"
+    },
+    "korean_note": {
+      "v": "외국인학교 법적 자격: (1) 부모 중 1명이 비한국 국적(이중국적 부모는 한국 국적 포기해야 외국인으로 인정) (2) 부모 모두 한국인이면 한국 학생 정원 내에서 해외 1,095일 이상 거주(출입국사실증명) 또는 외국 학교 누적 3학년 과정 이수 (3) 귀화 부모 자녀는 학교운영위원회 심의. 법령상 내국인 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "https://assets.dulwich.org/dulwich/blocks/188364/p/4/download-select/dcsl-terms-and-conditions-2026-27.pdf"
+    },
+    "notes": "대기자 우선순위: 교직원 자녀, 재학생 형제, 다른 Dulwich 전학생 등. DP 과목 목록·전형료는 확인 못 함",
+    "k": {
+      "name_ko": "덜위치칼리지 서울영국학교",
+      "short": "덜위치",
+      "city": "서울",
+      "area": "서초구",
+      "grades": "Nursery~Year 13 (3~18세)",
+      "year_start": null,
+      "founded": 2010,
+      "system": "복합",
+      "tests": [
+        "Nursery~Year 2: 수업 관찰",
+        "Year 3~12: CAT4",
+        "영어 필기 평가",
+        "교사 인터뷰"
+      ],
+      "steps": [
+        "자격 확인",
+        "지원",
+        "평가·관찰",
+        "교장 등 심사 후 결정",
+        "IB DP 입학은 IGCSE 성적 기준을 충족해야 해요 (B 3개·C 2개 이상 등)"
+      ],
+      "fee": null,
+      "eal": "모든 수업이 영어로 진행되고, 비원어민은 필요한 영어 수준인지 평가해요.",
+      "knote": "부모 중 한 명이 외국인이어야 해요. 부모가 모두 한국인이면 한국 학생 정원 안에서 해외 1,095일 이상 거주나 외국 학교 3학년 과정 이수 증빙이 필요해요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": null,
+      "students": "715명 (2025-26 기준)",
+      "nationalities": "40개국 이상",
+      "results": "2025 IB 평균 36.5점, 2026 IGCSE A* 38%, A*~A 74%예요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "2026 IB 평균이 36.3점과 36.1점으로 엇갈려 제외함"
+      ]
+    }
+  },
+  {
+    "q": "Korea Kent Foreign School|서울",
+    "status": "ok",
+    "name_en": "Korea Kent Foreign School",
+    "name_ko": "한국켄트외국인학교",
+    "short": "KKFS, 켄트",
+    "country": "한국",
+    "city": "서울",
+    "area": "광진구 자양동",
+    "website": "https://www.kkfs.org/",
+    "founded": {
+      "v": "1993 (학교 연혁). 교육부 학교정보 개교일 1999-08-27",
+      "src": "https://www.kkfs.org/about-kkfs/history"
+    },
+    "grades": {
+      "v": "K5–Grade 12 (Elementary K5–5, Middle 6–8, High 9–12)",
+      "src": "https://www.kkfs.org/about-kkfs/faq"
+    },
+    "system": {
+      "v": "American (Common Core State Standards + AP)",
+      "src": "https://www.kkfs.org/academics/high-school"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "US High School Diploma (21 credits)"
+      ],
+      "src": [
+        "https://www.kkfs.org/academics",
+        "https://www.kkfs.org/academics/graduation-requirements"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 중순 (매년 8월 중순)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=3&schoolType=ST01"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "Admissions Test",
+        "Interview",
+        "Standardized test results (있으면)"
+      ],
+      "src": "https://www.kkfs.org/how-to-apply/admission-requirements"
+    },
+    "admission_steps": {
+      "v": [
+        "지원서·사진·여권·가족관계증명서/출생증명서·자격 증빙 제출",
+        "교사 추천서(초등 담임 1, G6 영어 1, G7–12 영어·수학 2)",
+        "최근 3년 공식 성적표(영문 번역·공증)",
+        "자기소개 에세이",
+        "건강기록",
+        "전형료 송금",
+        "입학시험·인터뷰",
+        "5~10영업일 내 결과",
+        "잔여 서류·학비 납부"
+      ],
+      "src": "https://www.kkfs.org/how-to-apply/admission-requirements"
+    },
+    "application_fee": {
+      "v": "KRW 200,000 (non-refundable)",
+      "src": "https://www.kkfs.org/how-to-apply/admission-requirements"
+    },
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "WASC",
+        "서울시교육청",
+        "EARCOS member"
+      ],
+      "src": "https://www.kkfs.org/about-kkfs/history"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "지원 자격 유형: 3 Years Overseas(출입국사실증명), Foreign Parent(s), 인가 국제학교 전학(이전 학교의 자격 확인서), 6 Semesters(해외 학교 6학기 성적표). FAQ: 해외에 3년(1,095일) 이상 거주한 경우 한국 학생 지원 가능. 법령상 내국인 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "https://www.kkfs.org/how-to-apply/admission-requirements"
+    },
+    "notes": "AP 과목 전체 목록은 확인 못 함(졸업요건 페이지에 AP English Literature, AP Human Geography, AP Macro/Microeconomics, AP Psychology 등 일부만 보임)",
+    "k": {
+      "name_ko": "한국켄트외국인학교",
+      "short": "KKFS",
+      "city": "서울",
+      "area": "광진구 자양동",
+      "grades": "K5~Grade 12",
+      "year_start": "8월",
+      "founded": 1993,
+      "system": "미국식",
+      "tests": [
+        "입학시험",
+        "인터뷰",
+        "표준화 시험 성적 (있는 경우)"
+      ],
+      "steps": [
+        "지원서·사진·여권·출생증명서 제출",
+        "교사 추천서 제출",
+        "최근 3년 성적표 제출",
+        "자기소개 에세이 제출",
+        "건강 기록 제출",
+        "전형료 송금",
+        "입학시험 및 인터뷰",
+        "5~10영업일 내 결과 안내",
+        "잔여 서류 및 학비 납부"
+      ],
+      "fee": "KRW 200,000 (환불 불가)",
+      "eal": null,
+      "knote": "해외 3년(1,095일) 이상 거주한 학생, 외국인 부모의 자녀, 인가 국제학교 전학생 등이 지원할 수 있어요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "설립 연도가 1993년(학교 연혁)과 1999년(교육부 개교일)으로 달라요"
+      ]
+    }
+  },
+  {
+    "q": "Asia Pacific International School|서울",
+    "status": "ok",
+    "name_en": "Asia Pacific International School",
+    "name_ko": "아시아퍼시픽국제외국인학교",
+    "short": "APIS",
+    "country": "한국",
+    "city": "서울",
+    "area": "노원구",
+    "website": "https://apis.org/",
+    "founded": {
+      "v": 2007,
+      "src": "http://www.apis.org/about_apis_story_eddie_kim.php"
+    },
+    "grades": {
+      "v": "K3–Grade 12 (K-12)",
+      "src": "http://www.apis.org/admissions_applying_to_apis.php"
+    },
+    "system": {
+      "v": "American (AP)",
+      "src": "https://www.apis.org/resource/2026_2027/2026_10/2026-2027_Academic_Profile_Seoul_Edition_For_Website.pdf"
+    },
+    "programmes": {
+      "v": [
+        "AP"
+      ],
+      "src": [
+        "https://www.apis.org/resource/2026_2027/2026_10/2026-2027_Academic_Profile_Seoul_Edition_For_Website.pdf"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": {
+      "v": "2026-27: 9월~다음해 8월생 기준 (예 K5: 2020/09~2021/08, Grade 1: 2019/09~2020/08)",
+      "src": "http://www.apis.org/admissions_applying_to_apis.php"
+    },
+    "admission_tests": {
+      "v": [
+        "interview",
+        "written test",
+        "grade placement"
+      ],
+      "src": "https://www.apis.org/resource/Website/School_Regulations/APIS_School_Regulations.pdf"
+    },
+    "admission_steps": {
+      "v": [
+        "자격 유형·연령표 확인",
+        "지원서·사진 4장·여권·출생증명서/가족관계증명서·자격 증빙·재학증명서·성적표 제출(이메일/우편/방문)",
+        "서류 검토·인터뷰·필기시험",
+        "학년 배정"
+      ],
+      "src": "http://www.apis.org/admissions_applying_to_apis.php"
+    },
+    "application_fee": {
+      "v": "KRW 400,000 (2026-27, non-refundable); 합격 시 Entrance Fee KRW 4,000,000, Registration Fee KRW 500,000",
+      "src": "https://www.apis.org/admissions_tuition_and_fees.php"
+    },
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "교육부 자격: Category 1 부모 중 1명 이상 외국 여권 / Category 2 한국 국적(이중국적 포함) 해외 3년(1,095일) 이상 거주 / Category 3 해외 학교 6학기 성적표·재학증명서 / Category 4 귀화(비한국계) 부모 자녀로 학교 심의 / Category 5 첨단산업 인재혁신 특별법상 해외 인재 자녀(정원 외). 법령상 해외거주 요건 내국인은 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "http://www.apis.org/admissions_applying_to_apis.php"
+    },
+    "notes": "AP는 연 최대 3과목(외국어면 4), 고교 전체 최대 7과목. AP 과목명 목록·학생 수·인증기관은 확인 못 함(Accreditation 페이지 존재). 미국 하와이 APIS와 별도 운영",
+    "k": {
+      "name_ko": "아시아퍼시픽국제외국인학교",
+      "short": "APIS",
+      "city": "서울",
+      "area": "노원구",
+      "grades": "K3~Grade 12",
+      "year_start": null,
+      "founded": 2007,
+      "system": "미국식",
+      "tests": [
+        "면접",
+        "필기 시험",
+        "학년 배치"
+      ],
+      "steps": [
+        "자격 유형과 연령표 확인",
+        "지원서·사진·여권·출생증명서 등 서류 제출",
+        "서류 검토",
+        "인터뷰 및 필기시험",
+        "학년 배정"
+      ],
+      "fee": "KRW 400,000 (2026-27, 환불 불가)",
+      "eal": null,
+      "knote": "교육부 자격 중 하나를 충족해야 해요. 한국 국적자는 해외 3년(1,095일) 이상 거주 증빙이 필요해요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": "2026-27 기준 9월~다음 해 8월 출생 기준이에요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "AP 과목명과 학생 수 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Korea International School Pangyo|성남 판교",
+    "status": "ok",
+    "name_en": "Korea International School (Pangyo Campus)",
+    "name_ko": "한국국제학교 판교",
+    "short": "KIS 판교",
+    "country": "한국",
+    "city": "성남",
+    "area": "분당구 판교",
+    "website": "https://www.kis.or.kr/",
+    "founded": {
+      "v": "2000년 첫 학생(서울 캠퍼스), 2006년 판교 PK-12 캠퍼스 개교",
+      "src": "https://www.kis.or.kr/about-us"
+    },
+    "grades": {
+      "v": "Pre-Kindergarten–Grade 12",
+      "src": "https://www.kis.or.kr/admissions/admissions-criteria"
+    },
+    "system": {
+      "v": "American (standards-based, AP)",
+      "src": "https://www.kis.or.kr/academics/high-school"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "AP Capstone"
+      ],
+      "src": [
+        "https://www.kis.or.kr/academics/high-school"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": "26 AP courses with AP Capstone (과목명 목록은 미확인)",
+      "src": "https://www.kis.or.kr/academics/high-school"
+    },
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": {
+      "v": "2026-27: 9월~다음해 8월생 기준 (예 Kindergarten 2020/09–2021/08, Grade 1 2019/09–2020/08)",
+      "src": "https://www.kis.or.kr/admissions/admissions-criteria"
+    },
+    "admission_tests": {
+      "v": [
+        "PK–K: 필요 시 교내 screening",
+        "Grades 3–12: 최근 12개월 표준시험(MAP, ISEE, STAR, PSAT, SAT, ACT, US state assessments), 없으면 교내 평가"
+      ],
+      "src": "https://www.kis.or.kr/admissions/admissions-criteria"
+    },
+    "admission_steps": {
+      "v": [
+        "자격 확인",
+        "학년 배정 확인",
+        "자격 서류·성적표(G1–8 현재+직전 2년, G9–12 공식 성적표) 제출",
+        "표준시험 점수 제출",
+        "14영업일 내 결과",
+        "다음 학년도 지원은 12월 1일 오픈, 고교는 학기 단위 수시"
+      ],
+      "src": "https://www.kis.or.kr/admissions"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "1200+ students; 고교(9–12) 423명",
+      "src": "https://www.kis.or.kr/"
+    },
+    "nationalities": {
+      "v": "30+ countries represented; 고교 16개 국적",
+      "src": "https://www.kis.or.kr/"
+    },
+    "accreditation": null,
+    "boarding": null,
+    "korean_note": {
+      "v": "교육부 자격: 부모 중 1명 이상 비한국 국적(외국인등록증·가족관계증명서) / 해외 3년(1,095일) 이상 거주(출입국사실증명) / 국내 인가 국제학교 재학생 / 해외 학교 6학기 성적표·재학증명(초1 이상만). 학교 안내에 \"70/30 eligibility requirements\" 명시(법령상 내국인 30% 상한과 일치)",
+      "src": "https://www.kis.or.kr/admissions/faqs"
+    },
+    "notes": "홈페이지는 AP \"over 25\"와 \"26\"을 함께 표기. 전형료·인증기관은 확인 못 함",
+    "k": {
+      "name_ko": "한국국제학교 판교",
+      "short": "KIS 판교",
+      "city": "성남",
+      "area": "분당구 판교",
+      "grades": "Pre-K~Grade 12",
+      "year_start": null,
+      "founded": null,
+      "system": "미국식",
+      "tests": [
+        "PK~K: 필요 시 교내 스크리닝",
+        "3~12학년: 최근 12개월 표준시험 (MAP, ISEE, SAT 등)",
+        "표준시험 점수가 없으면 교내 평가"
+      ],
+      "steps": [
+        "자격 확인",
+        "학년 배정 확인",
+        "자격 서류와 성적표 제출",
+        "표준시험 점수 제출",
+        "14영업일 내 결과 안내"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "부모 중 한 명 이상이 외국 국적이거나 해외 3년(1,095일) 이상 거주한 경우 등 교육부 자격이 필요해요. 학교 안내에 내국인 비율 30% 기준이 명시돼 있어요.",
+      "cutoff": "2026-27 기준 9월~다음 해 8월 출생 기준이에요.",
+      "students": "1,200명 이상 (고교 423명)",
+      "nationalities": "30개국 이상 (고교 16개국)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "AP 과목 수가 25개 이상과 26개로 엇갈려요",
+        "설립 연도가 2000년과 2006년으로 나뉘어 null 처리"
+      ]
+    }
+  },
+  {
+    "q": "Korea Foreign School|서울 코리아외국인학교",
+    "status": "ok",
+    "name_en": "Korea Foreign School",
+    "name_ko": "코리아외국인학교",
+    "short": "KFS",
+    "country": "한국",
+    "city": "서울",
+    "area": "서초구",
+    "website": "https://koreaforeign.org/",
+    "founded": {
+      "v": "2007 (개교 2007-08-30)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=6&schoolType=ST01"
+    },
+    "grades": {
+      "v": "Grade 1–12 (IB PYP Grade 1–5, Cambridge Grade 6–12)",
+      "src": "https://koreaforeign.org/"
+    },
+    "system": {
+      "v": "Mixed (IB PYP + Cambridge)",
+      "src": "https://koreaforeign.org/admission-faqs"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "Cambridge (Grades 6–12)",
+        "Cambridge AICE Diploma"
+      ],
+      "src": [
+        "https://koreaforeign.org/",
+        "https://koreaforeign.org/accreditation-and-affiliations"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": {
+      "v": "해당 학년 연령을 9월 1일 이전에 충족하면 정규 입학",
+      "src": "https://koreaforeign.org/eligibility"
+    },
+    "admission_tests": {
+      "v": [
+        "English Proficiency Exam (전원)",
+        "placement interview·assessment (초청 시)",
+        "합격 후 비원어민 WIDA MODEL"
+      ],
+      "src": "https://koreaforeign.org/admission-faqs"
+    },
+    "admission_steps": {
+      "v": [
+        "지원서 제출(희망 입학일 1년 이내)",
+        "전형료 송금 영수증 첨부",
+        "입학위원회 검토(연령·정원·이전 학교 기록)",
+        "초청 시 인터뷰·배치평가",
+        "결과 통보"
+      ],
+      "src": "https://koreaforeign.org/eligibility"
+    },
+    "application_fee": {
+      "v": "300,000 KRW per child (non-refundable)",
+      "src": "https://koreaforeign.org/eligibility"
+    },
+    "eal": {
+      "v": "Language Support Services 제공, 비원어민은 WIDA MODEL 결과로 지원 결정",
+      "src": "https://koreaforeign.org/admission-faqs"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "WASC",
+        "IB World School (PYP)",
+        "Cambridge International School",
+        "EARCOS·KORCOS affiliated"
+      ],
+      "src": "https://koreaforeign.org/admission-faqs"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "자격: Category 1 부모 중 1명 이상 외국 여권(여권·외국인등록증) / Category 2 한국 국적으로 해외 1,095일 체류(출입국 기록). 학생은 부모·법정후견인 1명 이상과 상시 동거 필수. 법령상 해외거주 요건 내국인은 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "https://koreaforeign.org/eligibility"
+    },
+    "notes": "IGCSE·A Level 개설 과목명은 확인 못 함",
+    "k": {
+      "name_ko": "코리아외국인학교",
+      "short": "KFS",
+      "city": "서울",
+      "area": "서초구",
+      "grades": "1~12학년 (PYP 1~5, Cambridge 6~12)",
+      "year_start": null,
+      "founded": 2007,
+      "system": "복합",
+      "tests": [
+        "영어 능력 시험 (전원)",
+        "배치 평가·인터뷰 (초청 시)",
+        "WIDA MODEL (합격 후 비원어민)"
+      ],
+      "steps": [
+        "지원서 제출 (희망 입학일 1년 이내)",
+        "전형료 송금 영수증 첨부",
+        "입학위원회 검토",
+        "인터뷰·배치 평가 (초청 시)",
+        "결과 통보"
+      ],
+      "fee": "KRW 300,000 (1인당, 환불 불가)",
+      "eal": "언어 지원 서비스를 제공하고, 비원어민은 WIDA MODEL 결과로 지원 여부를 정해요.",
+      "knote": "부모 중 한 명이 외국 여권이면 지원할 수 있어요. 부모가 모두 한국 국적이면 해외 1,095일 이상 체류 증빙이 필요해요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": "해당 학년 나이를 9월 1일 이전에 채우면 정규 입학할 수 있어요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "IGCSE·A Level 과목명 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Xavier International School|서울 하비에르국제학교",
+    "status": "ok",
+    "name_en": "Lycée International Xavier",
+    "name_ko": "하비에르 국제학교",
+    "short": "LIX, 하비에르",
+    "country": "한국",
+    "city": "서울",
+    "area": "종로구 구기동",
+    "website": "https://xavier.sc.kr/",
+    "founded": {
+      "v": "2002 (2002년 3월 개교, 교육부 학교정보 개교일 2002-03-02)",
+      "src": "https://xavier.sc.kr/wp?page_id=8120"
+    },
+    "grades": {
+      "v": "프리스쿨(만 4~5세)–고등학교(Terminale)",
+      "src": "https://xavier.sc.kr/wp?page_id=8520"
+    },
+    "system": {
+      "v": "French",
+      "src": "https://xavier.sc.kr/wp?page_id=8120"
+    },
+    "programmes": {
+      "v": [
+        "프랑스 교육부 공식 교육과정",
+        "Diplôme national du Brevet",
+        "Baccalauréat"
+      ],
+      "src": [
+        "https://xavier.sc.kr/wp?page_id=8120",
+        "https://xavier.sc.kr/wp?page_id=8197"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "9월 (Early September)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=17&schoolType=ST01"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "1순위(프랑스·AEFE 학교 전학): 성적표 심사, 시험 없음",
+        "2순위(프랑스어 교수 학교): 프랑스어·영어·수학 지필 + 프랑스어 구술",
+        "3순위(비프랑스어권·국내 학교): 지필 평가 + 심층 면담 필수"
+      ],
+      "src": "https://xavier.sc.kr/wp?page_id=8520"
+    },
+    "admission_steps": {
+      "v": [
+        "Eduka 온라인 계정 생성·서류 업로드, 학부모 헌장·동의서 서명",
+        "선발 전형",
+        "교장·교감·행정실·담임 종합 심사",
+        "인보이스 발행 후 등록금 납부로 등록 완료",
+        "연중 지원 가능, 9월 신입생은 5월 31일 재등록 마감 후 정원·내국인 비율 고려해 결정"
+      ],
+      "src": "https://xavier.sc.kr/wp?page_id=8520"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": {
+      "v": "상급 학년은 외국어 외 대부분 프랑스어 수업, 프랑스어 구사가 어려우면 입학 제한 가능. 영어·한국어는 원어민/외국어 레벨별 수업, 고교 라틴어 선택",
+      "src": "https://xavier.sc.kr/wp?page_id=8520"
+    },
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "서울시교육청 인가",
+        "MLF 가맹",
+        "AEFE 소속(2012~)"
+      ],
+      "src": "https://xavier.sc.kr/wp?page_id=8197"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "입학자격(한국 국적자 적용): 부모 중 최소 한쪽 외국인(학생 국적 무관, 해외 거주 요건 없음) / 외국 거주 3년 이상 내국인(복수국적 포함, 출입국사실증명상 출국 1,095일 이상 또는 외국 학교 총 3년 학기 이수) / 귀화자 자녀(학운위 심의) / 우수 해외 인재 직계 미성년 자녀. 내국인 입학 비율 정원의 30%. 부모 모두 내국인이고 자녀만 외국 국적이면 3년 요건 필요",
+      "src": "https://xavier.sc.kr/wp?page_id=8019"
+    },
+    "notes": "가톨릭 학교(성프란치스코 하비에르 사도회 설립, 다니엘루 교육원 소속). 서울시 영문 목록 이름은 Lycée International Xavier",
+    "k": {
+      "name_ko": "하비에르 국제학교",
+      "short": "LIX",
+      "city": "서울",
+      "area": "종로구 구기동",
+      "grades": "프리스쿨(만 4~5세)~고등학교(Terminale)",
+      "year_start": "9월",
+      "founded": 2002,
+      "system": "프랑스식",
+      "tests": [
+        "1순위(프랑스·AEFE 학교 전학): 성적표 심사, 시험 없음",
+        "2순위(프랑스어 수업 학교): 프랑스어·영어·수학 필기 및 프랑스어 구술",
+        "3순위(비프랑스어권·국내 학교): 필기 평가 및 심층 면담"
+      ],
+      "steps": [
+        "Eduka 온라인 계정 생성 및 서류 업로드",
+        "학부모 헌장·동의서 서명",
+        "선발 전형",
+        "교장·교감·담임 종합 심사",
+        "인보이스 발행 후 등록금 납부로 등록 완료"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "부모 중 최소 한쪽이 외국인이면 학생 국적과 무관하게 지원할 수 있어요. 외국 거주 3년 이상인 내국인, 귀화자 자녀도 지원할 수 있어요. 내국인 입학 비율은 정원의 30%예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "상급 학년은 대부분 프랑스어로 수업하고, 프랑스어가 어려우면 입학이 제한될 수 있어요. 영어와 한국어는 수준별 수업이에요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Global Christian Foreign School|서울 지구촌기독외국인학교",
+    "status": "ok",
+    "name_en": "Global Christian Foreign School",
+    "name_ko": "지구촌기독외국인학교",
+    "short": "GCFS",
+    "country": "한국",
+    "city": "서울",
+    "area": "용산구 한남동",
+    "website": "http://gcfskorea.org/",
+    "founded": {
+      "v": "1996 (개교 1996-09-01)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=8&schoolType=ST01"
+    },
+    "grades": {
+      "v": "K–12",
+      "src": "http://www.gcfskorea.org/uploads/8/6/3/9/8639543/gcfs_school_profile_2021-2022_school_year.pdf"
+    },
+    "system": {
+      "v": "American (college preparatory)",
+      "src": "http://www.gcfskorea.org/uploads/8/6/3/9/8639543/gcfs_school_profile_2021-2022_school_year.pdf"
+    },
+    "programmes": {
+      "v": [
+        "US college preparatory",
+        "AP (온라인 인가 과정 제공업체 통해 수강)"
+      ],
+      "src": [
+        "http://www.gcfskorea.org/uploads/8/6/3/9/8639543/gcfs_school_profile_2021-2022_school_year.pdf"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (수업시작일 8월 16일)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=8&schoolType=ST01"
+    },
+    "age_cutoff": {
+      "v": "Kindergarten: 5 years old on or before August 1st; First Grade: 6 years old on or before August 1st",
+      "src": "http://www.gcfskorea.org/admissions-policy.html"
+    },
+    "admission_tests": null,
+    "admission_steps": null,
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "Korean Ministry of Education",
+        "ACSI",
+        "CISA",
+        "College Board"
+      ],
+      "src": "http://www.gcfskorea.org/uploads/8/6/3/9/8639543/gcfs_school_profile_2021-2022_school_year.pdf"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "교육부 자격 3가지: Category 1 부모가 한국 여권이면 출입국 기록으로 해외 3년 거주 및/또는 해외 6학기 재학 증빙 / Category 2 부모 중 1명 이상 외국 여권(이중국적 불가, 학생 국적 무관) / Category 3 국내 다른 국제학교 전학생. 법령상 해외거주 요건 내국인은 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "http://www.gcfskorea.org/admissions-policy.html"
+    },
+    "notes": "기독교 학교. 학교 프로필은 2021-22 기준으로 최신 자료가 아님. AP 과목명·전형료·학생 수는 확인 못 함",
+    "k": {
+      "name_ko": "지구촌기독외국인학교",
+      "short": "GCFS",
+      "city": "서울",
+      "area": "용산구 한남동",
+      "grades": "K~12",
+      "year_start": "8월",
+      "founded": 1996,
+      "system": "미국식",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "부모 중 한 명이 외국 여권이면 지원할 수 있어요(학생 국적 무관, 이중국적 불가). 부모가 한국 여권이면 해외 3년 거주 또는 해외 6학기 재학 증빙이 필요해요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": "유치원은 8월 1일까지 만 5세, 1학년은 8월 1일까지 만 6세가 되어야 해요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학교 프로필이 2021-22 기준이라 최신 자료가 아니에요"
+      ]
+    }
+  },
+  {
+    "q": "Deutsche Schule Seoul International|서울독일학교",
+    "status": "ok",
+    "name_en": "Deutsche Schule Seoul International",
+    "name_ko": "서울독일학교",
+    "short": "DSSI",
+    "country": "한국",
+    "city": "서울",
+    "area": "용산구 한남동",
+    "website": "https://www.dsseoul.org/",
+    "founded": {
+      "v": 1976,
+      "src": "https://www.dsseoul.org/en/about-us"
+    },
+    "grades": {
+      "v": "Kindergarten–Grade 12 (Abitur)",
+      "src": "https://www.dsseoul.org/"
+    },
+    "system": {
+      "v": "German",
+      "src": "https://www.dsseoul.org/en/about-us"
+    },
+    "programmes": {
+      "v": [
+        "German International Abitur (DIAP, Grade 11–12)",
+        "Zentrale Klassenarbeit (ZKA)",
+        "Realschulabschluss (Grade 10 말)"
+      ],
+      "src": [
+        "https://www.dsseoul.org/en/school/secondary-school",
+        "https://www.dsseoul.org/wp-content/uploads/2024/09/Oberstufenhandbuch-DIA-deutsch.pdf"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (4th week of August)",
+      "src": "https://www.isi.go.kr/schoolInfo/SinfoView.do?schoolId=19&schoolType=ST01"
+    },
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": {
+      "v": [
+        "방문 상담·투어",
+        "등록 양식과 서류(신분증, 사진, 출생증명서, 비자·여권, 최근 3년 성적표(중등은 5학년부터 전부), 독일어 능력 증빙) 이메일 제출",
+        "필요 시 현장 언어 평가",
+        "검토 후 합격 시 전형료 납부",
+        "입학 면접"
+      ],
+      "src": "https://www.dsseoul.org/en/admissions"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": {
+      "v": "수업 언어 독일어. Abitur 11개 과목: 독일어·영어·프랑스어·음악, 역사·정치·윤리, 수학·생물·화학·물리 + 체육(독일어·영어·수학 심화)",
+      "src": "https://www.dsseoul.org/en/school/secondary-school"
+    },
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "독일 연방정부 인정 재외 독일학교(Deutsche Auslandsschule)"
+      ],
+      "src": "https://www.dsseoul.org/en/about-us"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "한국 당국 기준: 부모 중 1명 이상 비한국 국적 / 부모 모두 한국 국적이면 자녀가 해외 1,095일(3년) 이상 거주(증명서 필요) / 귀화 부모 자녀로 한국 학교 학부모회(학운위) 승인. 학교 안내: 국제학교에서 한국 학교로의 전학은 원칙적으로 불가(교육 당국 개별 판단). 법령상 내국인 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "https://www.dsseoul.org/en/admissions"
+    },
+    "notes": "한반도 유일 공식 인정 재외 독일학교(학교 설명). 2011년 첫 DIAP 실시. 전형료 금액·학생 수는 확인 못 함",
+    "k": {
+      "name_ko": "서울독일학교",
+      "short": "DSSI",
+      "city": "서울",
+      "area": "용산구 한남동",
+      "grades": "Kindergarten~Grade 12",
+      "year_start": "8월",
+      "founded": 1976,
+      "system": "독일식",
+      "tests": [],
+      "steps": [
+        "방문 상담·투어",
+        "등록 양식과 서류 이메일 제출 (신분증, 사진, 출생증명서, 비자·여권, 최근 3년 성적표, 독일어 능력 증빙)",
+        "필요 시 현장 언어 평가",
+        "합격 시 전형료 납부",
+        "입학 면접"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "부모 중 한 명 이상이 외국인이면 지원할 수 있어요. 부모가 모두 한국 국적이면 자녀가 해외 1,095일 이상 거주한 증명이 필요해요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "수업 언어는 독일어예요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학생 수와 전형료 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Lycée Français de Séoul|서울프랑스학교",
+    "status": "ok",
+    "name_en": "Lycée Français de Séoul",
+    "name_ko": "서울프랑스학교",
+    "short": "LFS",
+    "country": "한국",
+    "city": "서울",
+    "area": "서초구 서래마을",
+    "website": "https://lfseoul.org/",
+    "founded": {
+      "v": 1974,
+      "src": "https://lfseoul.org/en"
+    },
+    "grades": {
+      "v": "Petite Section (age 3)–Terminale (Grade 12)",
+      "src": "https://lfseoul.org/en/apply"
+    },
+    "system": {
+      "v": "French",
+      "src": "https://lfseoul.org/en"
+    },
+    "programmes": {
+      "v": [
+        "프랑스 교육부 인가 교육과정(유치원–고교)",
+        "Baccalauréat"
+      ],
+      "src": [
+        "https://lfseoul.org/en"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": {
+      "v": "출생 연도 기준 학년 배정 (2026-27: 2020년생 CP/Grade 1, 2009년생 Terminale)",
+      "src": "https://lfseoul.org/en/apply"
+    },
+    "admission_tests": {
+      "v": [
+        "일부 지원자 가족·학생 면담",
+        "French language tests (필요 시)",
+        "중등 입학은 프랑스어 최소 B1"
+      ],
+      "src": "https://lfseoul.org/en/apply"
+    },
+    "admission_steps": {
+      "v": [
+        "조건 확인",
+        "전형료 납부",
+        "Eduka 계정 생성·지원서·서류 첨부 제출",
+        "서류 완비 시 2주 내 처리",
+        "필요 시 면담·프랑스어 시험",
+        "연중 접수(정원 내)"
+      ],
+      "src": "https://lfseoul.org/en/apply"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": {
+      "v": "수업 언어 프랑스어. 만 3세부터 프랑스어·영어·한국어 노출, 이후 한국어·독일어·스페인어 중 제3·4외국어",
+      "src": "https://lfseoul.org/en/learning-languages"
+    },
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "프랑스 교육부 인가",
+        "AEFE 협약교"
+      ],
+      "src": "https://lfseoul.org/en"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "외국인학교(외국인학교 규정 적용). 조건 1 부모 중 1명 이상 외국 여권 / 조건 2 부모 모두 한국 여권(이중국적 포함)이면 자녀가 해외 3년(연속 또는 합산 1,095일) 거주(출입국사실증명) / 조건 3 학업 지속이 어려운 귀화자 자녀. 학교 FAQ: 한국 법령상 학년별 한국 국적 학생 30% 이하, LFS는 전체적으로 이 비율에 미달해 학년별 자리가 있으면 한국 학생 지원 수용. 유효한 거주비자 필요(관광비자 불가)",
+      "src": "https://lfseoul.org/en/apply"
+    },
+    "notes": "전형료 금액·학생 수는 확인 못 함",
+    "k": {
+      "name_ko": "서울프랑스학교",
+      "short": "LFS",
+      "city": "서울",
+      "area": "서초구 서래마을",
+      "grades": "Petite Section(3세)~Terminale(12학년)",
+      "year_start": null,
+      "founded": 1974,
+      "system": "프랑스식",
+      "tests": [
+        "일부 지원자는 가족·학생 면담",
+        "필요 시 프랑스어 시험",
+        "중등 입학은 프랑스어 B1 이상"
+      ],
+      "steps": [
+        "조건 확인",
+        "전형료 납부",
+        "Eduka 계정 생성 및 지원서·서류 제출",
+        "서류 완비 시 2주 내 처리",
+        "필요 시 면담·프랑스어 시험",
+        "연중 접수 (정원 내)"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "부모 중 한 명이 외국 여권이면 지원할 수 있어요. 부모가 모두 한국 여권이면 해외 3년(1,095일) 이상 거주 증빙이 필요해요. 유효한 거주비자가 필요해요(관광비자 불가).",
+      "cutoff": "출생 연도 기준으로 학년을 배정해요 (2026-27: 2020년생 CP·1학년, 2009년생 Terminale).",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "수업 언어는 프랑스어예요. 만 3세부터 프랑스어·영어·한국어에 노출돼요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "학생 수와 전형료 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Seoul International School|성남",
+    "status": "ok",
+    "name_en": "Seoul International School",
+    "name_ko": "서울국제학교",
+    "short": "SIS",
+    "country": "한국",
+    "city": "성남",
+    "area": "수정구 복정동",
+    "website": "https://www.siskorea.org/",
+    "founded": {
+      "v": "1973 (교육부 인가 1973-06-05)",
+      "src": "https://www.siskorea.org/about/history"
+    },
+    "grades": null,
+    "system": {
+      "v": "American (AP, NGSS 등)",
+      "src": "https://www.siskorea.org/our-schools/high-school/high-school-academics"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "AP Capstone Diploma"
+      ],
+      "src": [
+        "https://www.siskorea.org/our-schools/high-school/advanced-placement",
+        "https://www.siskorea.org/our-schools/high-school/high-school-academics"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": "SIS offers 24 AP courses (전체 목록은 course guide; 확인된 일부: AP Seminar, AP Research, AP Computer Science A, AP Precalculus, AP Statistics, AP Biology, AP Chemistry, AP Environmental Science, AP Physics I, AP Physics II)",
+      "src": "https://www.siskorea.org/our-schools/high-school/advanced-placement"
+    },
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "admission test (English reading, vocabulary, listening, speaking, writing and math)"
+      ],
+      "src": "https://www.siskorea.org/legal"
+    },
+    "admission_steps": {
+      "v": [
+        "방문(선택)",
+        "자격 확인 및 증빙",
+        "지원서·여권·사진·최근 3년 성적표(영문 번역·공증)·추천서·재학증명·표준시험 점수·영어 과제 제출",
+        "전형료 납부",
+        "입학시험",
+        "합격 통보 후 서류 제출",
+        "주 모집기간 1~3월(2026년 1월 9일 오픈), 연중 지원 가능"
+      ],
+      "src": "https://www.siskorea.org/admissions/application-process/application-checklist"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": null,
+    "accreditation": {
+      "v": [
+        "WASC (1979년부터)",
+        "교육부 인가"
+      ],
+      "src": "https://www.siskorea.org/legal"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "Category 1: 부모 중 1명 이상 외국 여권(한국 국적 없음) / Category 2: 부모 모두 한국 국적이면 자녀가 해외 1,095일 이상 거주 또는 해외 학교 3년 성적표(출입국사실증명·해외 학교 성적표·재학증명). 학칙: 외국인 자녀, 외국 3년 이상 거주 국민, 귀화자 자녀 중 학교장이 인정한 학생. 법령상 내국인 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "https://www.siskorea.org/admissions/application-process"
+    },
+    "notes": "학년 범위·전형료 금액·학생 수는 이번 조사에서 확인 못 함. AP 연간 수강 가이드: 11학년 1~3, 12학년 2~4과목",
+    "k": {
+      "name_ko": "서울국제학교",
+      "short": "SIS",
+      "city": "성남",
+      "area": "수정구 복정동",
+      "grades": null,
+      "year_start": null,
+      "founded": 1973,
+      "system": "미국식",
+      "tests": [
+        "입학시험 (영어 읽기·어휘·듣기·말하기·쓰기, 수학)"
+      ],
+      "steps": [
+        "방문 (선택)",
+        "자격 확인 및 증빙 제출",
+        "지원서·여권·사진·최근 3년 성적표·추천서·재학증명·표준시험 점수·영어 과제 제출",
+        "전형료 납부",
+        "입학시험",
+        "합격 통보 후 서류 제출"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "부모 중 한 명이 외국 여권이면 지원할 수 있어요. 부모가 모두 한국 여권이면 해외 1,095일 이상 거주하거나 해외 학교 3년 성적표가 필요해요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "AP 전체 과목 목록 원문 없음 (일부만 확인)",
+        "학년 범위 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "Gyeonggi Suwon International School|수원",
+    "status": "ok",
+    "name_en": "Gyeonggi Suwon International School",
+    "name_ko": "경기수원외국인학교",
+    "short": "GSIS",
+    "country": "한국",
+    "city": "수원",
+    "area": "영통구",
+    "website": "https://www.gsis.sc.kr/",
+    "founded": {
+      "v": "2006 (개교 2006-09-18)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=34&schoolType=ST01"
+    },
+    "grades": {
+      "v": "Junior-Kindergarten–Grade 12",
+      "src": "https://www.gsis.sc.kr/admissions"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.gsis.sc.kr/programs"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.gsis.sc.kr/about/accreditation-and-affiliations",
+        "https://www.ibo.org/en/school/003708"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (August 2nd week)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=34&schoolType=ST01"
+    },
+    "age_cutoff": null,
+    "admission_tests": null,
+    "admission_steps": {
+      "v": [
+        "자격·요건 확인",
+        "학년별 생년월일 확인",
+        "필수 서류 준비",
+        "온라인 지원(OpenApply), 2026-27 공식 접수 2026-01-12 09:00 오픈"
+      ],
+      "src": "https://www.gsis.sc.kr/admissions/apply"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": {
+      "v": "Total School Capacity 885 Students (정원)",
+      "src": "https://www.gsis.sc.kr/admissions"
+    },
+    "nationalities": {
+      "v": "21+ Countries Represented",
+      "src": "https://www.gsis.sc.kr/"
+    },
+    "accreditation": {
+      "v": [
+        "IB World School",
+        "ACSI",
+        "EARCOS",
+        "KORCOS",
+        "KAIAC",
+        "College Board"
+      ],
+      "src": "https://www.gsis.sc.kr/admissions/faq"
+    },
+    "boarding": {
+      "v": "IBO 페이지 Boarding facilities: MIXED",
+      "src": "https://www.ibo.org/en/school/003708"
+    },
+    "korean_note": {
+      "v": "자격은 학생이 아닌 부모 국적 기준(초·중등교육법 제60조의2, 외국인학교 규정 제10조). A: 부모 중 1명 이상 외국 국적(한국 이중국적 제외) / B: 부모 모두 한국 여권이면 출생~입학예정일 해외 체류 총 1,095일 이상 또는 해외 인가 학교 3년(6학기, 영국식 9 Terms) 성적표 / C: 귀화 부모 자녀로 재학 학교 운영위원회 심의·교장 승인. 법령상 내국인 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "https://www.gsis.sc.kr/admissions"
+    },
+    "notes": "기독교 IB 학교. IB DP 인가 2009-04-27. 기숙 운영 여부는 학교 페이지에서 직접 확인 못 함(IBO 표기만)",
+    "k": {
+      "name_ko": "경기수원외국인학교",
+      "short": "GSIS",
+      "city": "수원",
+      "area": "영통구",
+      "grades": "Junior-Kindergarten~Grade 12",
+      "year_start": "8월",
+      "founded": 2006,
+      "system": "IB",
+      "tests": [],
+      "steps": [
+        "자격·요건 확인",
+        "학년별 생년월일 확인",
+        "필수 서류 준비",
+        "온라인 지원 (OpenApply)"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "자격은 학생이 아니라 부모 국적 기준이에요. 부모 중 한 명이 외국 국적이면 지원할 수 있고, 부모가 모두 한국 여권이면 해외 1,095일 이상 체류나 해외 인가 학교 3년 성적표가 필요해요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": null,
+      "students": "정원 885명",
+      "nationalities": "21개국 이상",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "DP 과목 목록 원문 없음"
+      ]
+    }
+  },
+  {
+    "q": "International Christian School Uijeongbu|의정부",
+    "status": "ok",
+    "name_en": "International Christian School Uijeongbu",
+    "name_ko": "국제크리스쳔학교 (의정부)",
+    "short": "ICSU",
+    "country": "한국",
+    "city": "의정부",
+    "area": "녹양동",
+    "website": "https://icsu.kr/",
+    "founded": {
+      "v": "1983 (Liberty Christian School로 설립, 교육부 학교정보 개교 1983-08)",
+      "src": "https://icsu.kr/legacy"
+    },
+    "grades": {
+      "v": "4th–12th grade (홈페이지 현재 운영 학년)",
+      "src": "https://www.icsu.kr/"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=36&schoolType=ST01"
+    },
+    "programmes": null,
+    "dp_subjects": null,
+    "ap_courses": null,
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": {
+      "v": "8월 (August 06)",
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=36&schoolType=ST01"
+    },
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "MAP Test (grades 2–12)",
+        "English proficiency screening (PreK–12)"
+      ],
+      "src": "https://www.icsu.kr/admissions"
+    },
+    "admission_steps": {
+      "v": [
+        "Student Packet 작성",
+        "최근 3년 성적표",
+        "예방접종 기록",
+        "출생증명서",
+        "여권 사본(학생·부모)",
+        "출입국사실증명(한국 학생)",
+        "외국인등록증(외국인 부모)",
+        "표준시험 결과"
+      ],
+      "src": "https://www.icsu.kr/admissions"
+    },
+    "application_fee": null,
+    "eal": null,
+    "language_policy": null,
+    "students": null,
+    "nationalities": {
+      "v": "한국 45%, 미국 35%, 중국 15%, 기타 5% (NICS 학교 소개, 연도 미표기)",
+      "src": "https://www.nics.org/schools/international-christian-school-uijeongbu"
+    },
+    "accreditation": {
+      "v": [
+        "WASC",
+        "ACSI",
+        "NICS 1호 외국인학교"
+      ],
+      "src": "https://isi.go.kr/schoolInfo/SinfoView.do?schoolId=36&schoolType=ST01"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "Category 1 부모 모두 비한국 여권·비한국계 / Category 2 부모 중 1명 이상 비한국 여권이고 한국계 / Category 3 부모 모두 한국 국적(이중국적 포함)이면 자녀가 해외 3년(1,095일) 또는 6학기 요건 충족(출생~현재 출입국사실증명). 법령상 내국인 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "https://www.icsu.kr/admissions"
+    },
+    "notes": "중요: 학교 Apply 페이지에 운영 조정으로 현재·다음 학년도 신입생 모집 중단 공지. 학교 공식 인스타그램(2026-10-26)에 2026-27학년도 종료 후 폐교 추진(교육부 승인 대기) 공지 https://www.instagram.com/p/De-9GrJgf43 / 모집 중단 출처 https://icsu.kr/apply",
+    "k": {
+      "name_ko": "국제크리스쳔학교",
+      "short": "ICSU",
+      "city": "의정부",
+      "area": "녹양동",
+      "grades": "4~12학년",
+      "year_start": "8월",
+      "founded": 1983,
+      "system": "미국식",
+      "tests": [
+        "MAP 시험 (2~12학년)",
+        "영어 능력 스크리닝 (PreK~12)"
+      ],
+      "steps": [
+        "Student Packet 작성",
+        "최근 3년 성적표 제출",
+        "예방접종 기록 제출",
+        "출생증명서 제출",
+        "학생·부모 여권 사본 제출",
+        "출입국사실증명(한국 학생) 또는 외국인등록증(외국인 부모) 제출",
+        "표준시험 결과 제출"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": "부모가 모두 한국 국적이면 자녀가 해외 3년(1,095일) 또는 6학기 요건을 충족해야 해요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": "한국 45%, 미국 35%, 중국 15%, 기타 5% (연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "홈페이지에 현재·다음 학년도 신입생 모집 중단 공지가 있어요",
+        "학교 인스타그램 공지(2026-10-26)에 2026-27학년도 종료 후 폐교 추진(교육부 승인 대기)이라고 적혀 있어요"
+      ]
+    }
+  },
+  {
+    "q": "International Christian School Pyeongtaek|평택",
+    "status": "ok",
+    "name_en": "International Christian School Pyeongtaek",
+    "name_ko": "평택국제크리스천학교",
+    "short": "ICSP",
+    "country": "한국",
+    "city": "평택",
+    "area": "송탄",
+    "website": "https://www.icsptk.org/",
+    "founded": {
+      "v": "1990 (송탄 초등 분교로 시작)",
+      "src": "https://www.icsptk.org/icsphistory"
+    },
+    "grades": {
+      "v": "Kindergarten–Grade 12",
+      "src": "https://resources.finalsite.net/images/v1769143879/icsptkorg/vdljfualjfrw57ct8ftv/25-26HSProfile.pdf"
+    },
+    "system": {
+      "v": "American (CCSS, NGSS, AERO)",
+      "src": "https://www.icsptk.org/learning"
+    },
+    "programmes": {
+      "v": [
+        "US college preparatory",
+        "AP",
+        "US High School Diploma (Standard/Honors)",
+        "North Star Academy Online 과목"
+      ],
+      "src": [
+        "https://resources.finalsite.net/images/v1769143879/icsptkorg/vdljfualjfrw57ct8ftv/25-26HSProfile.pdf",
+        "https://www.icsptk.org/learning/high-school"
+      ]
+    },
+    "dp_subjects": null,
+    "ap_courses": {
+      "v": [
+        "AP English Language & Composition",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Psychology",
+        "AP US History",
+        "AP US Government & Politics"
+      ],
+      "src": "https://resources.finalsite.net/images/v1769143879/icsptkorg/vdljfualjfrw57ct8ftv/25-26HSProfile.pdf"
+    },
+    "igcse_alevel_subjects": null,
+    "results": null,
+    "year_start": null,
+    "age_cutoff": null,
+    "admission_tests": {
+      "v": [
+        "MAP Entrance Assessment (Reading, Math; 비영어권·홈스쿨 출신 등)",
+        "WIDA Assessment (해당 시)",
+        "Admissions Interview with Principal"
+      ],
+      "src": "https://www.icsptk.org/admissions/admissions-policy"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원서",
+        "이전 학교 기록",
+        "MAP·WIDA 평가",
+        "학습지원 서류(해당 시)",
+        "교장 면접"
+      ],
+      "src": "https://www.icsptk.org/admissions/admissions-policy"
+    },
+    "application_fee": null,
+    "eal": {
+      "v": "초등: ELD(WIDA Model로 수준 판정) 제공 / 중등: 영어 낮으면 개별 심사, 하루 1교시 지원 가능 / 고등: 영어 기준 미달 시 불합격",
+      "src": "https://www.icsptk.org/admissions/admissions-policy"
+    },
+    "language_policy": null,
+    "students": null,
+    "nationalities": {
+      "v": "10+ national and ethnic backgrounds (2025-26 HS Profile)",
+      "src": "https://resources.finalsite.net/images/v1769143879/icsptkorg/vdljfualjfrw57ct8ftv/25-26HSProfile.pdf"
+    },
+    "accreditation": {
+      "v": [
+        "WASC (1991년 첫 인가)",
+        "NICS member"
+      ],
+      "src": "https://www.icsptk.org/icsphistory"
+    },
+    "boarding": null,
+    "korean_note": {
+      "v": "지원서 자격 항목: 부모 중 1명 외국 여권 / 부모 모두 비한국 여권 / 한국 국적자로 해외 3년 이상 거주 / 한국 국적 취득한 외국인 부모. 법령상 해외거주 요건 내국인은 정원 30% 이내(교육감 교육규칙으로 최대 50%)",
+      "src": "https://www.icsptk.org/admissions/apply-now"
+    },
+    "notes": "HS Profile에 \"fully accredited by both\" 뒤 기관명이 잘려 WASC 외 인증은 미확인. 전형료·학생 수 미확인",
+    "k": {
+      "name_ko": "평택국제크리스천학교",
+      "short": "ICSP",
+      "city": "평택",
+      "area": "송탄",
+      "grades": "Kindergarten~Grade 12",
+      "year_start": null,
+      "founded": 1990,
+      "system": "미국식",
+      "tests": [
+        "MAP 입학 평가 (읽기·수학)",
+        "WIDA 평가 (해당 시)",
+        "교장 인터뷰"
+      ],
+      "steps": [
+        "온라인 지원서 제출",
+        "이전 학교 기록 제출",
+        "MAP·WIDA 평가",
+        "학습지원 서류 제출 (해당 시)",
+        "교장 면접"
+      ],
+      "fee": null,
+      "eal": "초등은 WIDA 수준에 따라 영어 학습(ELD) 지원을 받아요. 중등은 영어가 낮으면 개별 심사하고, 고등은 영어 기준에 미달하면 불합격될 수 있어요.",
+      "knote": "부모 중 한 명이 외국 여권이거나 부모가 모두 비한국 여권이면 지원할 수 있어요. 한국 국적자는 해외 3년 이상 거주 증빙이 필요해요. 내국인은 정원의 30% 이내예요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": "10개 이상 국가·민족 배경 (2025-26 HS Profile)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [
+        "AP English Language & Composition",
+        "AP Calculus AB",
+        "AP Calculus BC",
+        "AP Biology",
+        "AP Chemistry",
+        "AP Psychology",
+        "AP US History",
+        "AP US Government & Politics"
+      ],
+      "uk": [],
+      "flags": [
+        "WASC 외 인증기관은 확인 안 됨",
+        "학생 수 원문 없음"
+      ]
+    }
+  }
+]

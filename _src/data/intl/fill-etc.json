@@ -1,0 +1,660 @@
+[
+ {
+  "q": "Taipei American School",
+  "founded": {
+   "v": 1949,
+   "src": "https://www.tas.edu.tw/about"
+  },
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "MANDARIN AB.",
+    "GLOB. POL",
+    "SPANISH B",
+    "LATIN",
+    "SPORTS EX SCI",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "THEATRE",
+    "HISTORY",
+    "CHINESE B",
+    "DANCE",
+    "CHINESE A LAL",
+    "JAPANESE B",
+    "WORLD RELIG.",
+    "CLASS.GREEK"
+   ],
+   "src": "https://www.ibo.org/school/000186"
+  },
+  "ap_courses": {
+   "v": [
+    "AP United States History",
+    "AP Economics",
+    "AP European History",
+    "AP World History: Modern",
+    "AP Art History",
+    "AP Psychology",
+    "AP US Government & Politics/Public Policy",
+    "AP Seminar",
+    "AP Research",
+    "AP Statistics",
+    "AP Calculus AB",
+    "AP Calculus BC",
+    "AP English Literature & Composition",
+    "AP English Language & Composition",
+    "AP Chemistry",
+    "AP Physics 1",
+    "AP Physics 2",
+    "AP Physics C (Mechanics, E & M)",
+    "AP Environmental Science",
+    "AP Biology",
+    "AP Computer Science A",
+    "AP Spanish Language & Culture",
+    "AP Spanish Literature & Culture",
+    "AP Chinese Language & Culture",
+    "AP Japanese Language & Culture",
+    "AP Latin",
+    "AP Drawing",
+    "AP 2D Art & Design",
+    "AP 3D Art & Design",
+    "AP Music Theory"
+   ],
+   "src": "https://resources.finalsite.net/images/v1740449417/taipei/fim6zxsqyvvm6vesuao5/SY2525USCourseCatalogue.pdf"
+  }
+ },
+ {
+  "q": "Taipei European School",
+  "founded": {
+   "v": "1992 (British·French·German 3개 학교가 공동 캠퍼스로 결합, High School 2002년 설립; 2003년 TES로 통합·개명)",
+   "src": "https://resources.finalsite.net/images/v1760495960/taipeieuropeanschoolcom/tzdpfdztphhct2xjwy67/2025TESProspectus_Web_1015.pdf"
+  },
+  "grades": {
+   "v": "students aged 3 to 18 years (French, German, English sections)",
+   "src": "https://www.tes.tp.edu.tw/about"
+  },
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "GERMAN A LAL",
+    "FRENCH AB.",
+    "GLOB. POL",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "THEATRE",
+    "HISTORY",
+    "KOREAN A LIT",
+    "GERMAN B",
+    "GEOGRAPHY",
+    "JAPANES A LIT",
+    "FRENCH A LIT",
+    "CHINESE B",
+    "CHINESE A LIT",
+    "SWEDISH A LIT",
+    "DUTCH A LIT",
+    "CHINESE A LAL",
+    "DANISH A LIT",
+    "REF PROJECT"
+   ],
+   "src": "https://www.ibo.org/school/001407"
+  }
+ },
+ {
+  "q": "American Embassy School New Delhi",
+  "founded": {
+   "v": 1952,
+   "src": "https://www.aes.ac.in/our-story/legacy"
+  },
+  "grades": {
+   "v": "Pre-K to Grade 12 (Elementary PK–5, Middle 6–8, High 9–12)",
+   "src": "https://www.aes.ac.in/admissions"
+  },
+  "programmes": {
+   "v": [
+    "IB DP",
+    "US High School Diploma",
+    "IDI Diploma (Institute for Design and Innovation)"
+   ],
+   "src": [
+    "https://www.aes.ac.in/learning/high-school/high-school-curriculum",
+    "https://www.ibo.org/en/school/000220"
+   ]
+  },
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "MANDARIN AB.",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "THEATRE",
+    "HISTORY",
+    "KOREAN A LIT",
+    "JAPANES A LIT",
+    "FRENCH A LIT",
+    "CHINESE B",
+    "GERMAN A LIT",
+    "CZECH A LIT",
+    "HEBREW A LIT",
+    "BENGALI A LIT",
+    "ESTONIA A LIT"
+   ],
+   "src": "https://www.ibo.org/en/school/000220"
+  }
+ },
+ {
+  "q": "Kaohsiung American School",
+  "programmes": {
+   "v": [
+    "IB MYP",
+    "IB DP",
+    "US High School Diploma"
+   ],
+   "src": [
+    "https://www.ibo.org/school/004914",
+    "https://www.kas.tw/learning-at-kas"
+   ]
+  },
+  "dp_subjects": {
+   "v": [
+    "Chinese A: Language & Literature HL/SL",
+    "English A: Language & Literature HL/SL",
+    "English A: Literature HL/SL",
+    "Chinese ab initio SL",
+    "Japanese B SL",
+    "Spanish ab initio SL",
+    "Spanish B SL",
+    "Business Management HL/SL",
+    "Economics HL/SL",
+    "Environmental Systems & Societies HL/SL",
+    "History HL/SL",
+    "Biology HL/SL",
+    "Chemistry HL/SL",
+    "Computer Science HL/SL",
+    "Physics HL/SL",
+    "Mathematics: Analysis & Approaches HL/SL",
+    "Mathematics: Applications & Interpretation HL/SL",
+    "Music HL/SL",
+    "Visual Arts HL/SL"
+   ],
+   "src": "https://www.kas.tw/wp-content/uploads/2026/12/KAS-School-Profile-2026-2027.pdf"
+  }
+ },
+ {
+  "q": "K. International School Tokyo",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "HISTORY",
+    "GEOGRAPHY",
+    "JAPANESE B",
+    "JAPANESE AB.",
+    "JAPANES A LAL"
+   ],
+   "src": "https://ibo.org/en/school/002120"
+  }
+ },
+ {
+  "q": "St. Mary's International School Tokyo",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "COMPUTER SC.",
+    "FRENCH B",
+    "CHEMISTRY",
+    "DESIGN TECH.",
+    "HISTORY",
+    "JAPANESE B",
+    "JAPANESE AB.",
+    "JAPANES A LAL"
+   ],
+   "src": "https://www.ibo.org/en/school/000134"
+  }
+ },
+ {
+  "q": "Yokohama International School",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH A LIT",
+    "MUSIC",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "MANDARIN AB.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "THEATRE",
+    "HISTORY",
+    "GEOGRAPHY",
+    "JAPANES A LIT",
+    "CHINESE B",
+    "GERMAN A LIT",
+    "SWEDISH A LIT",
+    "JAPANESE B",
+    "NORWEGI A LIT",
+    "FINNISH A LIT",
+    "JAPANESE AB.",
+    "JAPANES A LAL",
+    "DIGITAL SOC."
+   ],
+   "src": "http://www.ibo.org/school/000339"
+  }
+ },
+ {
+  "q": "Osaka International School",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "MANDARIN AB.",
+    "ENGLISH B",
+    "CHEMISTRY",
+    "HISTORY",
+    "JAPANESE B",
+    "JAPANESE AB.",
+    "JAPANES A LAL"
+   ],
+   "src": "https://www.ibo.org/en/school/000595"
+  },
+  "founded": {
+   "v": 1991,
+   "src": "http://sois.kwansei.ac.jp/osaka-international-school/about"
+  }
+ },
+ {
+  "q": "Tokyo International School",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "GLOB. POL",
+    "ENGLISH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "FRENCH A LIT",
+    "CHINESE A LIT",
+    "JAPANESE B",
+    "JAPANESE AB.",
+    "JAPANES A LAL"
+   ],
+   "src": "https://ibo.org/en/school/002638"
+  },
+  "founded": {
+   "v": "1995 (연혁 페이지; Our Story 페이지는 1994년 Pre School 개원을 시작으로 기재)",
+   "src": "https://tokyois.com/general-content"
+  }
+ },
+ {
+  "q": "Woodstock School",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "GLOB. POL",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "THEATRE",
+    "HINDI B",
+    "SPANISH A LAL",
+    "KOREAN A LIT",
+    "THAI A LIT",
+    "NEPALI A LIT",
+    "DZONGKH A LIT",
+    "KISWAHI A LIT"
+   ],
+   "src": "https://www.ibo.org/school/060325"
+  },
+  "grades": {
+   "v": "Grades 6 to 12",
+   "src": "https://www.woodstockschool.in/"
+  }
+ },
+ {
+  "q": "Kodaikanal International School",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "GLOB. POL",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENGLISH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "THEATRE",
+    "HINDI B",
+    "HISTORY",
+    "GERMAN B",
+    "GERMAN AB.",
+    "KOREAN A LAL",
+    "KOREAN B"
+   ],
+   "src": "https://ibo.org/en/school/000067"
+  },
+  "founded": {
+   "v": "1901 (Highclerc School 개교, 1901-07-01)",
+   "src": "https://www.kis.in/about-us/our-history"
+  }
+ },
+ {
+  "q": "GEMS Dubai American Academy",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH A LIT",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "GLOB. POL",
+    "ARABIC B",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "KOREAN A LIT",
+    "HINDI A LIT",
+    "FRENCH A LIT",
+    "RUSSIAN A LIT",
+    "CHINESE A LIT",
+    "GERMAN A LIT",
+    "CZECH A LIT",
+    "PERSIAN A LIT",
+    "DUTCH A LIT",
+    "ARABIC A LAL",
+    "TURKISH A LIT",
+    "DUTCH B"
+   ],
+   "src": "https://www.ibo.org/school/001375"
+  }
+ },
+ {
+  "q": "Canadian Academy Kobe",
+  "programmes": {
+   "v": [
+    "IB PYP",
+    "IB MYP",
+    "IB DP"
+   ],
+   "src": [
+    "https://www.ibo.org/school/000155"
+   ]
+  },
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "SPANISH A LIT",
+    "MUSIC",
+    "FILM",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "SPANISH B",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "THEATRE",
+    "HISTORY",
+    "GEOGRAPHY",
+    "FRENCH A LIT",
+    "JAPANESE B",
+    "JAPANESE AB.",
+    "JAPANES A LAL"
+   ],
+   "src": "https://www.ibo.org/school/000155"
+  }
+ },
+ {
+  "q": "Jumeirah English Speaking School",
+  "dp_subjects": {
+   "v": [
+    "MATH ANALYSIS",
+    "BUS MAN",
+    "BIOLOGY",
+    "MUSIC",
+    "SPANISH AB.",
+    "VISUAL ARTS",
+    "MATH APPS",
+    "PSYCHOLOGY",
+    "ENGLISH A LAL",
+    "ECONOMICS",
+    "PHYSICS",
+    "FRENCH AB.",
+    "GLOB. POL",
+    "ARABIC B",
+    "COMPUTER SC.",
+    "SPANISH B",
+    "FRENCH B",
+    "SPORTS EX SCI",
+    "ENV. AND SOC.",
+    "CHEMISTRY",
+    "ENGLISH A LIT",
+    "DESIGN TECH.",
+    "THEATRE",
+    "HISTORY",
+    "GERMAN B",
+    "GEOGRAPHY",
+    "FRENCH A LIT",
+    "RUSSIAN B",
+    "DUTCH B",
+    "ARABIC AB.",
+    "DANISH AB."
+   ],
+   "src": "https://www.ibo.org/en/school/004486"
+  }
+ },
+ {
+  "q": "British School in Tokyo",
+  "founded": {
+   "v": 1989,
+   "src": "https://www.bst.ac.jp/uniquely-bst/the-bst-difference/our-story"
+  },
+  "programmes": {
+   "v": [
+    "GCSE",
+    "IGCSE",
+    "IB DP",
+    "BST Diploma (WASC)",
+    "BTEC"
+   ],
+   "src": [
+    "https://www.bst.ac.jp/school-life/secondary-school/senior-school",
+    "https://www.bst.ac.jp/school-life/secondary-school/year-7-11",
+    "https://www.bst.ac.jp/community/news-and-events/news-and-events-post-page/~board/news-events/post/the-british-school-in-tokyo-to-deliver-ibdp-from-august-2025"
+   ]
+  },
+  "igcse_alevel_subjects": {
+   "v": [
+    "Mathematics",
+    "English Language",
+    "English Literature",
+    "Japanese",
+    "French",
+    "Mandarin (as a foreign language)",
+    "Spanish",
+    "Biology",
+    "Chemistry",
+    "Physics",
+    "Art",
+    "Business",
+    "Computer Science",
+    "Drama",
+    "Economics",
+    "Geography",
+    "History",
+    "Music",
+    "Physical Education"
+   ],
+   "src": "https://www.bst.ac.jp/documents/BST-Secondary-School-IGCSE-Options-Booklet"
+  }
+ },
+ {
+  "q": "Morrison Academy Taichung",
+  "founded": {
+   "v": 1952,
+   "src": "https://www.ma.org.tw/about-us/"
+  },
+  "grades": {
+   "v": "kindergarten through the twelfth grade (3개 캠퍼스; Taichung 고등부 grades 9-12)",
+   "src": "https://www.ma.org.tw/about-us/"
+  },
+  "ap_courses": {
+   "v": [
+    "AP Art & Design",
+    "AP Biology",
+    "AP Calculus AB",
+    "AP Chinese Language & Culture",
+    "AP Chemistry",
+    "AP English Literature & Composition",
+    "AP Microeconomics",
+    "AP Macroeconomics",
+    "AP Psychology",
+    "AP Statistics",
+    "AP U.S. History"
+   ],
+   "src": "https://taichung.ma.org.tw/wp-content/uploads/sites/2/2026/08/2027-mac-hs-profile-web-v01.pdf"
+  }
+ },
+ {
+  "q": "American School of Dubai",
+  "programmes": {
+   "v": [
+    "AP",
+    "AP Capstone Diploma"
+   ],
+   "src": [
+    "https://www.asdubai.org/learning/high-school"
+   ]
+  }
+ }
+]

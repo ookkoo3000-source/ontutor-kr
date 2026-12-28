@@ -1,0 +1,2644 @@
+[
+  {
+    "q": "American School in Japan",
+    "status": "ok",
+    "name_en": "The American School in Japan",
+    "name_ko": "아메리칸 스쿨 인 재팬(일본 미국학교)",
+    "short": "ASIJ",
+    "country": "일본",
+    "city": "도쿄",
+    "area": "조후(초후) 캠퍼스 / 나카메구로 ELC",
+    "website": "https://www.asij.ac.jp/",
+    "founded": {
+      "v": 1902,
+      "src": "https://www.asij.ac.jp/our-school/our-history"
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": "American",
+      "src": "https://www.asij.ac.jp/learning-at-asij/high-school"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "AP Capstone Diploma",
+        "US High School Diploma"
+      ],
+      "src": [
+        "https://www.asij.ac.jp/learning-at-asij/high-school"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "1734 Students (입학 페이지 커뮤니티 수치, 기준연도 미표기, 2026-12 확인)",
+      "src": "https://www.asij.ac.jp/admissions/admissions-home"
+    },
+    "nationalities": {
+      "v": "59 Countries (입학 페이지, 기준연도 미표기, 2026-12 확인)",
+      "src": "https://www.asij.ac.jp/admissions/admissions-home"
+    },
+    "accreditation": {
+      "v": [
+        "WASC"
+      ],
+      "src": "https://www.asij.ac.jp/our-school/about-asij"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "1902년 YMCA 간다에서 Tokyo School for Foreign Children으로 수업 시작. 신규 지원자 장학금·재정지원 없음, 지원서는 컨설턴트 도움 없이 직접 작성 요구(입학 페이지). AP 과목 목록·입학 시험·지원비·생일 기준은 High School Learning Framework/Admissions Guidelines 하위 페이지에 있으나 이번에 확인 못 해 null.",
+    "k": {
+      "name_ko": "아메리칸 스쿨 인 재팬",
+      "short": "ASIJ",
+      "city": "도쿄",
+      "area": "조후(초후) 캠퍼스",
+      "grades": null,
+      "year_start": null,
+      "founded": 1902,
+      "system": "미국식",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "1,734명(기준연도 미표기)",
+      "nationalities": "59개국(기준연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "British School in Tokyo",
+    "status": "ok",
+    "name_en": "The British School in Tokyo",
+    "name_ko": "브리티시 스쿨 인 도쿄(도쿄 영국학교)",
+    "short": "BST",
+    "country": "일본",
+    "city": "도쿄",
+    "area": "아자부다이 힐스 캠퍼스(Nursery–Year 6), 쇼와 캠퍼스(Year 7–13)",
+    "website": "https://www.bst.ac.jp/",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Nursery to Year 13 (aged 3 to 18)",
+      "src": "https://www.bst.ac.jp/admissions/applications"
+    },
+    "system": {
+      "v": "British",
+      "src": "https://www.bst.ac.jp/admissions/applications"
+    },
+    "programmes": {
+      "v": null,
+      "src": null
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "interview/assessment (if required)"
+      ],
+      "src": "https://www.bst.ac.jp/admissions/applications"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원(Application Review: 2월 초~6월 말)",
+        "필요 시 인터뷰/평가(Interview/assessment, 2월 말~6월 말)",
+        "입학 결정"
+      ],
+      "src": "https://www.bst.ac.jp/admissions/applications"
+    },
+    "application_fee": {
+      "v": "Application Fee 2026-2027 academic year: ¥40,000 / 2027-2028 academic year: ¥50,000",
+      "src": "https://www.bst.ac.jp/admissions/fees"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "over 65 nationalities (2026-12 확인, 기준연도 미표기)",
+      "src": "https://www.bst.ac.jp/admissions/applications"
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "설립연도, IGCSE/A Level 과목, 시험 결과는 이번에 확인 못 함. 사이트가 Cloudflare로 막혀 브라우저로 열람.",
+    "k": {
+      "name_ko": "브리티시 스쿨 인 도쿄",
+      "short": "BST",
+      "city": "도쿄",
+      "area": "아자부다이 힐스(Nursery~Year 6), 쇼와 캠퍼스(Year 7~13)",
+      "grades": "Nursery~Year 13(3~18세)",
+      "year_start": null,
+      "founded": null,
+      "system": "영국식",
+      "tests": [
+        "필요 시 인터뷰·평가"
+      ],
+      "steps": [
+        "온라인 지원(2월 초~6월 말)",
+        "필요 시 인터뷰·평가(2월 말~6월 말)",
+        "입학 결정"
+      ],
+      "fee": "2026-27학년도 ¥40,000 / 2027-28학년도 ¥50,000",
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": "65개국 이상(기준연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Nishimachi International School",
+    "status": "ok",
+    "name_en": "Nishimachi International School",
+    "name_ko": "니시마치 인터내셔널 스쿨",
+    "short": "니시마치",
+    "country": "일본",
+    "city": "도쿄",
+    "area": "미나토구 모토아자부",
+    "website": "https://www.nishimachi.ac.jp/",
+    "founded": {
+      "v": 1949,
+      "src": "https://www.nishimachi.ac.jp/about/philosophy-and-history"
+    },
+    "grades": {
+      "v": "Kindergarten (5 years old) to Grade 9",
+      "src": "https://www.nishimachi.ac.jp/admissions/admissions-criteria"
+    },
+    "system": {
+      "v": null,
+      "src": null
+    },
+    "programmes": {
+      "v": null,
+      "src": null
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "birthday cut-off is August 31. Kindergarten must be 5 years old by August 31st of the year of enrollment; Grade 1 must be 6 years old by August 31",
+      "src": "https://www.nishimachi.ac.jp/admissions/admissions-criteria"
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": "Application fee (non-refundable): ¥30,000 per applicant",
+      "src": "https://www.nishimachi.ac.jp/admissions/tuition-fees"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": "Japanese Language and Culture Program 운영",
+      "src": "https://www.nishimachi.ac.jp/"
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "고등학교 과정 없음(K–9). 1949년 마츠카타 타네(Tané Matsukata)가 아자부 가족 부지에 설립. 커리큘럼 체계·인증·학생 수는 이번에 확인 못 함.",
+    "k": {
+      "name_ko": "니시마치 인터내셔널 스쿨",
+      "short": "니시마치",
+      "city": "도쿄",
+      "area": "미나토구 모토아자부",
+      "grades": "유치원(만 5세)~9학년",
+      "year_start": null,
+      "founded": 1949,
+      "system": null,
+      "tests": [],
+      "steps": [],
+      "fee": "¥30,000/지원자(환불 불가)",
+      "eal": null,
+      "knote": null,
+      "cutoff": "8월 31일 기준 생일로 배정해요. 유치원은 8월 31일까지 만 5세, 1학년은 8월 31일까지 만 6세가 되어야 해요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": "일본어 언어·문화 프로그램을 운영해요.",
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "커리큘럼 체계가 확인되지 않아 system을 비웠어요."
+      ]
+    }
+  },
+  {
+    "q": "K. International School Tokyo",
+    "status": "ok",
+    "name_en": "K. International School Tokyo",
+    "name_ko": "K. 인터내셔널 스쿨 도쿄",
+    "short": "KIST",
+    "country": "일본",
+    "city": "도쿄",
+    "area": "고토구 시라카와",
+    "website": "https://www.kist.ed.jp/",
+    "founded": {
+      "v": "1997 (K. English College 개교), 1998년 K. International School Tokyo로 개명",
+      "src": "https://www.kist.ed.jp/about-kist/school-history/"
+    },
+    "grades": {
+      "v": "K1–G12 (PYP K1–G5, LSP G6–G8, IGCSE G9–G10, DP G11–G12)",
+      "src": "https://www.kist.ed.jp/about-kist/school-profile/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.kist.ed.jp/about-kist/school-profile/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IGCSE",
+        "IB DP"
+      ],
+      "src": [
+        "https://www.kist.ed.jp/about-kist/school-profile/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "The average score for the Class of 2026 was 42.7 out of 45 (World average: 30.9). Seven (23%) students earned a perfect 45 points. 94% of the cohort scored 40 or above.",
+      "src": "https://www.kist.ed.jp/learning-at-kist/academic-performance/"
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "G6–G8은 학교 자체 LSP 과정. 생일 기준·지원 절차·지원비는 KIST Admissions Handbook(https://www.kist.ed.jp/admissions/admissions-handbook/) 2.02~2.05 항목에 있으나 본문 추출 못 해 null. School Profile 2026-27 PDF 있음.",
+    "k": {
+      "name_ko": "K. 인터내셔널 스쿨 도쿄",
+      "short": "KIST",
+      "city": "도쿄",
+      "area": "고토구 시라카와",
+      "grades": "K1~G12",
+      "year_start": null,
+      "founded": 1997,
+      "system": "IB",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": "2026년 졸업생 평균 42.7점(만점 45, 세계 평균 30.9), 만점 7명(23%), 40점 이상 94%예요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "1997년은 전신 K. English College 개교 연도예요(1998년 현재 이름으로 개명)."
+      ]
+    }
+  },
+  {
+    "q": "St. Mary's International School Tokyo",
+    "status": "ok",
+    "name_en": "St. Mary's International School",
+    "name_ko": "세인트 메리스 인터내셔널 스쿨",
+    "short": "St. Mary's",
+    "country": "일본",
+    "city": "도쿄",
+    "area": "세타가야구 세타",
+    "website": "https://www.smis.ac.jp/",
+    "founded": {
+      "v": 1954,
+      "src": "https://www.smis.ac.jp/about-us"
+    },
+    "grades": {
+      "v": "kindergarten (Readiness Program) to grade 12",
+      "src": "https://www.smis.ac.jp/about-us"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.smis.ac.jp/about-us"
+    },
+    "programmes": {
+      "v": [
+        "IB DP"
+      ],
+      "src": [
+        "https://www.smis.ac.jp/academics/high-school/ib-diploma-programme"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "must be the appropriate age for the given grade level by September 1 (RP 5, Grade 1 6 ... Grade 11 16)",
+      "src": "https://www.smis.ac.jp/admissions/admissions-policy"
+    },
+    "admission_tests": {
+      "v": [
+        "standardized test score report (IOWA, SSAT, PSAT, etc.)",
+        "Counselor/Principal Reference",
+        "Math Teacher's Recommendation"
+      ],
+      "src": "https://www.smis.ac.jp/admissions/application-requirements"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원",
+        "최근 2년 학교 기록",
+        "현재 학년 성적표",
+        "표준화 시험 성적표",
+        "추천서",
+        "지원비 납부"
+      ],
+      "src": "https://www.smis.ac.jp/admissions/application-requirements"
+    },
+    "application_fee": {
+      "v": "An Application Fee of ¥50,000 is required with each application",
+      "src": "https://www.smis.ac.jp/admissions/application-requirements"
+    },
+    "eal": {
+      "v": "English language support is offered for students from RP through Grade 8. 11학년 이상 입학생에게는 영어 지원 없음 (IB DP 특성상)",
+      "src": "https://www.smis.ac.jp/admissions/admissions-policy"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "WASC",
+        "CIS"
+      ],
+      "src": "https://www.smis.ac.jp/about-us"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "남학교(지원 요건 문구 \"your son\"). 12학년 입학 지원 불가. 1971년 세타가야 현 위치로 이전. DP 과목 목록 미확인.",
+    "k": {
+      "name_ko": "세인트 메리스 인터내셔널 스쿨",
+      "short": "St. Mary's",
+      "city": "도쿄",
+      "area": "세타가야구 세타",
+      "grades": "Kindergarten(Readiness Program)~Grade 12",
+      "year_start": null,
+      "founded": 1954,
+      "system": "IB",
+      "tests": [
+        "표준화 시험 성적표(IOWA, SSAT, PSAT 등)",
+        "카운슬러·교장 추천서",
+        "수학 교사 추천서"
+      ],
+      "steps": [
+        "온라인 지원",
+        "최근 2년 학교 기록 제출",
+        "현 학년 성적표 제출",
+        "표준화 시험 성적표 제출",
+        "추천서 제출",
+        "지원비 납부"
+      ],
+      "fee": "¥50,000(지원서마다 필요)",
+      "eal": "RP~8학년 학생에게 영어 지원이 있어요. 11학년 이상 입학생에게는 영어 지원이 없어요(IB DP 특성상).",
+      "knote": null,
+      "cutoff": "9월 1일까지 해당 학년 나이에 맞아야 해요(RP 5세, 1학년 6세 ... 11학년 16세).",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Seisen International School",
+    "status": "ok",
+    "name_en": "Seisen International School",
+    "name_ko": "세이센 인터내셔널 스쿨",
+    "short": "세이센",
+    "country": "일본",
+    "city": "도쿄",
+    "area": "세타가야구 요가",
+    "website": "https://www.seisen.com/",
+    "founded": {
+      "v": "1962 (유치원 이전·개설), 1972년 요가 현 위치 수업 시작",
+      "src": "https://www.seisen.com/about/history"
+    },
+    "grades": {
+      "v": "Kindergarten (Ages 2-5) to Grade 12",
+      "src": "https://www.seisen.com/academics/school-profile"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.seisen.com/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "Seisen High School Diploma"
+      ],
+      "src": [
+        "https://www.seisen.com/academics/school-profile",
+        "https://www.seisen.com/"
+      ]
+    },
+    "dp_subjects": {
+      "v": [
+        "English A Literature",
+        "English A Language & Literature",
+        "Japanese A Language and Literature",
+        "School-Supported Self-Taught Language",
+        "Japanese B",
+        "French B",
+        "Spanish B",
+        "Spanish Ab Initio",
+        "Economics",
+        "Geography",
+        "History",
+        "Psychology",
+        "Biology",
+        "Chemistry",
+        "Environmental Systems & Societies",
+        "Physics",
+        "Computer Science",
+        "Mathematics: Analysis and Approaches",
+        "Mathematics: Applications and Interpretation",
+        "Music",
+        "Visual Arts"
+      ],
+      "src": "https://www.seisen.com/academics/school-profile"
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "high school has 196 students out of a total K-12 population of 700 students (School Profile 2026-27)",
+      "src": "https://www.seisen.com/academics/school-profile"
+    },
+    "nationalities": {
+      "v": "over 40 nationalities (School Profile 2026-27)",
+      "src": "https://www.seisen.com/academics/school-profile"
+    },
+    "accreditation": {
+      "v": [
+        "CIS",
+        "NEASC"
+      ],
+      "src": "https://www.seisen.com/academics/school-profile"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "가톨릭 여학교(Catholic school for girls). 1988년 첫 IB Diploma 수여. 9~10학년은 MYP. GPA·석차 미산출. 입학 절차·지원비·생일 기준은 확인 못 함.",
+    "k": {
+      "name_ko": "세이센 인터내셔널 스쿨",
+      "short": "세이센",
+      "city": "도쿄",
+      "area": "세타가야구 요가",
+      "grades": "유치원(2~5세)~12학년",
+      "year_start": null,
+      "founded": 1962,
+      "system": "IB",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": "고등부 196명, 전체 K~12학년 700명(School Profile 2026-27)",
+      "nationalities": "40개국 이상(School Profile 2026-27)",
+      "results": null,
+      "langp": null,
+      "dp": [
+        "English A Literature",
+        "English A Language & Literature",
+        "Japanese A Language and Literature",
+        "School-Supported Self-Taught Language",
+        "Japanese B",
+        "French B",
+        "Spanish B",
+        "Spanish Ab Initio",
+        "Economics",
+        "Geography",
+        "History",
+        "Psychology",
+        "Biology",
+        "Chemistry",
+        "Environmental Systems & Societies",
+        "Physics",
+        "Computer Science",
+        "Mathematics: Analysis and Approaches",
+        "Mathematics: Applications and Interpretation",
+        "Music",
+        "Visual Arts"
+      ],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "1962년은 유치원 개설 기준이에요. 1972년 요가 현 위치에서 수업을 시작했다는 기록도 있어요."
+      ]
+    }
+  },
+  {
+    "q": "Yokohama International School",
+    "status": "ok",
+    "name_en": "Yokohama International School",
+    "name_ko": "요코하마 인터내셔널 스쿨",
+    "short": "YIS",
+    "country": "일본",
+    "city": "요코하마",
+    "area": "나카구 야마테",
+    "website": "https://yis.ac.jp/",
+    "founded": {
+      "v": "October 27, 1924",
+      "src": "https://yis.ac.jp/about-us/history-legacy/"
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://yis.ac.jp/about-us/history-legacy/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IGCSE",
+        "IB DP"
+      ],
+      "src": [
+        "https://yis.ac.jp/about-us/history-legacy/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": [
+        "지원서 제출",
+        "학교 기록 제출",
+        "비공개 추천서(confidential recommendations)",
+        "지원비 납부"
+      ],
+      "src": "https://yis.ac.jp/admissions/admissions-faqs/"
+    },
+    "application_fee": {
+      "v": "non-refundable application fee of ¥50,000",
+      "src": "https://yis.ac.jp/admissions/admissions-faqs/"
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": "over 49 student nationalities (역사 페이지, 기준연도 미표기)",
+      "src": "https://yis.ac.jp/about-us/history-legacy/"
+    },
+    "accreditation": {
+      "v": [
+        "ECIS(현 CIS)",
+        "NEASC"
+      ],
+      "src": "https://yis.ac.jp/about-us/history-legacy/"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "국적 무관 지원 가능. 일본 국적 학생은 주로 해외 비일본계 학교나 일본 내 인증 국제학교에서 교육받은 경우 지원 자격. 원문: Regardless of nationality, we require one residing parent to be able to orally communicate with the school without any assistance for all school matters. HOW IS GRADE PLACEMENT DETERMINED? DOES YIS OF",
+      "src": "https://yis.ac.jp/admissions/admissions-faqs/"
+    },
+    "notes": "1986년 A Level을 폐지하고 IB DP 도입, 1990년대 9~10학년 IGCSE 도입, 2001년 PYP 인가(역사 페이지). 현재 MYP 여부는 확인 못 함. 1991년 ECIS·NEASC 이중 인증.",
+    "k": {
+      "name_ko": "요코하마 인터내셔널 스쿨",
+      "short": "YIS",
+      "city": "요코하마",
+      "area": "나카구 야마테",
+      "grades": null,
+      "year_start": null,
+      "founded": 1924,
+      "system": "IB",
+      "tests": [],
+      "steps": [
+        "지원서 제출",
+        "학교 기록 제출",
+        "비공개 추천서 제출",
+        "지원비 납부"
+      ],
+      "fee": "¥50,000(환불 불가)",
+      "eal": null,
+      "knote": "국적과 관계없이 지원할 수 있어요. 학교와 행정 업무를 도움 없이 말로 소통할 수 있는 거주 학부모 한 명이 필요해요.",
+      "cutoff": null,
+      "students": null,
+      "nationalities": "49개국 이상(기준연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "korean_note 원문 끝부분이 잘려 있어 앞부분만 옮겼어요."
+      ]
+    }
+  },
+  {
+    "q": "Canadian Academy Kobe",
+    "status": "ok",
+    "name_en": "Canadian Academy",
+    "name_ko": "캐나디안 아카데미(고베)",
+    "short": "CA",
+    "country": "일본",
+    "city": "고베",
+    "area": "히가시나다구 롯코 아일랜드(Koyo-cho Naka)",
+    "website": "https://www.canacad.ac.jp/",
+    "founded": {
+      "v": "Opened in 1913 (1917년 Canadian Academy로 개명)",
+      "src": "https://www.canacad.ac.jp/discovering/our-history"
+    },
+    "grades": {
+      "v": "PreK-Grade 12",
+      "src": "https://www.canacad.ac.jp/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.canacad.ac.jp/joining/admissions-faq"
+    },
+    "programmes": {
+      "v": null,
+      "src": null
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "Admissions Interview"
+      ],
+      "src": "https://www.canacad.ac.jp/joining/apply"
+    },
+    "admission_steps": {
+      "v": [
+        "Online Application",
+        "Supporting Documents",
+        "School Reference",
+        "Application Fee",
+        "Admissions Interview",
+        "Acceptance of Offer"
+      ],
+      "src": "https://www.canacad.ac.jp/joining/apply"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "English as an Additional Language 지원 페이지 운영",
+      "src": "https://www.canacad.ac.jp/learning/student-support-eal-sen/english-as-an-additional-language"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "CIS",
+        "WASC"
+      ],
+      "src": "https://www.canacad.ac.jp/joining/apply"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.canacad.ac.jp/discovering/our-history"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "기숙 프로그램 1929년 시작(아시아에서 가장 오래된 기숙 프로그램 중 하나라고 학교 설명). 지원은 입학 1년 전부터 가능. IB 개설 프로그램 세부·지원비 금액은 확인 못 함.",
+    "k": {
+      "name_ko": "캐나디안 아카데미 고베",
+      "short": "CA",
+      "city": "고베",
+      "area": "히가시나다구 롯코 아일랜드",
+      "grades": "PreK~Grade 12",
+      "year_start": null,
+      "founded": 1913,
+      "system": "IB",
+      "tests": [
+        "입학 면접"
+      ],
+      "steps": [
+        "온라인 지원",
+        "서류 제출",
+        "학교 추천서 제출",
+        "지원비 납부",
+        "입학 면접",
+        "입학 제안 수락"
+      ],
+      "fee": null,
+      "eal": "EAL(추가 언어로서의 영어) 지원 페이지를 운영해요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Osaka International School",
+    "status": "ok",
+    "name_en": "Osaka International School of Kwansei Gakuin",
+    "name_ko": "오사카 인터내셔널 스쿨(간세이가쿠인)",
+    "short": "OIS",
+    "country": "일본",
+    "city": "오사카부 미노오",
+    "area": "센리 (센리 국제학교 SIS와 같은 캠퍼스)",
+    "website": "https://sois.kwansei.ac.jp/osaka-international-school",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "KA to Grade 12",
+      "src": "https://sois.kwansei.ac.jp/osaka-international-school/admissions/fees"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://sois.kwansei.ac.jp/osaka-international-school/about/the-two-schools"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://sois.kwansei.ac.jp/osaka-international-school/about/the-two-schools",
+        "https://sois.kwansei.ac.jp/osaka-international-school/admissions/overview"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "WASC"
+      ],
+      "src": "https://sois.kwansei.ac.jp/osaka-international-school/about/the-two-schools"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "간세이가쿠인 재단 소속. 같은 캠퍼스의 Senri International School(SIS)은 일본 문부과학성 과정. 2026-2027 KA–Grade 5 연간 수업료 ¥2,270,000(+PTA ¥5,000). 옛 도메인 senri.ed.jp는 sois.kwansei.ac.jp로 이동. 설립연도·지원비·입학 시험은 확인 못 함.",
+    "k": {
+      "name_ko": "오사카 인터내셔널 스쿨 간세이가쿠인",
+      "short": "OIS",
+      "city": "오사카부 미노오",
+      "area": "센리",
+      "grades": "KA~Grade 12",
+      "year_start": null,
+      "founded": null,
+      "system": "IB",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Tokyo International School",
+    "status": "ok",
+    "name_en": "Tokyo International School",
+    "name_ko": "도쿄 인터내셔널 스쿨",
+    "short": "TIS",
+    "country": "일본",
+    "city": "도쿄",
+    "area": "미나토구 다카나와 게이트웨이(새 캠퍼스)",
+    "website": "https://tokyois.com/",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "K to Grade 12 (Grade 12 is scheduled to open in SY 2026-2027)",
+      "src": "https://tokyois.com/learning/dp/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://tokyois.com/learning/dp/"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP"
+      ],
+      "src": [
+        "https://tokyois.com/learning/dp/",
+        "https://tokyois.com/admissions-tours/faq/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "The birthday cut-off date at TIS is August 31st. (2026-2027: Kindergarten 5 by Aug. 31 ... Grade 11 16 by Aug. 31, 2026; Entry into G12 is not accepted)",
+      "src": "https://tokyois.com/admissions/"
+    },
+    "admission_tests": {
+      "v": [
+        "Kindergarten: informal screening sessions (1~2월)",
+        "Pre-School Assessment Form (K)",
+        "Grade 1–11: assessments only when deemed necessary"
+      ],
+      "src": "https://tokyois.com/admissions-tours/faq/"
+    },
+    "admission_steps": {
+      "v": [
+        "Submit Online Application",
+        "Submit Supporting Documents",
+        "Admissions Team Review",
+        "Admissions Decision"
+      ],
+      "src": "https://tokyois.com/admissions/"
+    },
+    "application_fee": {
+      "v": "Application Fee ¥30,000 (One-Time Fee, non-refundable, New Students Only)",
+      "src": "https://tokyois.com/school-fees/"
+    },
+    "eal": {
+      "v": "Yes, EAL program offered (단, 일본 국적 학생 중 EAL이 필요한 학생은 받지 않음)",
+      "src": "https://tokyois.com/admissions-tours/faq/"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "500+ students (기준연도 미표기, 2026-12 확인)",
+      "src": "https://tokyois.com/admissions/"
+    },
+    "nationalities": {
+      "v": "70 nationalities (기준연도 미표기)",
+      "src": "https://tokyois.com/admissions/"
+    },
+    "accreditation": {
+      "v": [
+        "CIS",
+        "NEASC"
+      ],
+      "src": "https://tokyois.com/learning/dp/"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "국적별 인원 제한으로 다양성 유지. 학급 정원 최대 22명. 새 캠퍼스 TAKANAWA GATEWAY로 이전 중. 설립연도 미확인.",
+    "k": {
+      "name_ko": "도쿄 인터내셔널 스쿨",
+      "short": "TIS",
+      "city": "도쿄",
+      "area": "미나토구 다카나와 게이트웨이(새 캠퍼스)",
+      "grades": "K~Grade 12(12학년은 2026-27 개설 예정)",
+      "year_start": null,
+      "founded": null,
+      "system": "IB",
+      "tests": [
+        "유치원: 비공식 선별 면담(1~2월)",
+        "유치원 사전 평가 양식",
+        "1~11학년: 필요하다고 판단될 때만 평가"
+      ],
+      "steps": [
+        "온라인 지원",
+        "서류 제출",
+        "입학팀 검토",
+        "입학 결정"
+      ],
+      "fee": "¥30,000(1회, 환불 불가, 신입생만)",
+      "eal": "EAL 프로그램이 있어요. 단, 일본 국적 학생 중 EAL이 필요한 학생은 받지 않아요.",
+      "knote": "국적별 인원 제한이 있어 학생 구성의 다양성을 유지해요.",
+      "cutoff": "생일 기준일은 8월 31일이에요. 2026-27학년도 유치원은 8월 31일까지 만 5세가 되어야 해요.",
+      "students": "500명 이상(기준연도 미표기)",
+      "nationalities": "70개국(기준연도 미표기)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "12학년은 2026-27학년도에 개설 예정이라고 하면서 12학년 신규 입학은 받지 않는다고 적혀 있어요. 확인이 필요해요."
+      ]
+    }
+  },
+  {
+    "q": "Taipei American School",
+    "status": "ok",
+    "name_en": "Taipei American School",
+    "name_ko": "타이베이 미국학교",
+    "short": "TAS",
+    "country": "대만",
+    "city": "타이베이",
+    "area": "스린구 중산북로 6단",
+    "website": "https://www.tas.edu.tw/",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "PreK to Grade 12 (learners aged 4-18)",
+      "src": "https://www.tas.edu.tw/admissions"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://www.tas.edu.tw/about"
+    },
+    "programmes": {
+      "v": [
+        "IB DP",
+        "AP",
+        "AP Capstone Diploma"
+      ],
+      "src": [
+        "https://www.tas.edu.tw/admissions",
+        "https://www.tas.edu.tw/about/accreditation"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "WASC"
+      ],
+      "src": "https://www.tas.edu.tw/about/accreditation"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "IB Diploma와 AP 과정 병행. College Board 공식 AP·AP Capstone 제공 학교, PSAT·SAT 시험장(재학생 한정). 설립연도·지원 자격(외국 여권 요건)·지원비·과목 목록은 이번에 확인 못 함(사이트 Cloudflare 차단, 하위 페이지 fs/pages 형식).",
+    "k": {
+      "name_ko": "타이베이 미국학교",
+      "short": "TAS",
+      "city": "타이베이",
+      "area": "스린구 중산북로 6단",
+      "grades": "PreK~Grade 12(4~18세)",
+      "year_start": null,
+      "founded": null,
+      "system": "미국식",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Taipei European School",
+    "status": "ok",
+    "name_en": "Taipei European School",
+    "name_ko": "타이베이 유러피언 스쿨",
+    "short": "TES",
+    "country": "대만",
+    "city": "타이베이",
+    "area": "스린구 젠예로",
+    "website": "https://www.tes.tp.edu.tw/",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": "Mixed (British Section + French Section + German Section, 고등부 IB)",
+      "src": "https://www.tes.tp.edu.tw/about/accreditation"
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "IB DP",
+        "IB CP"
+      ],
+      "src": [
+        "https://www.tes.tp.edu.tw/the-british-section/high-school-ib-diploma-ibdp-ib-careers-path-ibcp"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "CIS",
+        "WASC",
+        "IB",
+        "DAS (Deutsche Auslandsschulen International)",
+        "AEFE",
+        "FOBISIA"
+      ],
+      "src": "https://www.tes.tp.edu.tw/about/accreditation"
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "영국·프랑스·독일 섹션이 합쳐진 학교. British Secondary는 IB MYP, High School은 IB DP와 IB CP. 2007년 primary 캠퍼스 완공. 설립연도(학교 이야기 페이지에 1992년 TBS 모금 등 언급)와 입학 절차·지원비는 확인 못 함. 기존 도메인 taipeieuropeanschool.com 접속 실패, 현재 공식 도메인 tes.tp.edu.tw.",
+    "k": {
+      "name_ko": "타이베이 유러피언 스쿨",
+      "short": "TES",
+      "city": "타이베이",
+      "area": "스린구 젠예로",
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": "복합",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Kaohsiung American School",
+    "status": "ok",
+    "name_en": "Kaohsiung American School",
+    "name_ko": "가오슝 미국학교",
+    "short": "KAS",
+    "country": "대만",
+    "city": "가오슝",
+    "area": null,
+    "website": "https://www.kas.tw/",
+    "founded": {
+      "v": "1989 (16 K–8 students로 개교)",
+      "src": "https://www.kas.tw/about-us/our-campus/"
+    },
+    "grades": {
+      "v": "PreKindergarten–Grade 12",
+      "src": "https://www.kas.tw/admissions/"
+    },
+    "system": {
+      "v": "American",
+      "src": "https://www.kas.tw/admissions/"
+    },
+    "programmes": {
+      "v": [
+        "IB DP"
+      ],
+      "src": [
+        "https://www.kas.tw/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "Pre-K: four years old by September 1st; Kindergarten: five years old by September 1st; Grade 1: six years old by September 1st of the school year",
+      "src": "https://www.kas.tw/admissions/"
+    },
+    "admission_tests": {
+      "v": [
+        "English proficiency exam (grades 3-12, required before acceptance)"
+      ],
+      "src": "https://www.kas.tw/admissions/"
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": "Assessment Fee (if required for new applicants) NT$5,000; Registration Fee NT$35,000 (2026-2027)",
+      "src": "https://www.kas.tw/admissions/"
+    },
+    "eal": {
+      "v": "PK-2는 영어 유창성 불필요하나 ELL 자리 제한. 3-12학년은 영어 읽기·쓰기 가능해야 영어 시험 통과 가능. 8-12학년은 학술 영어 필요.",
+      "src": "https://www.kas.tw/admissions/"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "The ROC government and KAS require that all students hold a valid foreign passport.",
+      "src": "https://www.kas.tw/admissions/"
+    },
+    "notes": "홈페이지에 ibo.org 링크가 있어 IB 학교로 보이나 IB DP 개설 여부는 ibo.org에서 재확인 필요. 2026-2027 학기당 수업료 PK–G5 NT$243,150, G6–8 NT$271,900, G9–12 NT$291,850.",
+    "k": {
+      "name_ko": "가오슝 미국학교",
+      "short": "KAS",
+      "city": "가오슝",
+      "area": null,
+      "grades": "PreK~Grade 12",
+      "year_start": null,
+      "founded": 1989,
+      "system": "미국식",
+      "tests": [
+        "영어 능력 시험(3~12학년, 입학 전 필수)"
+      ],
+      "steps": [],
+      "fee": "평가비 NT$5,000(필요 시), 등록비 NT$35,000(2026-2027)",
+      "eal": "PK~2학년은 영어 유창성이 필요 없지만 ELL 자리가 제한돼요. 3~12학년은 영어로 읽고 쓸 수 있어야 영어 시험을 통과할 수 있어요. 8~12학년은 학술 영어가 필요해요.",
+      "knote": "대만 정부와 KAS는 모든 학생이 유효한 외국 여권을 가져야 한다고 요구해요.",
+      "cutoff": "9월 1일까지 Pre-K는 만 4세, 유치원은 만 5세, 1학년은 만 6세가 되어야 해요.",
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "IB 학교로 보이지만 IB DP 개설 여부는 ibo.org에서 재확인이 필요해요."
+      ]
+    }
+  },
+  {
+    "q": "Morrison Academy Taichung",
+    "status": "ok",
+    "name_en": "Morrison Academy (Taichung campus)",
+    "name_ko": "모리슨 아카데미 타이중",
+    "short": "모리슨",
+    "country": "대만",
+    "city": "타이중",
+    "area": "베이툰구 쓰핑로(본교)",
+    "website": "https://www.ma.org.tw/",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": "American (Christian)",
+      "src": "https://www.ma.org.tw/admissions/"
+    },
+    "programmes": {
+      "v": [
+        "AP",
+        "US High School Diploma"
+      ],
+      "src": [
+        "https://www.ma.org.tw/academics/high-school/overview/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": "Taichung 97 Courses, 8 AP (과목명 미기재)",
+      "src": "https://www.ma.org.tw/academics/high-school/overview/"
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "Total Students: 920 (Taipei 318, Taichung 367, Kaohsiung 235), Last Updated: August 2026",
+      "src": "https://www.ma.org.tw/about-us/facts-figures/"
+    },
+    "nationalities": {
+      "v": "By Nationality USA 54%, Canada 12%, Australia 6%, South Korea 4%, Other 24% (August 2026)",
+      "src": "https://www.ma.org.tw/about-us/facts-figures/"
+    },
+    "accreditation": {
+      "v": [
+        "ACSI",
+        "WASC"
+      ],
+      "src": "https://www.ma.org.tw/about-us/accreditation/"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.ma.org.tw/admissions/"
+    },
+    "korean_note": {
+      "v": "지원 자격: Students must hold a current passport from a country other than the Republic of China, the People’s Republic of China, Hong Kong, or Macau. A Hong Kong/Macau passport holder may qualify if a parent also holds a Hong Kong/Macau passport and has legal working status in Taiwan. A PRC passpo",
+      "src": "https://www.ma.org.tw/admissions/"
+    },
+    "notes": "기독교 학교. 타이베이·타이중·가오슝 3개 캠퍼스, 타이중 기숙사(Taichung Dorms) 있음. WASC 첫 인증 1977-06-24, ACSI 1998-06-01. 한국 국적 학생 비율 4%(2026-08). 도메인이 mca.org.tw에서 ma.org.tw로 이동. 설립연도는 역사 페이지에 1956년 Morrison Christian Association 정관 채택만 확인, 정확한 개교연도는 null.",
+    "k": {
+      "name_ko": "모리슨 아카데미 타이중",
+      "short": "모리슨",
+      "city": "타이중",
+      "area": "베이툰구 쓰핑로(본교)",
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": "미국식",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": "대만·중국·홍콩·마카오 이외 국가의 현행 여권이 있어야 해요.",
+      "cutoff": null,
+      "students": "920명(타이베이 318, 타이중 367, 가오슝 235, 2026년 8월 기준)",
+      "nationalities": "미국 54%, 캐나다 12%, 호주 6%, 한국 4%, 기타 24%(2026년 8월 기준)",
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "korean_note 원문이 중간에 잘려 있어 앞부분만 옮겼어요.",
+        "AP 과목명이 없어 ap를 비웠어요."
+      ]
+    }
+  },
+  {
+    "q": "Kodaikanal International School",
+    "status": "ok",
+    "name_en": "Kodaikanal International School",
+    "name_ko": "코다이카날 국제학교",
+    "short": "KIS",
+    "country": "인도",
+    "city": "코다이카날(타밀나두)",
+    "area": null,
+    "website": "https://www.kis.in/",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "Nursery–Grade 12 (PYP Nursery-Grade 5, MYP Grades 6-10, DP Grades 11-12)",
+      "src": "https://www.kis.in/"
+    },
+    "system": {
+      "v": "IB",
+      "src": "https://www.kis.in/academics/ib-diploma-programme-grades-11-12"
+    },
+    "programmes": {
+      "v": [
+        "IB PYP",
+        "IB MYP",
+        "IB DP",
+        "AP"
+      ],
+      "src": [
+        "https://www.kis.in/",
+        "https://www.kis.in/academics/ib-diploma-programme-grades-11-12"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "English as a Second Language (ESL) 프로그램 운영",
+      "src": "https://www.kis.in/academics/signature-programs/english-as-a-second-language-esl"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": [
+        "IB",
+        "AIU (Association of Indian Universities)",
+        "NEASC",
+        "CIS (member since 2015)"
+      ],
+      "src": "https://www.kis.in/about-us/accreditations"
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.kis.in/"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "기숙학교(Residential). 1900-06-01 첫 Kodaikanal Conference에서 교사·건물 마련 위원회 설립(역사 페이지), 정확한 개교연도는 미확인. 1976년 IB Diploma 도입, 인도 최초 IB·국제학교라고 학교 설명. 메뉴에 Advanced Placement Program 페이지 있음. 지원비·입학 절차 본문은 추출 못 함.",
+    "k": {
+      "name_ko": "코다이카날 국제학교",
+      "short": "KIS",
+      "city": "코다이카날(타밀나두)",
+      "area": null,
+      "grades": "Nursery~Grade 12",
+      "year_start": null,
+      "founded": null,
+      "system": "IB",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": "ESL(제2언어로서의 영어) 프로그램을 운영해요.",
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "Woodstock School",
+    "status": "ok",
+    "name_en": "Woodstock School",
+    "name_ko": "우드스탁 스쿨",
+    "short": "우드스탁",
+    "country": "인도",
+    "city": "무수리(우타라칸드)",
+    "area": "랜도어",
+    "website": "https://www.woodstockschool.in/",
+    "founded": {
+      "v": 1854,
+      "src": "https://www.woodstockschool.in/about/history/"
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": "Mixed (US Curriculum + IB)",
+      "src": "https://www.woodstockschool.in/curriculum/"
+    },
+    "programmes": {
+      "v": [
+        "IB MYP",
+        "IB DP",
+        "US High School Diploma"
+      ],
+      "src": [
+        "https://www.woodstockschool.in/curriculum/",
+        "https://www.woodstockschool.in/admissions-faqs/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "A beginner EAL Programme is available for students in Grades 5 to 7 (EAL 교실 수업 위주)",
+      "src": "https://www.woodstockschool.in/esl/"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "Woodstock typically has 500 students in total (학급당 보통 10~20명)",
+      "src": "https://www.woodstockschool.in/admissions-faqs/"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": true,
+      "src": "https://www.woodstockschool.in/about/history/"
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "학교 설명상 인도 최초 국제 기숙학교. MYP는 2017년 7월 Grades 6-8부터 도입, 2019년 5월 IB 인증. 학위 경로: US Diploma+IB Diploma, US Diploma+IB Courses 등(curriculum/diploma-pathways). 학교는 유학원·에이전트 이용을 강하게 권하지 않음(FAQ). 지원비·시험·DP 과목은 IB Diploma Courses 페이지에 있으나 미추출.",
+    "k": {
+      "name_ko": "우드스탁 스쿨",
+      "short": "우드스탁",
+      "city": "무수리(우타라칸드)",
+      "area": "랜도어",
+      "grades": null,
+      "year_start": null,
+      "founded": 1854,
+      "system": "복합",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": "5~7학년 초급 EAL 프로그램이 있어요(주로 EAL 교실 수업).",
+      "knote": null,
+      "cutoff": null,
+      "students": "보통 500명 정도(기준연도 미표기)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  },
+  {
+    "q": "American Embassy School New Delhi",
+    "status": "ok",
+    "name_en": "American Embassy School of New Delhi",
+    "name_ko": "뉴델리 미국대사관학교",
+    "short": "AES",
+    "country": "인도",
+    "city": "뉴델리",
+    "area": "찬나키야푸리",
+    "website": "https://www.aes.ac.in/",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": null,
+      "src": null
+    },
+    "system": {
+      "v": "American",
+      "src": "https://www.aes.ac.in/"
+    },
+    "programmes": {
+      "v": null,
+      "src": null
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "공식 사이트(Cloudflare 차단, 브라우저 열람)의 Admissions Guidelines 페이지는 General Entry Requirements, Nationality Guidelines, Priority Categories for Admissions, EAL 항목이 접힌 메뉴로만 보여 본문 추출 실패. 홈페이지 하단에 IB 링크 있음. 대부분 항목 null, 재조사 필요.",
+    "k": {
+      "name_ko": "뉴델리 미국대사관학교",
+      "short": null,
+      "city": "뉴델리",
+      "area": "찬나키야푸리",
+      "grades": null,
+      "year_start": null,
+      "founded": null,
+      "system": "미국식",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": null,
+      "students": null,
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "입학 요건 페이지를 읽지 못해 대부분 비웠어요. 재확인이 필요해요."
+      ]
+    }
+  },
+  {
+    "q": "American School of Dubai",
+    "status": "ok",
+    "name_en": "American School of Dubai",
+    "name_ko": "두바이 미국학교",
+    "short": "ASD",
+    "country": "아랍에미리트",
+    "city": "두바이",
+    "area": "알바르샤 1",
+    "website": "https://www.asdubai.org/",
+    "founded": {
+      "v": "Established in 1966 (Dubai Petroleum Company가 설립)",
+      "src": "https://www.asdubai.org/about/history"
+    },
+    "grades": {
+      "v": "PreK through Grade 12",
+      "src": "https://www.asdubai.org/admissions/admission-policies"
+    },
+    "system": {
+      "v": "American (standards-based U.S. curricular program)",
+      "src": "https://www.asdubai.org/admissions/admission-policies"
+    },
+    "programmes": {
+      "v": null,
+      "src": null
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": null,
+      "src": null
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": [
+        "EAL screening (Grades 1-12 비영어권 학교 출신 필수)",
+        "Character Assessment",
+        "Teacher Recommendations",
+        "Introductory Video",
+        "standardized testing"
+      ],
+      "src": "https://www.asdubai.org/admissions/admission-policies"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 지원",
+        "성적표·표준화시험 자료(영어 외 문서는 공식 번역)",
+        "교사 추천서",
+        "Character Assessment",
+        "소개 영상",
+        "9–12학년 공식 성적표 제출"
+      ],
+      "src": "https://www.asdubai.org/admissions/application-process"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "PreK–Grade 12 지원자 중 영어 학교 출신이 아니면 EAL screening 필수(1–12학년은 입학 결정 전 의무)",
+      "src": "https://www.asdubai.org/admissions/admission-policies"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "over 2,000 students (역사 페이지, 기준연도 미표기)",
+      "src": "https://www.asdubai.org/about/history"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "Australia, New Zealand, Japan, Korea, India 등 학사력이 다른 학교에서 전학하는 학생은 같은 학년으로 이어서 배정(continue in the same grade level)",
+      "src": "https://www.asdubai.org/admissions/admission-policies"
+    },
+    "notes": "국적 무관 지원. 2학기제. AP/IB 개설 여부와 지원비는 이번에 확인 못 함.",
+    "k": {
+      "name_ko": "두바이 미국학교",
+      "short": "ASD",
+      "city": "두바이",
+      "area": "알바르샤 1",
+      "grades": "PreK~Grade 12",
+      "year_start": null,
+      "founded": 1966,
+      "system": "미국식",
+      "tests": [
+        "EAL 선별 검사(비영어권 학교 출신은 1~12학년 필수)",
+        "인성 평가",
+        "교사 추천서",
+        "소개 영상",
+        "표준화 시험"
+      ],
+      "steps": [
+        "온라인 지원",
+        "성적표와 표준화 시험 자료 제출(영어 외 서류는 공식 번역 필요)",
+        "교사 추천서 제출",
+        "인성 평가",
+        "소개 영상 제출",
+        "9~12학년은 공식 성적표 제출"
+      ],
+      "fee": null,
+      "eal": "PreK~12학년 지원자 중 영어 학교 출신이 아니면 EAL 선별 검사가 필수예요. 1~12학년은 입학 결정 전에 꼭 받아야 해요.",
+      "knote": "호주, 뉴질랜드, 일본, 한국, 인도 등 학사력이 다른 학교에서 전학 오는 학생은 같은 학년으로 이어서 배정해요.",
+      "cutoff": null,
+      "students": "2,000명 이상(기준연도 미표기)",
+      "nationalities": null,
+      "results": null,
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "AP·IB 개설 여부와 지원비는 확인되지 않았어요."
+      ]
+    }
+  },
+  {
+    "q": "GEMS Dubai American Academy",
+    "status": "ok",
+    "name_en": "GEMS Dubai American Academy",
+    "name_ko": "젬스 두바이 아메리칸 아카데미",
+    "short": "DAA",
+    "country": "아랍에미리트",
+    "city": "두바이",
+    "area": "알바르샤",
+    "website": "https://www.gemsaa-dubai.com/",
+    "founded": {
+      "v": null,
+      "src": null
+    },
+    "grades": {
+      "v": "KG1 through Grade 12",
+      "src": "https://www.gemsaa-dubai.com/Admissions/Admissions-Overview"
+    },
+    "system": {
+      "v": "American (Common Core) + IB",
+      "src": "https://www.gemsaa-dubai.com/Admissions/Admissions-FAQ"
+    },
+    "programmes": {
+      "v": [
+        "US High School Diploma",
+        "IB DP",
+        "AP",
+        "AP Capstone (AP Seminar, AP Research)"
+      ],
+      "src": [
+        "https://www.gemsaa-dubai.com/Curriculum",
+        "http://www.gemsaa-dubai.com/Curriculum/High-School-Curriculum"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": "AP program includes 17 courses + AP Seminar, AP Research (과목명은 Program of Studies 문서)",
+      "src": "http://www.gemsaa-dubai.com/Curriculum/High-School-Curriculum"
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "IB (DAA): candidates registered 192, Diploma students 149, full Diploma 95.3%, average points 34 (UAE 32.63, World 30.58), average grade per subject 5.35, highest 44 (연도 표기 미확인, 2026-12 페이지)",
+      "src": "https://www.gemsaa-dubai.com/Why-DAA/Academic-Performance"
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": "Follows the KHDA age requirement for KG1 - Grade 1. A student must be 4 years of age by December 31st of the academic year to be eligible for KG1",
+      "src": "https://www.gemsaa-dubai.com/Admissions/Age-Requirements-and-Grade-Placement"
+    },
+    "admission_tests": {
+      "v": [
+        "assessment tests (required before a place can be offered)"
+      ],
+      "src": "https://www.gemsaa-dubai.com/admissions/admissions-process"
+    },
+    "admission_steps": {
+      "v": [
+        "온라인 Enquiry/Registration 제출",
+        "Enquiry number 수령",
+        "등록팀이 평가 일정 안내",
+        "평가",
+        "합격 통보"
+      ],
+      "src": "https://www.gemsaa-dubai.com/admissions/admissions-process"
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": null,
+      "src": null
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": null,
+      "src": null
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": null,
+      "src": null
+    },
+    "notes": "GEMS Education 소속 대표 미국식 학교. 학교 설명상 KHDA 평가 Outstanding(2011년부터). GEMS 본사 페이지 학비 범위 AED 66,185 - 93,300(https://www.gemseducation.com/en/Our-Schools/All-Our-Schools/GEMS-Dubai-American-Academy). 목록의 gemsdaa.net은 내부 구글 사이트로 연결되어 공식 홈페이지 아님.",
+    "k": {
+      "name_ko": "젬스 두바이 아메리칸 아카데미",
+      "short": "DAA",
+      "city": "두바이",
+      "area": "알바르샤",
+      "grades": "KG1~Grade 12",
+      "year_start": null,
+      "founded": null,
+      "system": "복합",
+      "tests": [
+        "평가 시험(등록 전 필수)"
+      ],
+      "steps": [
+        "온라인 문의·등록 제출",
+        "문의 번호 수령",
+        "등록팀이 평가 일정 안내",
+        "평가",
+        "합격 통보"
+      ],
+      "fee": null,
+      "eal": null,
+      "knote": null,
+      "cutoff": "KHDA 기준을 따라요. KG1은 해당 학년도 12월 31일까지 만 4세가 되어야 해요.",
+      "students": null,
+      "nationalities": null,
+      "results": "IB 결과(연도 미표기): 응시 192명, 디플로마 학생 149명, 디플로마 취득률 95.3%, 평균 34점(UAE 32.63, 세계 30.58), 최고 44점이에요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": [
+        "AP 과목명 목록이 없어 ap를 비웠어요."
+      ]
+    }
+  },
+  {
+    "q": "Jumeirah English Speaking School",
+    "status": "ok",
+    "name_en": "Jumeirah English Speaking School",
+    "name_ko": "주메이라 잉글리시 스피킹 스쿨",
+    "short": "JESS",
+    "country": "아랍에미리트",
+    "city": "두바이",
+    "area": "주메이라·아라비안 랜치스 2개 캠퍼스",
+    "website": "https://www.jess.sch.ae/",
+    "founded": {
+      "v": 1975,
+      "src": "https://www.jess.sch.ae/about-jess/the-jess-story/"
+    },
+    "grades": {
+      "v": "FS1 to Year 13 (Sixth Form)",
+      "src": "https://www.jess.sch.ae/admissions-at-jess/"
+    },
+    "system": {
+      "v": "British (GCSE) + IB (Sixth Form)",
+      "src": "https://www.jess.sch.ae/about-jess/examination-results/"
+    },
+    "programmes": {
+      "v": [
+        "GCSE",
+        "IB DP",
+        "BTEC"
+      ],
+      "src": [
+        "https://www.jess.sch.ae/about-jess/examination-results/"
+      ]
+    },
+    "dp_subjects": {
+      "v": null,
+      "src": null
+    },
+    "ap_courses": {
+      "v": null,
+      "src": null
+    },
+    "igcse_alevel_subjects": {
+      "v": null,
+      "src": null
+    },
+    "results": {
+      "v": "IB Avg Points 2022: 38, 2023: 37.2, 2024: 37.4, 2025: 38.2, 2026: 38.2; Scoring 30+ 2026: 99%. GCSE A*-A/9-7 2026: 76%",
+      "src": "https://www.jess.sch.ae/about-jess/examination-results/"
+    },
+    "year_start": {
+      "v": null,
+      "src": null
+    },
+    "age_cutoff": {
+      "v": null,
+      "src": null
+    },
+    "admission_tests": {
+      "v": null,
+      "src": null
+    },
+    "admission_steps": {
+      "v": null,
+      "src": null
+    },
+    "application_fee": {
+      "v": null,
+      "src": null
+    },
+    "eal": {
+      "v": "Should be fluent in English at an age-appropriate level so that s/he can access the curriculum",
+      "src": "https://www.jess.sch.ae/admissions-at-jess/entry-criteria/"
+    },
+    "language_policy": {
+      "v": null,
+      "src": null
+    },
+    "students": {
+      "v": "over 2,300 students (two campuses, three schools)",
+      "src": "https://www.jess.sch.ae/about-jess/the-jess-story/"
+    },
+    "nationalities": {
+      "v": null,
+      "src": null
+    },
+    "accreditation": {
+      "v": null,
+      "src": null
+    },
+    "boarding": {
+      "v": null,
+      "src": null
+    },
+    "korean_note": {
+      "v": "현재 정원 초과로 대부분 학년 대기. Corporate Debenture Holder 또는 Emirati National만 대기명단 지원 가능. Year 11·13 입학 불가(GCSE·IB 2년 과정).",
+      "src": "https://www.jess.sch.ae/admissions-at-jess/entry-criteria/"
+    },
+    "notes": "1975년 데이라 시계탑 근처 건물에서 시작. FS1 2028/29 지원 절차는 입학연령 변경으로 재검토 중. 데벤처(Debentures) 제도 있음. 생일 기준·지원비 미확인.",
+    "k": {
+      "name_ko": "주메이라 잉글리시 스피킹 스쿨",
+      "short": "JESS",
+      "city": "두바이",
+      "area": "주메이라·아라비안 랜치스(2개 캠퍼스)",
+      "grades": "FS1~Year 13(Sixth Form)",
+      "year_start": null,
+      "founded": 1975,
+      "system": "영국식",
+      "tests": [],
+      "steps": [],
+      "fee": null,
+      "eal": "지원자는 학년에 맞는 수준의 영어를 구사해서 교육과정을 따라갈 수 있어야 해요.",
+      "knote": "현재 정원이 찼아서 대부분 학년이 대기 중이에요. 대기 명단은 기업 채권(Debenture) 보유자나 UAE 국민만 지원할 수 있어요. Year 11과 13은 입학할 수 없어요(GCSE·IB는 2년 과정).",
+      "cutoff": null,
+      "students": "2,300명 이상(캠퍼스 2곳, 학교 3곳)",
+      "nationalities": null,
+      "results": "2026년 IB 평균 38.2점, 30점 이상 비율 99%, GCSE A*~A(9~7) 비율 76%예요.",
+      "langp": null,
+      "dp": [],
+      "ap": [],
+      "uk": [],
+      "flags": []
+    }
+  }
+]
