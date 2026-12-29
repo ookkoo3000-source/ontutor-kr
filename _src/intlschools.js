@@ -359,16 +359,43 @@ ${endBlk(V.end(S), S.nm + ' ' + X + ' 과외', '과외 상담 신청 →')}</div
   return { file, path: '/' + file, cls: 'x-home', title, desc: `${S.ko} ${X} 과외: ${n ? C.map(x => x.lab).slice(0, 4).join(', ') : progs.join('·')}. 학교 공식 과목표 기준 1:1 온라인 수업.`.slice(0, 160), body, jsonld: [faqLd(faq.slice(0, 5)), crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html'], [S.country, 'country/' + S.cslug + '.html'], [S.nm, file]])] };
 };
 
+// ── 학교 찾기(검색 + 탭 + 카드) ──
+const fcard = (S, sub) => `<a class="x-fc" href="${sHref(S)}" data-n="${esc([S.nm, S.ko, S.en, S.short, S.city, S.country].filter(Boolean).join(' ').toLowerCase())}"><b>${esc(S.nm)}</b><small>${sub}</small></a>`;
+const finder = (groups, card, ph) => {
+  const all = groups.reduce((a, [, l]) => a + l.length, 0);
+  const tabs = groups.length > 1 ? `<div class="x-ftabs"><button type="button" data-g="*">전체 <i>${all}</i></button>${groups.map(([g, l], i) => `<button type="button" data-g="${i}">${esc(g)} <i>${l.length}</i></button>`).join('')}</div>` : '';
+  return `<div class="x-find" data-find data-def="${groups.length > 1 ? '0' : '*'}"><div class="x-fbar"><label class="x-fsearch"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input type="search" placeholder="${ph}" aria-label="${ph}"></label>${tabs}</div>${groups.map(([g, l], i) => `<div class="x-fgrp" data-g="${i}"><h3>${esc(g)} <small>${l.length}곳</small></h3><div class="x-fcards">${l.map(card).join('')}</div></div>`).join('')}<p class="x-fnone" hidden>찾는 학교가 없어요. 목록에 없는 학교도 <a href="/contact.html#form">상담</a>할 수 있어요.</p></div>`;
+};
+const FIND_JS = `<script>(function(){document.querySelectorAll('[data-find]').forEach(function(f){var tabs=f.querySelectorAll('.x-ftabs button'),grps=f.querySelectorAll('.x-fgrp'),inp=f.querySelector('input'),none=f.querySelector('.x-fnone'),cur=f.getAttribute('data-def')||'*';
+function draw(){var q=(inp.value||'').trim().toLowerCase(),any=0;f.classList.toggle('one',!q&&cur!=='*');f.classList.toggle('q',!!q);grps.forEach(function(g){var sg=q||cur==='*'||g.getAttribute('data-g')===cur,vis=0;g.querySelectorAll('.x-fc').forEach(function(c){var ok=sg&&(!q||c.getAttribute('data-n').indexOf(q)>-1);c.hidden=!ok;if(ok)vis++});g.hidden=!vis;any+=vis});none.hidden=!!any;tabs.forEach(function(t){var on=!q&&t.getAttribute('data-g')===cur;t.classList.toggle('on',on);t.setAttribute('aria-pressed',on?'true':'false')})}
+tabs.forEach(function(t){t.addEventListener('click',function(){cur=t.getAttribute('data-g');inp.value='';draw()})});inp.addEventListener('input',draw);draw()})})();</script>`;
+const FIND_CSS = `
+.x-find{background:#fff;border:1px solid #eadfe3;border-radius:22px;padding:22px}
+.x-fbar{display:flex;flex-direction:column;gap:14px;padding-bottom:18px;margin-bottom:6px;border-bottom:1px solid #eadfe3}
+.x-fsearch{display:flex;align-items:center;gap:10px;border:1px solid #eadfe3;border-radius:14px;padding:0 14px;background:#fbf8f6;color:#6b5e63}.x-fsearch:focus-within{border-color:#8c1d40;background:#fff}
+.x-fsearch input{flex:1;border:0;background:transparent;font:inherit;font-size:15px;padding:13px 0;outline:none;color:#1d1418}
+.x-ftabs{display:flex;flex-wrap:wrap;gap:8px}.x-ftabs button{font:inherit;font-size:14px;font-weight:600;color:#4a3d42;background:#fff;border:1px solid #eadfe3;border-radius:999px;padding:8px 14px;cursor:pointer}
+.x-ftabs button i{font-style:normal;font-size:12px;color:#6b5e63;margin-left:2px}.x-ftabs button:hover{border-color:#8c1d40}
+.x-ftabs button.on{background:#8c1d40;border-color:#8c1d40;color:#fff}.x-ftabs button.on i{color:#f2e6ea}
+.x-fgrp{padding-top:16px}.x-fgrp h3{font-size:16px;margin:0 0 10px;color:#1d1418}.x-fgrp h3 small{font-size:13px;color:#8c1d40;font-weight:700;margin-left:4px}.x-find.one .x-fgrp h3{display:none}.x-find.q .x-fgrp h3 small{display:none}
+.x-fcards{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.x-fc{display:flex;flex-direction:column;gap:3px;padding:14px 16px;border:1px solid #eadfe3;border-radius:14px;background:#fbf8f6;text-decoration:none;color:#1d1418;transition:border-color .15s,background .15s}.x-fc:hover{border-color:#8c1d40;background:#fff}
+.x-fc b{font-size:15px;line-height:1.35}.x-fc small{font-size:12.5px;color:#6b5e63;line-height:1.4}.x-fc[hidden],.x-fgrp[hidden]{display:none}
+.x-fnone{margin:16px 0 0;color:#6b5e63;font-size:14.5px}
+@media(max-width:900px){.x-fcards{grid-template-columns:1fr 1fr}.x-find{padding:16px}.x-ftabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.x-ftabs button{flex:none}}
+`;
+const cOrder = (byC) => Object.entries(byC).sort((a, b) => (a[0] === '한국' ? -1 : b[0] === '한국' ? 1 : b[1].length - a[1].length));
+
 const subjGuide = (key, k, X, L, o) => {
   const g = GUIDE[key]; const list = L.filter(S => S.subj[k].some(x => x.key === key)); if (!g || !list.length) return null;
   const lab = list[0].subj[k].find(x => x.key === key).lab, file = 'subject/' + key + '.html';
   const byC = {}; for (const S of list) (byC[S.country] ||= []).push(S);
   const rows = Object.entries(byC).sort((a, b) => b[1].length - a[1].length).flatMap(([c, l]) => l.map(S => [esc(c), `<a href="${sHref(S)}">${esc(S.nm)} ${esc(lab)} 과외</a>`, esc(S.city || '-')]));
   const faq = [[`${lab}는 어떤 과목이에요?`, g[0]], [`${lab} 평가는 어떻게 해요?`, g[1]], [`${lab}를 여는 국제학교는 어디예요?`, `이 사이트에 정리된 학교 중 ${list.length}곳이에요. ${list.slice(0, 5).map(S => S.nm).join(', ')} 등이에요.`]];
-  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › ${esc(lab)}`, `${X} 과목 안내`, `${esc(lab)} 과외<br><em>개설 학교 ${list.length}곳</em>`, `${g[0]} 아래 학교를 고르면 그 학교 과목표 기준 ${esc(lab)} 과외 안내로 이어져요.`, T(lab + ' 과외'), `${esc(lab)} 상담 →`, [`${esc(lab)} 요약`, [['개설 학교', list.length + '곳'], ['나라', Object.keys(byC).length + '개']]])}
+  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › ${esc(lab)}`, `${X} 과목 안내`, `${esc(lab)} 과외<br><em>개설 학교 ${list.length}곳</em>`, `${g[0]} 아래 학교를 고르면 그 학교 과목표 기준 ${esc(lab)} 과외 안내로 이어져요.`, T(lab + ' 과외'), `${esc(lab)} 상담 →`, [`${esc(lab)} 요약`, [['개설 학교', list.length + '곳'], ['나라', Object.keys(byC).length + '개'], ...cOrder(byC).slice(0, 3).map(([c, l]) => [esc(c), l.length + '곳'])]])}
 ${sec('ABOUT', `${esc(lab)} 평가 구성`, '', `<p>${g[1]}</p><p class="x-src">과목 시험 기관(IBO·College Board·Cambridge 등)이 공개한 평가 구조 기준이에요. 학교마다 수업 순서와 학년이 다를 수 있어요.</p>`)}
-${sec('TUTORING', `${esc(lab)} 과외에서 다루는 것`, '', `<p>${g[2]}. 학교 진도와 과제 일정에 맞춰 1:1로 진행해요.</p>`, true)}
-${sec('SCHOOLS', `${esc(lab)}를 여는 국제학교 ${list.length}곳`, '학교 공식 과목표에서 확인된 곳만 넣었어요.', tbl(['나라', '학교', '도시'], rows))}
+${sec('SCHOOLS', `${esc(lab)}를 여는 국제학교 ${list.length}곳`, '나라를 고르거나 학교 이름으로 찾아보세요. 학교 공식 과목표에서 확인된 곳만 넣었어요.', finder(cOrder(byC), S => fcard(S, `${esc(S.city || S.country)} · ${esc(lab)} 과외`), '학교 이름으로 찾기 (예: 덜위치, NLCS)'), true)}${FIND_JS}
+${sec('TUTORING', `${esc(lab)} 과외에서 다루는 것`, '', `<p>${g[2]}. 학교 진도와 과제 일정에 맞춰 1:1로 진행해요.</p>`)}
 ${faqHtml(faq, `${esc(lab)} 과외 자주 묻는 질문`)}${endBlk(`${esc(lab)}, 학교 진도대로 같이 가요`, lab + ' 과외', '상담 신청 →')}</div>`;
   return { file, path: '/' + file, cls: 'x-home', title: `${lab} 과외 | 개설 국제학교 ${list.length}곳 · 평가 구성 | ${o.siteName}`, desc: `${lab} 과외 안내: ${g[1]}`.slice(0, 160), body, jsonld: [faqLd(faq), crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html'], [lab, file]])] };
 };
@@ -382,7 +409,7 @@ const subjCountry = (c, list, k, X, o) => {
   const faq = [[`${c}에서 ${X} 과외 안내가 있는 국제학교는 몇 곳이에요?`, `${Object.keys(cities).length}개 도시 ${list.length}곳이에요.`]];
   if (topC.length) faq.push([`${c} 국제학교에서 많이 여는 ${X} 과목은?`, topC.map(([l, n]) => `${l} ${n}곳`).join(', ') + '이에요(학교 공개 과목표 기준).']);
   const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › ${esc(c)}`, `${esc(c)} · ${list.length}곳`, `${esc(c)} 국제학교<br><em>${X} 과외 ${list.length}곳</em>`, `${Object.keys(cities).join(', ')} 국제학교의 ${X} 과목을 학교 공식 과목표로 정리했어요. 학교를 누르면 과목별 ${X} 과외 안내가 나와요.`, T(c + ' 국제학교 ' + X + ' 과외'), `${X} 과외 상담 →`, [`${esc(c)} ${X}`, [['학교', list.length + '곳'], ...topC.slice(0, 3).map(([l, n]) => [esc(l), n + '곳'])]])}
-${blocks.join('\n')}${faqHtml(faq, `${esc(c)} 국제학교 ${X} 과외 자주 묻는 질문`)}${endBlk(`${esc(c)} 국제학교 ${X}, 같이 준비해요`, c + ' ' + X + ' 과외', '상담 신청 →')}</div>`;
+${sec('SCHOOLS', `${esc(c)} 학교별 ${X} 과외`, Object.keys(cities).length > 1 ? '도시를 고르거나 학교 이름으로 찾아보세요.' : '학교를 누르면 과목별 안내가 나와요.', finder(Object.entries(cities).sort((a, b) => b[1].length - a[1].length), S => fcard(S, esc(labs(S, k, 2)) || esc(S.progs.filter(p => PROG[p]).join('·') || X + ' 과외')), '학교 이름으로 찾기'), true)}${FIND_JS}${faqHtml(faq, `${esc(c)} 국제학교 ${X} 과외 자주 묻는 질문`)}${endBlk(`${esc(c)} 국제학교 ${X}, 같이 준비해요`, c + ' ' + X + ' 과외', '상담 신청 →')}</div>`;
   return { file, path: '/' + file, cls: 'x-home', title: `${c} 국제학교 ${X} 과외 | 학교 ${list.length}곳 과목별 | ${o.siteName}`, desc: `${c} ${Object.keys(cities).slice(0, 4).join('·')} 국제학교 ${list.length}곳의 ${X} 과목과 과목별 과외 안내.`.slice(0, 160), body, jsonld: [faqLd(faq), crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html'], [c, file]])] };
 };
 
@@ -392,7 +419,7 @@ const subjHub = (k, X, L, guides, o) => {
   const blocks = order.map(([c, l]) => sec(`<a href="/country/${cslug(c)}.html">${esc(c)} →</a>`, `${esc(c)} ${l.length}곳`, '', tbl(['학교', '도시', `${X} 과목`], l.map(S => [`<a href="${sHref(S)}"><b>${esc(S.nm)} ${X} 과외</b></a>`, esc(S.city || '-'), esc(labs(S, k))]))));
   const gl = guides.length ? sec('SUBJECTS', `${X} 과목별 안내`, '과목을 고르면 평가 구성과 그 과목을 여는 학교가 나와요.', gcards(guides), true) : '';
   const lead = `국제학교 ${L.length}곳의 ${X} 과목을 학교 공식 과목표로 정리했어요. 학교를 고르면 그 학교 ${X} 과목마다 과외 안내가 나와요.`;
-  const body = `<div class="x-sp">${hero('학교별 ' + X + ' 과외', `학교별 ${X} 과외`, `우리 학교 ${X},<br><em>과목 이름 그대로</em>`, lead, T('학교별 ' + X + ' 과외'), `${X} 과외 상담 →`, ['나라별 학교 수', order.slice(0, 6).map(([c, l]) => [c, l.length + '곳'])])}${gl}${blocks.join('\n')}</div>`;
+  const body = `<div class="x-sp">${hero('학교별 ' + X + ' 과외', `학교별 ${X} 과외`, `우리 학교 ${X},<br><em>과목 이름 그대로</em>`, lead, T('학교별 ' + X + ' 과외'), `${X} 과외 상담 →`, ['나라별 학교 수', order.slice(0, 6).map(([c, l]) => [c, l.length + '곳'])])}${sec('SCHOOLS', `국제학교 ${L.length}곳 ${X} 과외`, '나라를 고르거나 학교 이름으로 찾아보세요.', finder(order, S => fcard(S, `${esc(S.city || S.country)}${S.subj[k].length ? ' · ' + esc(labs(S, k, 2)) : ''}`), '학교 이름으로 찾기 (예: 덜위치, NLCS)'))}${FIND_JS}${gl}</div>`;
   return { file: 'schools.html', path: '/schools.html', cls: 'x-home', title: `학교별 ${X} 과외 | 국제학교 ${L.length}곳 ${X} 과목 기준 | ${o.siteName}`, desc: lead.slice(0, 160), body, jsonld: [crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html']])] };
 };
 
@@ -475,7 +502,7 @@ globalThis.writeSite = (s, pages, css) => {
   const home = specHome(s.key);
   const addPaths = new Set(add.map(p => p.path));
   const base = pages.filter(p => p.path !== '/' && p.path !== '/index.html' && !addPaths.has(p.path));
-  return _ws(s, [home].concat(base, add), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + (KIT.theme ? KIT.theme(DESIGN2_CSS, s.key) : DESIGN2_CSS) + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}.x-cblk{padding:16px 0;border-top:1px solid var(--line,#e8e8e8)}.x-cblk:first-child{border-top:0}.x-cblk h3{font-size:19px;margin:0 0 6px}.x-cblk p{margin:4px 0}');
+  return _ws(s, [home].concat(base, add), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + (KIT.theme ? KIT.theme(DESIGN2_CSS + FIND_CSS, s.key) : DESIGN2_CSS + FIND_CSS) + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}.x-cblk{padding:16px 0;border-top:1px solid var(--line,#e8e8e8)}.x-cblk:first-child{border-top:0}.x-cblk h3{font-size:19px;margin:0 0 6px}.x-cblk p{margin:4px 0}');
 };
 const CSSV = Date.now().toString(36);
 const _layS = globalThis.layout;
