@@ -276,7 +276,7 @@ const TRUSTX = {
   english: [['학교 과목표 기준', 'English A·B, AP 영어를 학교 배정대로'], ['1:1 화상 수업', '학생이 있는 나라 시간대에 맞춰요'], ['에세이·구술', '첨삭과 피드백, 대필은 안 해요'], ['상담 010-2068-5776', '전화·실시간 채팅']],
   science: [['학교 과목표 기준', '물리·화학·생물 과목 이름 그대로'], ['1:1 화상 수업', '학생이 있는 나라 시간대에 맞춰요'], ['실험 보고서(IA)', '설계·데이터 처리 피드백, 작성은 학생'], ['상담 010-2068-5776', '전화·실시간 채팅']],
 };
-const gcards = (guides) => `<div class="x-gcards">${guides.map(([g, lab, n]) => { const P = /^IB /.test(lab) ? 'IB' : /^AP /.test(lab) ? 'AP' : /^IGCSE /.test(lab) ? 'IGCSE' : /^A Level /.test(lab) ? 'A Level' : ''; return `<a href="/subject/${g}.html"><i>${P}</i><b>${esc(bare(lab))}</b><small>개설 학교 ${n}곳</small></a>`; }).join('')}</div>`;
+const gcards = (guides) => `<div class="x-gcards">${guides.map(([g, lab, n]) => { const P = /^IB /.test(lab) ? 'IB' : /^AP /.test(lab) ? 'AP' : /^IGCSE /.test(lab) ? 'IGCSE' : /^A Level /.test(lab) ? 'A Level' : ''; return `<a href="/subject/${g}.html"><span class="x-sico sm">${sIcon(g, 18)}</span><span class="t"><i>${P}</i><b>${esc(bare(lab))}</b><small>개설 학교 ${n}곳</small></span></a>`; }).join('')}</div>`;
 const ncards = (list, k, X) => `<div class="x-ncards">${list.map(p => `<a href="${sHref(p)}"><b>${esc(p.nm)} ${X} 과외</b><small>${esc(p.city || p.country)}${p.subj[k].length ? ` · ${X} 과목 ${p.subj[k].length}개` : ''}</small></a>`).join('')}</div>`;
 const DESIGN2_CSS = `
 .x-sbox{background:#fff;border:1px solid #eadfe3;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -34px rgba(42,11,22,.35);align-self:start}
@@ -306,6 +306,81 @@ const DESIGN2_CSS = `
 @media(max-width:900px){.x-home #situ .x-cards{grid-template-columns:1fr 1fr}.x-ccards{grid-template-columns:1fr}.x-gcards,.x-ncards{grid-template-columns:1fr 1fr}.x-cty{grid-template-columns:1fr}}
 `;
 
+// ── 디자인 3 (2026-12-29): 과목 아이콘 · 평가 비율 막대 · 과목 페이지 재구성 ──
+const SICON = {
+  bio: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z"/><path d="M2 21c0-3 1.9-5.4 5.2-6.1 2.4-.5 4.5-1.7 5.8-3.9"/>',
+  chem: '<path d="M9 3h6"/><path d="M10 3v6.5L4.6 18.2A2 2 0 0 0 6.3 21h11.4a2 2 0 0 0 1.7-2.8L14 9.5V3"/><path d="M7.5 15h9"/>',
+  phys: '<circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/>',
+  code: '<path d="M8 8l-4 4 4 4"/><path d="M16 8l4 4-4 4"/><path d="M13.5 5l-3 14"/>',
+  earth: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/>',
+  design: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+  pulse: '<path d="M3 12h4l2-6 4 12 2-6h6"/>',
+  calc: '<path d="M3 3v18h18"/><path d="M6 17C9 9 12 7 20 6"/>',
+  stat: '<path d="M4 20V11"/><path d="M10 20V5"/><path d="M16 20v-7"/><path d="M2 20h20"/>',
+  sigma: '<path d="M18 7V4H6l6 8-6 8h12v-3"/>',
+  quote: '<path d="M10 7H6a2 2 0 0 0-2 2v3h4v1a3 3 0 0 1-3 3"/><path d="M20 7h-4a2 2 0 0 0-2 2v3h4v1a3 3 0 0 1-3 3"/>',
+  book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M8 7h8M8 11h6"/>',
+  speech: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/>',
+};
+const sIconKey = (key) => /biolog/.test(key) ? 'bio' : /chemi/.test(key) ? 'chem' : /physic/.test(key) ? 'phys' : /computer/.test(key) ? 'code' : /environment/.test(key) ? 'earth' : /design/.test(key) ? 'design' : /sport/.test(key) ? 'pulse' : /combined|science/.test(key) ? 'chem' : /calculus|precalc/.test(key) ? 'calc' : /statist/.test(key) ? 'stat' : /math/.test(key) ? 'sigma' : /english-b|second-language/.test(key) ? 'speech' : /literature|perform/.test(key) ? 'book' : /english/.test(key) ? 'quote' : 'book';
+const sIcon = (key, s = 22) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SICON[sIconKey(key)]}</svg>`;
+const kindOf = (lab) => /^IB /.test(lab) ? 'IB 디플로마' : /^AP /.test(lab) ? 'AP' : /^IGCSE /.test(lab) ? 'IGCSE' : /^A Level /.test(lab) ? 'A Level' : '과목';
+// 평가 문장 → [{lv, parts:[[label, sub, pct]]}] (합이 100일 때만)
+const parseAssess = (txt) => {
+  const t = String(txt || '');
+  const lvs = [...t.matchAll(/(SL|HL):\s*((?:[^.]|\.(?=\d))*)/g)].map(m => [m[1], m[2]]);
+  const src = lvs.length ? lvs : [['', t.split(/,|\.(?!\d)/)[0]]];
+  const out = [];
+  for (const [lv, body] of src) {
+    const parts = []; let pend = [];
+    for (let seg of body.split(/\s\+\s/)) {
+      seg = seg.trim(); const m = seg.match(/(\d+(?:\.\d+)?)%/);
+      const lab0 = seg.replace(/\s*(각\s*)?\d+(?:\.\d+)?%.*$/, '').trim();
+      const sub = (lab0.match(/\(([^)]*)\)/) || [, ''])[1]; const lab = lab0.replace(/\([^)]*\)/g, '').trim();
+      if (!m) { pend.push(lab); continue; }
+      const pct = +m[1];
+      const each = /각\s*\d/.test(seg) && /(\D*)(\d+)·(\d+)/.test(lab);
+      if (each) { const [, pf, a, b] = lab.match(/(\D*)(\d+)·(\d+)/); parts.push([pf + a, sub, pct], [pf + b, sub, pct]); }
+      else parts.push([pend.concat(lab).join(' + '), sub, pct]);
+      pend = [];
+    }
+    const sum = parts.reduce((a, p) => a + p[2], 0);
+    if (parts.length >= 2 && Math.abs(sum - 100) < 0.6) out.push({ lv, parts });
+  }
+  return out;
+};
+const abar = (A, mini) => A.map(({ lv, parts }) => `<div class="x-ab${mini ? ' mini' : ''}">${lv ? `<div class="lv">${lv}</div>` : ''}<div class="bar">${parts.map((p, i) => `<span class="s${i % 4}" style="flex:${p[2]}" title="${esc(p[0])} ${p[2]}%">${mini ? '' : `<b>${p[2]}%</b>`}</span>`).join('')}</div>${mini ? `<div class="lg">${parts.map((p, i) => `<em><i class="s${i % 4}"></i>${esc(p[0])} ${p[2]}%</em>`).join('')}</div>` : `<div class="lg">${parts.map((p, i) => `<em><i class="s${i % 4}"></i>${esc(p[0])}${p[1] ? ` <small>${esc(p[1])}</small>` : ''}</em>`).join('')}</div>`}</div>`).join('');
+const DESIGN3_CSS = `
+.x-sico{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#f7e9ee;color:#8c1d40;flex:none}
+.x-sico.sm{width:36px;height:36px;border-radius:11px}
+.x-ab{margin:0 0 16px}.x-ab:last-child{margin-bottom:0}.x-ab .lv{font-size:12.5px;font-weight:800;color:#6b5e63;margin-bottom:6px;letter-spacing:.02em}
+.x-ab .bar{display:flex;height:34px;border-radius:10px;overflow:hidden;gap:3px}.x-ab .bar span{display:grid;place-items:center;color:#fff;font-size:13px;min-width:0}.x-ab .bar span b{font-weight:800}
+.x-ab .s0{background:#8c1d40}.x-ab .s1{background:#e0a526}.x-ab .s2{background:#d8b9c4}.x-ab .s3{background:#c08a16}.x-ab .bar .s1,.x-ab .bar .s2{color:#2a0b16}
+.x-ab .lg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px}.x-ab .lg em{font-style:normal;font-size:12.5px;color:#4a3d42;display:inline-flex;align-items:center;gap:6px}.x-ab .lg em small{color:#6b5e63}
+.x-ab .lg i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.x-ab.mini .bar{height:8px;border-radius:99px;gap:2px}.x-ab.mini .lg{margin-top:6px}.x-ab.mini .lg em{font-size:12px}.x-ab.mini .lv{font-size:11.5px;margin-bottom:4px}
+.x-acard{background:#fff;border:1px solid #eadfe3;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -34px rgba(42,11,22,.4);align-self:start}
+.x-acard .hd{display:flex;gap:14px;align-items:center;padding:22px 24px;background:linear-gradient(135deg,#8c1d40,#6e1532);color:#fff}
+.x-acard .hd .x-sico{background:rgba(255,255,255,.16);color:#fff}.x-acard .hd small{display:block;font-size:12.5px;opacity:.85}.x-acard .hd b{font-size:20px;letter-spacing:-.02em}
+.x-acard .bd{padding:22px 24px}.x-acard .ttl{font-size:13px;font-weight:800;color:#8c1d40;margin:0 0 12px}
+.x-acard .nums{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #eadfe3}.x-acard .nums div{padding:14px 10px;text-align:center;border-left:1px solid #eadfe3}.x-acard .nums div:first-child{border-left:0}
+.x-acard .nums b{display:block;font-size:22px;letter-spacing:-.02em;color:#1d1418}.x-acard .nums small{font-size:12px;color:#6b5e63}
+.x-acard .txt{margin:0;font-size:14.5px;line-height:1.7;color:#4a3d42}
+.x-h1i{display:flex;gap:14px;align-items:center;margin-bottom:6px}
+.x-lead2{font-size:17px;line-height:1.8;color:#4a3d42;max-width:760px;margin:0}
+.x-tcards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;counter-reset:tc}
+.x-tcards div{background:#fff;border:1px solid #eadfe3;border-radius:18px;padding:22px;position:relative}
+.x-tcards div:before{counter-increment:tc;content:"0" counter(tc);display:block;font-size:12px;font-weight:800;color:#c08a16;margin-bottom:10px}
+.x-tcards b{display:block;font-size:17px;line-height:1.45;letter-spacing:-.01em}.x-tcards p{margin:8px 0 0;font-size:14px;color:#6b5e63;line-height:1.6}
+.x-acomp{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}
+.x-acomp .box{background:#fff;border:1px solid #eadfe3;border-radius:20px;padding:24px}
+.x-cc>.top{display:flex!important;flex-direction:row!important;justify-content:flex-start!important;align-items:center;gap:10px;margin:0 0 12px!important;position:static!important}.x-cc .top .pg{margin:0!important;position:static!important}.x-cc>.top+h3{margin-top:0}.x-ccards.one{grid-template-columns:1fr}
+.x-cc .x-ab.mini{margin:2px 0 14px}
+.x-gcards a{flex-direction:row!important;align-items:center;gap:12px!important}.x-gcards a .t{display:flex;flex-direction:column;gap:3px;min-width:0}
+.x-sbox .tg li svg{color:#8c1d40}
+@media(max-width:900px){.x-tcards{grid-template-columns:1fr}.x-acomp{grid-template-columns:1fr}.x-acard .nums b{font-size:19px}.x-h1i .x-sico{display:none}}
+`;
+
 const subjSchool = (S, k, X, ctx, o, L) => {
   const file = 'school/' + S.slug + '.html', V = VAR[k];
   const C = S.subj[k], n = C.length;
@@ -325,9 +400,9 @@ const subjSchool = (S, k, X, ctx, o, L) => {
     const STD = /^(Mathematics: (Analysis and Approaches|Applications and Interpretation)|English A: (Language and Literature|Literature)|English B|Biology|Chemistry|Physics|Computer Science|Design Technology|Environmental Systems and Societies|Sports, Exercise and Health Science)$/;
     const raw = cleanC(x.raw) !== x.lab && !STD.test(cleanC(x.raw)) && !x.lab.endsWith(cleanC(x.raw)) ? ` 학교 표기는 "${esc(x.raw)}"예요.` : '';
     const pt = peers.length ? pick([`같은 ${S.city || S.country}에서 ${peers.slice(0, 2).map(p => `<a href="${sHref(p)}">${esc(p.nm)}</a>`).join(', ')}${peers.length > 2 ? ` 등 ${peers.length}곳` : ''}도 이 과목을 열어요.`, `${S.city || S.country} 학교 중 ${peers.length}곳이 이 과목을 같이 열어요(예: <a href="${sHref(peers[0])}">${esc(peers[0].nm)}</a>).`], S.slug + x.key) : `정리된 ${S.city || S.country} 학교 중 이 과목은 ${S.nm}에서만 확인돼요.`;
-    return `<article class="x-cc"><span class="pg">${esc(x.P)}</span><h3>${esc(S.nm)} ${esc(x.lab)} 과외</h3><p>${pick(BLK, S.slug + x.key)(S, x, pt, raw)}</p><div class="lk">${GUIDE[x.key] ? `<a href="${gHref(x.key)}">평가 구성 보기</a>` : ''}<a class="c" href="${T(S.nm + ' ' + x.lab + ' 과외')}">이 과목 상담</a></div></article>`;
+    return `<article class="x-cc"><div class="top"><span class="x-sico sm">${sIcon(x.key, 18)}</span><span class="pg">${esc(x.P)}</span></div><h3>${esc(S.nm)} ${esc(x.lab)} 과외</h3>${GUIDE[x.key] ? abar(parseAssess(GUIDE[x.key][1]).slice(0, 1), true) : ''}<p>${pick(BLK, S.slug + x.key)(S, x, pt, raw)}</p><div class="lk">${GUIDE[x.key] ? `<a href="${gHref(x.key)}">평가 구성 보기</a>` : ''}<a class="c" href="${T(S.nm + ' ' + x.lab + ' 과외')}">이 과목 상담</a></div></article>`;
   }).join('');
-  const secC = n ? sec('COURSES', `${S.nm} ${X} 과목별 과외`, pick([`학교 공식 과목표에 있는 ${X} ${n}개를 과목마다 나눴어요.`, `${n}개 과목, 학교 표기 그대로예요.`, `${S.nm} ${X} 과목 ${n}개예요.`], S.slug + k), `<div class="x-ccards">${blocks}</div>`) : '';
+  const secC = n ? sec('COURSES', `${S.nm} ${X} 과목별 과외`, pick([`학교 공식 과목표에 있는 ${X} ${n}개를 과목마다 나눴어요.`, `${n}개 과목, 학교 표기 그대로예요.`, `${S.nm} ${X} 과목 ${n}개예요.`], S.slug + k), `<div class="x-ccards${n === 1 ? ' one' : ''}">${blocks}</div>`) : '';
   const pts = choicePts(S, k);
   const secQ = pts.length ? sec('CHECK', `${S.nm} ${X}, 먼저 확인할 것`, '', `<div class="x-pts">${pts.map(t => `<div><span>✓</span><p>${t}</p></div>`).join('')}</div>`, true) : '';
   const tk = S.tests.filter(t => TESTK[k].test(t));
@@ -390,13 +465,23 @@ const subjGuide = (key, k, X, L, o) => {
   const g = GUIDE[key]; const list = L.filter(S => S.subj[k].some(x => x.key === key)); if (!g || !list.length) return null;
   const lab = list[0].subj[k].find(x => x.key === key).lab, file = 'subject/' + key + '.html';
   const byC = {}; for (const S of list) (byC[S.country] ||= []).push(S);
-  const rows = Object.entries(byC).sort((a, b) => b[1].length - a[1].length).flatMap(([c, l]) => l.map(S => [esc(c), `<a href="${sHref(S)}">${esc(S.nm)} ${esc(lab)} 과외</a>`, esc(S.city || '-')]));
+  const ord = cOrder(byC); const topC = Object.entries(byC).sort((a, b) => b[1].length - a[1].length)[0];
+  const A = parseAssess(g[1]); const kind = kindOf(lab);
+  const card = `<aside class="x-acard"><div class="hd"><span class="x-sico">${sIcon(key, 24)}</span><div><small>${kind} ${X} 과목</small><b>${esc(shortLab(lab))}</b></div></div>
+<div class="bd"><p class="ttl">${A.length ? '평가 비율' : '평가 구성'}</p>${A.length ? abar(A) : `<p class="txt">${g[1]}</p>`}</div>
+<div class="nums"><div><b>${list.length}</b><small>개설 학교</small></div><div><b>${ord.length}</b><small>나라</small></div><div><b>${topC[1].length}</b><small>${esc(topC[0])}</small></div></div></aside>`;
+  const hero = `<section class="x-hero"><div class="wrap x-grid"><div><div class="x-crumb"><a href="/schools.html">학교별 ${X} 과외</a> › ${esc(lab)}</div><span class="x-eye">${kind} · ${X} 과목 안내</span>
+<h1>${esc(lab)} 과외<br><em>개설 학교 ${list.length}곳</em></h1><p class="x-sub">${g[0]} 아래에서 학교를 고르면 그 학교 과목표 기준 ${esc(lab)} 과외 안내로 이어져요.</p>
+<div class="x-cta"><a class="x-btn p" href="${T(lab + ' 과외')}"><span>${esc(shortLab(lab))} 상담 →</span></a><a class="x-btn s" href="#find">개설 학교 찾기</a></div></div>${card}</div></section>`;
+  const tt = g[2].split(/,\s*/).filter(Boolean);
+  const secT = sec('TUTORING', `${esc(lab)} 과외에서 하는 것`, '학교 진도와 과제·시험 일정에 맞춰 1:1 화상으로 진행해요.', `<div class="x-tcards">${tt.map(t => `<div><b>${esc(t)}</b></div>`).join('')}</div><p class="x-src" style="margin-top:18px">평가 구성: ${g[1]} 과목 시험 기관(IBO·College Board·Cambridge 등)이 공개한 구조 기준이고, 학교마다 수업 순서와 학년이 다를 수 있어요.</p>`);
+  const rel = {}; for (const S of L) for (const x of S.subj[k]) if (x.key !== key && GUIDE[x.key]) (rel[x.key] ||= [x.lab, 0])[1]++;
+  const relL = Object.entries(rel).sort((a, b) => b[1][1] - a[1][1]).slice(0, 8).map(([g2, [l2, n2]]) => [g2, l2, n2]);
+  const secR = relL.length ? sec('MORE', `다른 ${X} 과목도 봐요`, '', gcards(relL), true) : '';
   const faq = [[`${lab}는 어떤 과목이에요?`, g[0]], [`${lab} 평가는 어떻게 해요?`, g[1]], [`${lab}를 여는 국제학교는 어디예요?`, `이 사이트에 정리된 학교 중 ${list.length}곳이에요. ${list.slice(0, 5).map(S => S.nm).join(', ')} 등이에요.`]];
-  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › ${esc(lab)}`, `${X} 과목 안내`, `${esc(lab)} 과외<br><em>개설 학교 ${list.length}곳</em>`, `${g[0]} 아래 학교를 고르면 그 학교 과목표 기준 ${esc(lab)} 과외 안내로 이어져요.`, T(lab + ' 과외'), `${esc(lab)} 상담 →`, [`${esc(lab)} 요약`, [['개설 학교', list.length + '곳'], ['나라', Object.keys(byC).length + '개'], ...cOrder(byC).slice(0, 3).map(([c, l]) => [esc(c), l.length + '곳'])]])}
-${sec('ABOUT', `${esc(lab)} 평가 구성`, '', `<p>${g[1]}</p><p class="x-src">과목 시험 기관(IBO·College Board·Cambridge 등)이 공개한 평가 구조 기준이에요. 학교마다 수업 순서와 학년이 다를 수 있어요.</p>`)}
-${sec('SCHOOLS', `${esc(lab)}를 여는 국제학교 ${list.length}곳`, '나라를 고르거나 학교 이름으로 찾아보세요. 학교 공식 과목표에서 확인된 곳만 넣었어요.', finder(cOrder(byC), S => fcard(S, `${esc(S.city || S.country)} · ${esc(lab)} 과외`), '학교 이름으로 찾기 (예: 덜위치, NLCS)'), true)}${FIND_JS}
-${sec('TUTORING', `${esc(lab)} 과외에서 다루는 것`, '', `<p>${g[2]}. 학교 진도와 과제 일정에 맞춰 1:1로 진행해요.</p>`)}
-${faqHtml(faq, `${esc(lab)} 과외 자주 묻는 질문`)}${endBlk(`${esc(lab)}, 학교 진도대로 같이 가요`, lab + ' 과외', '상담 신청 →')}</div>`;
+  const body = `<div class="x-sp">${hero}
+<section class="x-blk x-white" id="find"><div class="wrap"><div class="x-sh"><span>SCHOOLS</span><h2>${esc(lab)}를 여는 국제학교 ${list.length}곳</h2><p>나라를 고르거나 학교 이름으로 찾아보세요. 학교 공식 과목표에서 확인된 곳만 넣었어요.</p></div>${finder(ord, S => fcard(S, `${esc(S.city || S.country)} · ${esc(lab)} 과외`), '학교 이름으로 찾기 (예: 덜위치, NLCS)')}</div></section>${FIND_JS}
+${secT}${secR}${faqHtml(faq, `${esc(lab)} 과외 자주 묻는 질문`)}${endBlk(`${esc(lab)}, 학교 진도대로 같이 가요`, lab + ' 과외', '상담 신청 →')}</div>`;
   return { file, path: '/' + file, cls: 'x-home', title: `${lab} 과외 | 개설 국제학교 ${list.length}곳 · 평가 구성 | ${o.siteName}`, desc: `${lab} 과외 안내: ${g[1]}`.slice(0, 160), body, jsonld: [faqLd(faq), crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html'], [lab, file]])] };
 };
 
@@ -502,7 +587,7 @@ globalThis.writeSite = (s, pages, css) => {
   const home = specHome(s.key);
   const addPaths = new Set(add.map(p => p.path));
   const base = pages.filter(p => p.path !== '/' && p.path !== '/index.html' && !addPaths.has(p.path));
-  return _ws(s, [home].concat(base, add), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + (KIT.theme ? KIT.theme(DESIGN2_CSS + FIND_CSS, s.key) : DESIGN2_CSS + FIND_CSS) + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}.x-cblk{padding:16px 0;border-top:1px solid var(--line,#e8e8e8)}.x-cblk:first-child{border-top:0}.x-cblk h3{font-size:19px;margin:0 0 6px}.x-cblk p{margin:4px 0}');
+  return _ws(s, [home].concat(base, add), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + (KIT.theme ? KIT.theme(DESIGN2_CSS + FIND_CSS + DESIGN3_CSS, s.key) : DESIGN2_CSS + FIND_CSS + DESIGN3_CSS) + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}.x-cblk{padding:16px 0;border-top:1px solid var(--line,#e8e8e8)}.x-cblk:first-child{border-top:0}.x-cblk h3{font-size:19px;margin:0 0 6px}.x-cblk p{margin:4px 0}');
 };
 const CSSV = Date.now().toString(36);
 const _layS = globalThis.layout;
