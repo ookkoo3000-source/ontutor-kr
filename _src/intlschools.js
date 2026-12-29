@@ -349,16 +349,16 @@ const parseAssess = (txt) => {
   }
   return out;
 };
-const abar = (A, mini) => A.map(({ lv, parts }) => `<div class="x-ab${mini ? ' mini' : ''}">${lv ? `<div class="lv">${lv}</div>` : ''}<div class="bar">${parts.map((p, i) => `<span class="s${i % 4}" style="flex:${p[2]}" title="${esc(p[0])} ${p[2]}%">${mini ? '' : `<b>${p[2]}%</b>`}</span>`).join('')}</div>${mini ? `<div class="lg">${parts.map((p, i) => `<em><i class="s${i % 4}"></i>${esc(p[0])} ${p[2]}%</em>`).join('')}</div>` : `<div class="lg">${parts.map((p, i) => `<em><i class="s${i % 4}"></i>${esc(p[0])}${p[1] ? ` <small>${esc(p[1])}</small>` : ''}</em>`).join('')}</div>`}</div>`).join('');
+const abar = (A, mini) => A.map(({ lv, parts }) => `<div class="x-ab${mini ? ' mini' : ''}">${lv ? `<div class="lv">${lv}</div>` : ''}<div class="x-abt">${parts.map((p, i) => `<span class="s${i % 4}" style="flex:${p[2]}" title="${esc(p[0])} ${p[2]}%">${mini ? '' : `<b>${p[2]}%</b>`}</span>`).join('')}</div>${mini ? `<div class="lg">${parts.map((p, i) => `<em><i class="s${i % 4}"></i>${esc(p[0])} ${p[2]}%</em>`).join('')}</div>` : `<div class="lg">${parts.map((p, i) => `<em><i class="s${i % 4}"></i>${esc(p[0])}${p[1] ? ` <small>${esc(p[1])}</small>` : ''}</em>`).join('')}</div>`}</div>`).join('');
 const DESIGN3_CSS = `
 .x-sico{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#f7e9ee;color:#8c1d40;flex:none}
 .x-sico.sm{width:36px;height:36px;border-radius:11px}
 .x-ab{margin:0 0 16px}.x-ab:last-child{margin-bottom:0}.x-ab .lv{font-size:12.5px;font-weight:800;color:#6b5e63;margin-bottom:6px;letter-spacing:.02em}
-.x-ab .bar{display:flex;height:34px;border-radius:10px;overflow:hidden;gap:3px}.x-ab .bar span{display:grid;place-items:center;color:#fff;font-size:13px;min-width:0}.x-ab .bar span b{font-weight:800}
-.x-ab .s0{background:#8c1d40}.x-ab .s1{background:#e0a526}.x-ab .s2{background:#d8b9c4}.x-ab .s3{background:#c08a16}.x-ab .bar .s1,.x-ab .bar .s2{color:#2a0b16}
+.x-ab .x-abt{display:flex;height:34px;border-radius:10px;overflow:hidden;gap:3px}.x-ab .x-abt span{display:grid;place-items:center;color:#fff;font-size:13px;min-width:0}.x-ab .x-abt span b{font-weight:800}
+.x-ab .s0{background:#8c1d40}.x-ab .s1{background:#e0a526}.x-ab .s2{background:#d8b9c4}.x-ab .s3{background:#c08a16}.x-ab .x-abt .s1,.x-ab .x-abt .s2{color:#2a0b16}
 .x-ab .lg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px}.x-ab .lg em{font-style:normal;font-size:12.5px;color:#4a3d42;display:inline-flex;align-items:center;gap:6px}.x-ab .lg em small{color:#6b5e63}
 .x-ab .lg i{width:10px;height:10px;border-radius:3px;display:inline-block}
-.x-ab.mini .bar{height:8px;border-radius:99px;gap:2px}.x-ab.mini .lg{margin-top:6px}.x-ab.mini .lg em{font-size:12px}.x-ab.mini .lv{font-size:11.5px;margin-bottom:4px}
+.x-ab.mini .x-abt{height:8px;border-radius:99px;gap:2px}.x-ab.mini .lg{margin-top:6px}.x-ab.mini .lg em{font-size:12px}.x-ab.mini .lv{font-size:11.5px;margin-bottom:4px}
 .x-acard{background:#fff;border:1px solid #eadfe3;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -34px rgba(42,11,22,.4);align-self:start}
 .x-acard .hd{display:flex;gap:14px;align-items:center;padding:22px 24px;background:linear-gradient(135deg,#8c1d40,#6e1532);color:#fff}
 .x-acard .hd .x-sico{background:rgba(255,255,255,.16);color:#fff}.x-acard .hd small{display:block;font-size:12.5px;opacity:.85}.x-acard .hd b{font-size:20px;letter-spacing:-.02em}
