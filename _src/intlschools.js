@@ -374,7 +374,7 @@ const DESIGN3_CSS = `
 .x-tcards b{display:block;font-size:17px;line-height:1.45;letter-spacing:-.01em}.x-tcards p{margin:8px 0 0;font-size:14px;color:#6b5e63;line-height:1.6}
 .x-acomp{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:start}
 .x-acomp .box{background:#fff;border:1px solid #eadfe3;border-radius:20px;padding:24px}
-.x-cc>.top{display:flex!important;flex-direction:row!important;justify-content:flex-start!important;align-items:center;gap:10px;margin:0 0 12px!important;position:static!important}.x-cc .top .pg{margin:0!important;position:static!important}.x-cc>.top+h3{margin-top:0}.x-ccards.one{grid-template-columns:1fr}
+.x-cc>.top{display:flex!important;flex-direction:row!important;justify-content:flex-start!important;align-items:center;gap:10px;margin:0 0 12px!important;position:static!important}.x-cc .top .pg{margin:0!important;position:static!important;align-self:center!important}.x-cc>.top{height:auto!important;min-height:0!important;padding:0!important}.x-cc>.top+h3{margin-top:0}.x-ccards.one{grid-template-columns:1fr}
 .x-cc .x-ab.mini{margin:2px 0 14px}
 .x-gcards a{flex-direction:row!important;align-items:center;gap:12px!important}.x-gcards a .t{display:flex;flex-direction:column;gap:3px;min-width:0}
 .x-sbox .tg li svg{color:#8c1d40}
