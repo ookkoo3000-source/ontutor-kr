@@ -477,5 +477,8 @@ globalThis.writeSite = (s, pages, css) => {
   const base = pages.filter(p => p.path !== '/' && p.path !== '/index.html' && !addPaths.has(p.path));
   return _ws(s, [home].concat(base, add), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + (KIT.theme ? KIT.theme(DESIGN2_CSS, s.key) : DESIGN2_CSS) + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}.x-cblk{padding:16px 0;border-top:1px solid var(--line,#e8e8e8)}.x-cblk:first-child{border-top:0}.x-cblk h3{font-size:19px;margin:0 0 6px}.x-cblk p{margin:4px 0}');
 };
+const CSSV = Date.now().toString(36);
+const _layS = globalThis.layout;
+globalThis.layout = (s, o) => { const h = _layS(s, o); return PREP[s.key] && typeof h === 'string' ? h.split('href="/assets/site.css"').join('href="/assets/site.css?v=' + CSSV + '"') : h; };
 globalThis.INTLSCH = { load, prepare, build, PREP };
 })();
