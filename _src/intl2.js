@@ -256,7 +256,7 @@ const _ws = globalThis.writeSite;
 globalThis.writeSite = (s, pages, css) => {
   if (s.key !== 'intl') return _ws(s, pages, css);
   pages = pages.map(p => {
-    if (p.path === '/') return Object.assign({}, p, { cls: 'home x-home', body: HOME(),
+    if (p.path === '/' && !p.spec) return Object.assign({}, p, { cls: 'home x-home', body: HOME(),
       title: '국제학교 입학·전학 과외 | 입학시험·영어 인터뷰·첫 학기 1:1 | IntlSchool',
       desc: '국제학교 입학시험·영어 인터뷰 준비, 해외 이주 전 준비, 전학 후 수업 적응, 귀국 편입까지 1:1 화상과외로 도와드려요. 전 세계 시차 맞춤, 20분 무료 테스트.',
       jsonld: [].concat(p.jsonld || [], [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: FAQ.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) }]) });

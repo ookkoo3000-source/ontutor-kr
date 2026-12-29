@@ -215,7 +215,7 @@ globalThis._layoutPolishInner = layout;
 globalThis.layout = (s, o) => {
   if (!SKIN[s.skin || s.key]) return _layoutPolishInner(s, o);
   let p = polishBody(s, o);
-  const t = (SEO[s.key] || {})[o.path]; const kitHome = o.path === '/' && globalThis.KIT && KIT.sites[s.key] && (KIT.sites[s.key].pages || []).length; if (t && !kitHome) p = Object.assign({}, p, { title: t[0], desc: t[1] });
+  const t = (SEO[s.key] || {})[o.path]; const kitHome = o.path === '/' && globalThis.KIT && KIT.sites[s.key] && (KIT.sites[s.key].pages || []).length; if (t && !kitHome && !o.spec) p = Object.assign({}, p, { title: t[0], desc: t[1] });
   if (o.path === '/price.html') p = Object.assign({}, p, { jsonld: [].concat(p.jsonld || [], priceLd(s)) });
   let h = _layoutPolishInner(s, p);
   // RSS 자동 발견 (서치어드바이저 수집용)

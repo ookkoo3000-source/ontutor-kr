@@ -1,9 +1,6 @@
-/* intlschools.js — 국제학교 3개 사이트 학교 페이지 (2026-12-28)
-   데이터: data/intl/<group>.json (학교 공식 자료, 값마다 src)
-   kukje  (국제학교.kr)     : 학교 안내  /school/<slug>.html, 나라 /country/<c>.html, /schools.html
-   ontutor(ontutor.kr)      : 과목 과외  /school/<slug>.html + /school/<slug>/{math,english,science}.html, /schools.html
-   intl   (intlschool.co.kr): 입학·전학  /school/<slug>.html, /schools.html
-   같은 학교라도 사이트마다 다른 질문에 답한다. 사이트끼리 서로 링크하지 않는다. */
+/* intlschools.js — 국제학교 3개 사이트 = 과목 전문 (2026-12-29 개편)
+   국제학교.kr=수학, ontutor.kr=영어, intlschool.co.kr=과학. 데이터: data/intl/<group>.json (공식 자료, 값마다 src)
+   사이트마다: /school/<slug>.html(학교 × 그 과목군, 과목별 과외 소제목), /subject/<course>.html, /country/<c>.html, /schools.html */
 (() => {
 const DATA_GROUPS = ['kr-a', 'kr-b', 'sg', 'my', 'vn', 'cn', 'hk', 'sea', 'etc'].concat(typeof process !== 'undefined' && process.env.INTL_MOCK ? ['_mock'] : []);
 const v = (x) => x && typeof x === 'object' && !Array.isArray(x) && 'v' in x ? x.v : (x === undefined ? null : x);
@@ -40,7 +37,7 @@ const GROUPS = [
   ['lang', '제2외국어', /chinese|mandarin|spanish|french|german|japanese|korean|latin|greek|language b|ab initio|\bA: (language|literature)|\sB$|\sB \(|중국어|스페인어|일본어|한국어/i],
   ['arts', '예술', /art|music|theatre|drama|film|dance|visual|design|미술|음악/i],
 ];
-const groupOf = (c) => { for (const [k, , re] of GROUPS) if (re.test(c)) return k; return 'other'; };
+const groupOf = (c) => { if (/physics|chemistry|biology/i.test(c)) return 'science'; for (const [k, , re] of GROUPS) if (re.test(c)) return k; return 'other'; };
 const SUBS = [['math', '수학'], ['english', '영어'], ['science', '과학']];
 
 // 프로그램 설명(짧게, 사실만)
@@ -119,215 +116,301 @@ const hero = (crumb, eye, h1, lead, ctaHref, ctaLabel, box, sec2) => `<section c
 </div></section>`;
 const endBlk = (h, topic, label) => `<section class="x-end"><div class="wrap"><h2>${h}</h2><div class="x-cta" style="justify-content:center"><a class="x-btn g" href="${T(topic)}">${label}</a><button type="button" class="x-btn o" data-chat>실시간 채팅</button></div></div></section>`;
 
-/* ───────── 국제학교.kr : 학교 안내 ───────── */
-const kukjeSchool = (S, ctx, o) => {
-  const file = 'school/' + S.slug + '.html';
-  const sh = S.short && S.short !== S.ko ? `(${S.short})` : '';
-  const sysKo = /식|IB|한국|복합/.test(S.system || '') ? S.system : { American: '미국식', British: '영국식', IB: 'IB', Canadian: '캐나다식', Australian: '호주식', Korean: '한국', French: '프랑스식', German: '독일식', Mixed: '복합' }[S.system] || (S.system || '');
-  const title = pick([
-    `${S.ko}${sh} | ${S.city || S.country} ${sysKo} 국제학교 커리큘럼·학년 | ${o.siteName}`,
-    `${S.nm} ${S.city || S.country} 국제학교 | ${progTxt(S) || sysKo} · ${S.grades || '학년 정보'} | ${o.siteName}`,
-    `${S.ko} 학교 안내 | ${where(S)} · ${progTxt(S) || sysKo} | ${o.siteName}`,
-  ], S.slug);
-  const lead = [`${jo(S.ko + (S.en && S.en !== S.ko ? '(' + S.en + ')' : ''), '은', '는')} ${where(S) || S.country}에 있는 ${sysKo ? sysKo + ' ' : ''}학교예요.`, S.founded ? `${S.founded}년에 문을 열었어요.` : '', S.grades ? `학년은 ${esc(S.grades)}이에요.` : ''].filter(Boolean).join(' ');
-  const rows = [
-    ['위치', esc(where(S) || '-'), S.website ? link(S.website, host(S.website)) : ''],
-    S.founded ? ['개교', S.founded + '년', link(sv(S.raw.founded), '출처')] : null,
-    S.grades ? ['학년', esc(S.grades), link(sv(S.raw.grades), '출처')] : null,
-    S.system ? ['학제', esc(sysKo || S.system), link(sv(S.raw.system), '출처')] : null,
-    S.progs.length ? ['프로그램', esc(S.progs.join(', ')), link([].concat(sv(S.raw.programmes) || [])[0], '출처')] : null,
-    S.yearStart ? ['학년 시작', esc(S.yearStart), link(sv(S.raw.year_start), '출처')] : null,
-    S.students ? ['학생 수', esc(S.students), link(sv(S.raw.students), '출처')] : null,
-    S.nats ? ['국적', esc(S.nats), link(sv(S.raw.nationalities), '출처')] : null,
-    S.accr.length ? ['인증', esc(S.accr.join(', ')), link(sv(S.raw.accreditation), '출처')] : null,
-    S.boarding !== null && S.boarding !== undefined ? ['기숙사', S.boarding === true ? '있음' : S.boarding === false ? '없음' : esc(S.boarding), link(sv(S.raw.boarding), '출처')] : null,
-  ].filter(Boolean);
-  const secA = sec('PROFILE', `${S.nm} 한눈에 보기`, `${rows.length}개 항목을 학교 공식 자료로 확인했어요.`, tbl(['항목', '내용', '자료'], rows));
-  const ORDP = ['IB PYP', 'IB MYP', 'IGCSE', 'IB DP', 'A Level', 'AP', 'IB CP', 'BTEC'];
-  const flow = S.progs.filter(p => PROG[p]).sort((a, b) => ORDP.indexOf(a) - ORDP.indexOf(b));
-  const early = flow.filter(p => ['IB PYP', 'IB MYP', 'IGCSE'].includes(p)), late = flow.filter(p => !['IB PYP', 'IB MYP', 'IGCSE'].includes(p));
-  const flowTxt = !late.length && early.length > 1 ? `${early.join(' → ')} 순서예요.` : flow.length === 1 ? `${flow[0]} 과정을 운영해요.` : `${early.length ? early.join(' → ') + ' 다음에 ' : ''}${late.length > 1 ? late.join(', ') + ' 중에서 골라요.' : late.length ? late[0] + '로 이어져요.' : '로 이어져요.'}`;
-  const secB = flow.length ? sec('PATHWAY', `${S.nm} 커리큘럼 흐름`, flowTxt, tbl(['프로그램', '단계', '내용'], flow.map(p => [p, PROG[p][0], PROG[p][1]])), true) : (S.korean && S.steps.length ? sec('ADMISSION', `${S.nm} 입학 전형`, '학교 입학 요강에 적힌 순서예요.', `<ol class="x-notes">${S.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>`, true) : '');
-  const pe = peersOf(ctx, S);
-  const href = (p) => p.old ? '/korea/' + p.old + '.html' : '/school/' + p.slug + '.html';
-  const secC = pe.length ? sec('NEARBY', `${S.city || S.country} 다른 국제학교`, `${jo(S.nm, '과', '와')} 과정이 겹치는 학교부터 골랐어요. 추천 순서는 아니에요.`, tbl(['학교', `${esc(S.nm)}와 같은 과정`, '개교'], pe.map(p => { const sh = progShow(p).filter(x => S.progs.includes(x)); return [`<a href="${href(p)}">${esc(p.ko)}</a>`, sh.length ? sh.join('·') : '다른 과정(' + esc(progTxt(p) || '-') + ')', p.founded || '-']; }))) : '';
-  const secD = S.knote || S.eal ? sec('FOR KOREAN FAMILIES', `한국 학생이 ${S.nm}에 가려면`, '', `<ul class="x-notes">${[S.knote ? `<li><b>입학 자격</b> ${esc(S.knote)}</li>` : '', S.eal ? `<li><b>영어 지원</b> ${esc(S.eal)}</li>` : '', S.yearStart ? `<li><b>학년 시작</b> ${esc(S.yearStart)}</li>` : ''].join('')}</ul>`, true) : '';
-  const faq = [];
-  if (S.progs.length) faq.push([`${jo(S.nm, '은', '는')} 어떤 커리큘럼이에요?`, `${jo(S.progs.join(', '), '을', '를')} 운영해요. 학교 공식 안내 기준이에요.`]);
-  if (S.grades) faq.push([`${jo(S.nm, '은', '는')} 몇 학년까지 있어요?`, `${esc(S.grades)}까지예요.`]);
-  if (S.knote) faq.push([`한국 학생이 ${S.nm}에 가려면 무엇을 확인해요?`, esc(S.knote)]);
-  if (S.yearStart) faq.push([`${S.nm} 새 학년은 언제 시작해요?`, `${esc(S.yearStart)}에 시작해요.`]);
-  if (S.boarding === true) faq.push([`${S.nm}에 기숙사가 있어요?`, '네, 학교가 기숙 과정을 안내하고 있어요.']);
-  if (pe.length) faq.push([`${S.nm}와 과정이 비슷한 ${S.city || S.country} 학교는?`, `${pe.slice(0, 3).map(p => p.ko).join(', ')}이 ${progShow(S).slice(0, 2).join('·') || '비슷한 과정'}을 운영해요.`]);
-  const ld = [['국제학교 찾기', 'schools.html'], [S.country, 'country/' + S.cslug + '.html'], [S.ko, file]];
-  const body = `<div class="x-sp">${hero(`<a href="/schools.html">국제학교 찾기</a> › <a href="/country/${S.cslug}.html">${esc(S.country)}</a> › ${esc(S.nm)}`, `${esc(where(S) || S.country)} · ${esc(sysKo || '국제학교')}`, `${esc(S.ko)}<br><em>${esc(S.city || S.country)} ${esc(progTxt(S) || sysKo || '국제학교')}</em>`, lead, T(S.nm + ' 상담'), `${esc(S.nm)} 상담 신청 →`, [`${esc(S.nm)} 요약`, [S.grades ? ['학년', esc(S.grades)] : null, S.progs.length ? ['프로그램', esc(S.progs.join('·'))] : null, S.founded ? ['개교', S.founded + '년'] : null, S.yearStart ? ['학년 시작', esc(S.yearStart)] : null]], S.website ? `<a class="x-btn s" href="${esc(S.website)}" target="_blank" rel="nofollow noopener">학교 공식 사이트</a>` : '')}
-${pick([[secA, secB, secD], [secB, secA, secD], [secA, secD, secB]], S.slug, 2).join('\n')}
-${secC}
-${faqHtml(faq.slice(0, 5), `${esc(S.nm)} 자주 묻는 질문`)}
-${srcList(S)}
-${endBlk(`${esc(S.nm)} 준비, 상담으로 정리해요`, S.nm + ' 상담', '상담 신청 →')}</div>`;
-  return { file, path: '/' + file, cls: 'x-home', title, desc: `${S.ko}${sh} ${where(S)} 국제학교. ${[S.grades ? '학년 ' + S.grades : '', progTxt(S), S.founded ? S.founded + '년 개교' : ''].filter(Boolean).join(', ')}. 학교 공식 자료로 정리했어요.`.slice(0, 160), body, jsonld: [faqLd(faq.slice(0, 5)), crumbLd(o.origin, ld), orgLd(S)] };
+const WHEN = { 'IB DP': '11~12학년, 2년', 'AP': '보통 10~12학년, 학교가 학년을 정함', 'IGCSE': 'Year 10~11', 'A Level': 'Year 12~13' };
+/* ───────── 과목 전문 3사이트 (2026-12-29 개편) ─────────
+   국제학교.kr = 수학 전문, ontutor.kr = 영어 전문, intlschool.co.kr = 과학 전문.
+   같은 학교 자료를 쓰되 사이트마다 한 과목군만 다룬다. 같은 "학교 × 과목" 키워드는 한 사이트에만 있다.
+   학교 페이지 안에 과목별 과외 소제목(H3)을 넣고, 과목 일반 설명은 /subject/ 안내 페이지에만 둔다. */
+const SUBJ = { kukje: ['math', '수학'], ontutor: ['english', '영어'], intl: ['science', '과학'] };
+const CHECKED = '2026년 12월';
+const slugify = (s) => String(s).toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const cleanC = (c) => String(c).replace(/\s*\(?\b(HL\/SL|SL\/HL|HL|SL)\b\)?/g, '').replace(/\s+/g, ' ').trim();
+const SCI = [[/environmental|\bESS\b/i, 'Environmental Science'], [/computer science principles|\bCSP\b/i, 'Computer Science Principles'], [/computer science a\b|\bCSA\b/i, 'Computer Science A'], [/computer|comp\.? sci/i, 'Computer Science'], [/design tech/i, 'Design Technology'], [/sports|exercise/i, 'Sports, Exercise and Health Science'], [/physics c.*(electric|e&m|magnet)/i, 'Physics C: Electricity and Magnetism'], [/physics c/i, 'Physics C: Mechanics'], [/physics 1/i, 'Physics 1'], [/physics 2/i, 'Physics 2'], [/physics/i, 'Physics'], [/chemistry/i, 'Chemistry'], [/biology/i, 'Biology'], [/co-?ordinated|combined|double award|integrated science|^(igcse |gcse )?sciences?( \(.*\))?$/i, 'Combined Science']];
+const PFX = { 'IB DP': 'IB', 'AP': 'AP', 'IGCSE': 'IGCSE', 'A Level': 'A Level' };
+const canon = (k, P, c0) => {
+  const c = cleanC(c0); let lab = null;
+  if (k === 'math') {
+    if (P === 'IB DP') lab = /analysis/i.test(c) ? 'IB Math AA' : /applica|interpret/i.test(c) ? 'IB Math AI' : null;
+    else if (P === 'AP') lab = /calculus\s*ab/i.test(c) ? 'AP Calculus AB' : /calculus\s*bc/i.test(c) ? 'AP Calculus BC' : /pre-?\s*calc/i.test(c) ? 'AP Precalculus' : /statistic/i.test(c) ? 'AP Statistics' : /calculus/i.test(c) ? 'AP Calculus' : null;
+    else if (P === 'IGCSE') lab = /additional|further pure/i.test(c) ? 'IGCSE Additional Mathematics' : 'IGCSE Mathematics';
+    else if (P === 'A Level') lab = /further/i.test(c) ? 'A Level Further Mathematics' : 'A Level Mathematics';
+  } else if (k === 'english') {
+    if (P === 'IB DP') lab = /english b\b/i.test(c) ? 'IB English B' : /perform/i.test(c) ? 'IB Literature and Performance' : /lang\w*\.?\s*(and|&)\s*lit/i.test(c) ? 'IB English A: Language and Literature' : /lit/i.test(c) ? 'IB English A: Literature' : null;
+    else if (P === 'AP') lab = /lit/i.test(c) ? 'AP English Literature' : /lang|composition/i.test(c) ? 'AP English Language' : null;
+    else if (P === 'IGCSE') lab = /lit/i.test(c) ? 'IGCSE English Literature' : /second|\bESL\b|\bEAL\b/i.test(c) && !/first/i.test(c) ? 'IGCSE English as a Second Language' : 'IGCSE English Language';
+    else if (P === 'A Level') lab = /lit/i.test(c) ? 'A Level English Literature' : 'A Level English Language';
+  } else if (k === 'science') {
+    const m = SCI.find(([re]) => re.test(c));
+    if (m) { let b = m[1]; if (P === 'IB DP' && b === 'Environmental Science') b = 'Environmental Systems and Societies'; if (P !== 'AP' && /^Physics [12C]/.test(b)) b = 'Physics'; if (P !== 'AP' && /^Computer Science (A|Principles)$/.test(b)) b = 'Computer Science'; lab = PFX[P] + ' ' + b; }
+  }
+  if (!lab) lab = (c.startsWith(PFX[P]) ? '' : PFX[P] + ' ') + c;
+  return { key: slugify(lab), lab, P, raw: c0 };
 };
-const kukjeCountry = (c, list, ctx, o) => {
+const prepSubj = (ctx) => {
+  for (const S of ctx.L) {
+    if (S.subj) continue; S.subj = {};
+    for (const [k] of SUBS) { const seen = {}; const out = []; for (const [p, c] of S.courses) { if (groupOf(c) !== k) continue; if (/seminar|research|capstone/i.test(c)) continue; const x = canon(k, p, c); if (seen[x.key]) continue; seen[x.key] = 1; out.push(x); } S.subj[k] = out; }
+  }
+};
+const TESTK = { math: /math|수학|MAP|numer/i, english: /english|영어|WIDA|reading|writing|읽기|작문|에세이|PTE|IELTS|TOEFL|SLATE|language/i, science: /science|과학/i };
+const eligible = (S, k) => S.subj[k].length > 0 || (k !== 'science' && S.progs.some(p => /IB|AP|IGCSE|A Level/.test(p)) && (S.tests.some(t => TESTK[k].test(t)) || (k === 'english' && S.eal)));
+
+// 과목 일반 설명 (과목 안내 페이지에만 노출). 공식 평가 구조만 적는다.
+const GUIDE = {
+  'ib-math-aa': ['IB 디플로마 수학 두 과목 중 대수·함수·미적분 증명 쪽에 무게를 둔 과목이에요. SL과 HL이 있어요.', 'SL: Paper 1(계산기 없음) 40% + Paper 2(계산기) 40% + 탐구 보고서(IA) 20%. HL: Paper 1·2 각 30% + Paper 3 20% + IA 20%.', '학교 진도에 맞춘 단원 정리, 계산기 없는 Paper 1 연습, IA 주제 잡기와 구조 피드백'],
+  'ib-math-ai': ['IB 디플로마 수학 두 과목 중 통계·모델링·실생활 응용에 무게를 둔 과목이에요. SL과 HL이 있어요.', 'SL: Paper 1·2(둘 다 계산기) 각 40% + IA 20%. HL: Paper 1·2 각 30% + Paper 3 20% + IA 20%.', 'GDC(그래픽 계산기) 활용, 통계·모델링 문제 해석, IA 데이터 분석 구조'],
+  'ap-calculus-ab': ['미국 College Board의 대학 1학기 수준 미적분 과목이에요.', '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', '극한·미분·적분 개념 정리, 계산기 구간과 비계산기 구간 연습, 서술형 풀이 쓰는 법'],
+  'ap-calculus-bc': ['AP Calculus AB 범위에 급수·매개변수·극좌표 단원이 더해진 미적분 과목이에요. 성적표에 AB 하위 점수도 나와요.', '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', 'AB 범위 복습과 BC 추가 단원(급수 등) 집중, 서술형 풀이 쓰는 법'],
+  'ap-calculus': ['학교 과목표에 AB·BC 구분 없이 AP Calculus로 적힌 과목이에요. 실제로 어느 시험을 보는지는 학교 수업 안내로 확인해요.', 'AB·BC 모두 객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', '학교가 정한 AB 또는 BC 범위에 맞춘 단원 정리'],
+  'ap-precalculus': ['미적분 전 단계로 함수(다항·지수·로그·삼각)를 다루는 AP 과목이에요.', '객관식 62.5% + 서술형 37.5%, 매년 5월 시험(1~5점).', '함수 단원별 개념과 그래프 해석, 미적분 준비'],
+  'ap-statistics': ['자료 탐색, 표본·실험 설계, 확률, 통계적 추론을 다루는 AP 과목이에요.', '객관식 50% + 서술형 50%(탐구 과제 포함), 매년 5월 시험(1~5점).', '통계 용어를 영어로 정확히 쓰는 법, 추론 문제 서술 구조'],
+  'igcse-mathematics': ['영국식 Year 10~11의 수학 자격 과목이에요. 학교마다 Cambridge·Edexcel 등 시험 기관이 달라요.', 'Cambridge는 Core·Extended 두 단계가 있고, 시험 기관마다 계산기 없는 시험과 계산기 시험 구성이 달라요.', '시험 기관 기출 위주 단원 정리, Extended 범위 심화'],
+  'igcse-additional-mathematics': ['IGCSE 수학보다 범위가 넓은 심화 수학 과목이에요(미분·적분 기초 등). A Level 수학 준비로 많이 들어요.', '학년 말 외부 시험, 시험 기관마다 구성이 달라요.', 'IGCSE 수학과 겹치지 않는 심화 단원, A Level 연결'],
+  'a-level-mathematics': ['영국식 Year 12~13 대입 수학이에요. 순수수학(Pure)과 통계·역학 단원으로 나뉘어요.', 'AS(1년차)·A2(2년차) 외부 시험, 시험 기관마다 단원 조합이 달라요.', 'Pure 단원과 통계·역학 단원을 학교 시험 기관 기준으로 정리'],
+  'a-level-further-mathematics': ['A Level 수학 위에 더 깊은 순수수학과 응용 단원을 더한 과목이에요.', 'AS·A2 외부 시험, 시험 기관마다 선택 단원이 달라요.', 'Further Pure와 선택 단원 정리'],
+  'ib-english-a-language-and-literature': ['IB 디플로마 언어·문학(그룹 1) 과목으로, 문학 작품과 광고·기사 같은 비문학 글을 함께 분석해요.', 'SL: Paper 1 35% + Paper 2 35% + 개별 구술(IO) 30%. HL: Paper 1 35% + Paper 2 25% + HL 에세이 20% + IO 20%.', '처음 보는 글 분석(Paper 1), 비교 에세이(Paper 2), IO 준비'],
+  'ib-english-a-literature': ['IB 디플로마 언어·문학(그룹 1) 과목으로, 문학 작품만 깊게 읽어요.', 'SL: Paper 1 35% + Paper 2 35% + 개별 구술(IO) 30%. HL: Paper 1 35% + Paper 2 25% + HL 에세이 20% + IO 20%.', '작품 분석 에세이 구조, 처음 보는 문학 지문 분석, IO 준비'],
+  'ib-english-b': ['IB 디플로마 언어 습득(그룹 2) 과목으로, 영어를 외국어로 배우는 학생용이에요. SL과 HL이 있어요.', 'Paper 1(쓰기) 25% + Paper 2(듣기·읽기) 50% + 개별 구술 25%.', '글 유형별 쓰기, 듣기·읽기 실전, 구술 연습'],
+  'ib-literature-and-performance': ['문학 작품을 공연과 연결해 읽는 IB 디플로마 SL 과목이에요.', '외부 시험과 공연 관련 내부평가로 구성돼요.', '작품 분석과 공연 해석을 글로 정리하는 법'],
+  'ap-english-language': ['논증·수사 분석 중심의 AP 영어 작문 과목이에요.', '객관식 45% + 에세이 3편(종합·수사 분석·논증) 55%, 매년 5월 시험.', '수사 분석과 논증 에세이 구조, 시간 안에 쓰는 연습'],
+  'ap-english-literature': ['시·산문·희곡을 분석하는 AP 문학 과목이에요.', '객관식 45% + 에세이 3편(시 분석·산문 분석·문학 논증) 55%, 매년 5월 시험.', '시·산문 분석 에세이, 작품 근거 고르는 법'],
+  'igcse-english-language': ['영어가 모국어 수준인 학생용 IGCSE 영어(First Language)예요.', '읽기·쓰기 외부 시험이 중심이고, 시험 기관마다 구성이 달라요.', '읽기 지문 분석과 글쓰기 유형 연습'],
+  'igcse-english-as-a-second-language': ['영어를 제2언어로 배우는 학생용 IGCSE 영어예요.', '읽기·쓰기·듣기 시험이 있고, 말하기는 학교 선택에 따라 따로 평가해요.', '영역별 실전 연습과 쓰기 첨삭'],
+  'igcse-english-literature': ['지정 작품(시·산문·희곡)을 읽고 분석하는 IGCSE 과목이에요.', '지정 작품 에세이 시험이 중심이고, 시험 기관마다 작품과 구성이 달라요.', '지정 작품별 주제·인물 정리와 에세이 구조'],
+  'a-level-english-literature': ['영국식 Year 12~13 문학 과목이에요. 지정 작품을 깊게 읽고 비평 에세이를 써요.', 'AS·A2 외부 시험, 시험 기관마다 지정 작품과 과제가 달라요.', '지정 작품 비평 에세이와 처음 보는 지문 분석'],
+  'a-level-english-language': ['영국식 Year 12~13 언어학 성격의 영어 과목이에요.', 'AS·A2 외부 시험, 시험 기관마다 구성이 달라요.', '언어 분석 용어와 에세이 구조'],
+  'ib-biology': ['IB 디플로마 과학(그룹 4) 생명과학 과목이에요. SL과 HL이 있어요.', 'Paper 1(1A 객관식·1B 자료 분석) + Paper 2 80% + 과학 탐구(IA) 20%.', '단원 개념 정리, 자료 분석 문항, IA 연구 질문과 데이터 처리'],
+  'ib-chemistry': ['IB 디플로마 과학(그룹 4) 화학 과목이에요. SL과 HL이 있어요.', 'Paper 1(1A 객관식·1B 자료 분석) + Paper 2 80% + 과학 탐구(IA) 20%.', '계산 문항, 반응 단원 정리, IA 실험 설계와 오차 분석'],
+  'ib-physics': ['IB 디플로마 과학(그룹 4) 물리 과목이에요. SL과 HL이 있어요.', 'Paper 1(1A 객관식·1B 자료 분석) + Paper 2 80% + 과학 탐구(IA) 20%.', '공식 유도와 계산, 그래프 해석, IA 실험 데이터 처리'],
+  'ib-environmental-systems-and-societies': ['환경 시스템과 사회를 함께 다루는 IB 디플로마 학제 간 과목이에요(그룹 3·4 겸용).', '외부 시험 + 개인 탐구(IA)로 구성돼요.', '사례 연구 정리, 자료 해석, IA 주제 잡기'],
+  'ib-computer-science': ['IB 디플로마 컴퓨터 과학 과목이에요. SL과 HL이 있어요.', '외부 시험 + 프로그래밍 프로젝트(IA)로 구성돼요.', '이론 단원과 코드 작성, IA 프로젝트 구조'],
+  'ib-design-technology': ['설계 과정과 제품 개발을 다루는 IB 디플로마 과목이에요.', '외부 시험 + 디자인 프로젝트(IA)로 구성돼요.', '이론 단원과 디자인 프로젝트 보고서'],
+  'ib-sports-exercise-and-health-science': ['운동·건강을 생리학·생체역학으로 다루는 IB 디플로마 과학 과목이에요.', '외부 시험 + 과학 탐구(IA)로 구성돼요.', '생리학 단원 정리와 IA 실험 설계'],
+  'ap-biology': ['대학 1년 생물학 수준의 AP 과목이에요.', '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', '단원 개념과 실험 설계 서술형'],
+  'ap-chemistry': ['대학 1년 일반화학 수준의 AP 과목이에요.', '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', '계산 문항과 서술형 풀이'],
+  'ap-physics-1': ['대수 기반 역학 중심의 AP 물리 과목이에요.', '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', '역학 개념과 실험 설계 서술형'],
+  'ap-physics-2': ['대수 기반으로 유체·열·전자기·광학·현대물리를 다루는 AP 물리 과목이에요.', '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', '단원별 개념과 서술형 풀이'],
+  'ap-physics-c-mechanics': ['미적분 기반 역학 AP 물리 과목이에요.', '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', '미적분을 쓰는 역학 풀이'],
+  'ap-physics-c-electricity-and-magnetism': ['미적분 기반 전자기학 AP 물리 과목이에요.', '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', '미적분을 쓰는 전자기 풀이'],
+  'ap-physics': ['학교 과목표에 번호 없이 AP Physics로 적힌 과목이에요. 실제 시험(1·2·C)은 학교 수업 안내로 확인해요.', '모든 AP 물리 시험은 객관식 + 서술형, 매년 5월 시험(1~5점).', '학교가 정한 AP 물리 범위에 맞춘 정리'],
+  'ap-environmental-science': ['환경 시스템과 자원 문제를 다루는 AP 과목이에요.', '객관식 60% + 서술형 40%, 매년 5월 시험(1~5점).', '단원 정리와 자료 해석 서술형'],
+  'ap-computer-science-a': ['Java로 프로그래밍을 배우는 AP 과목이에요.', '객관식 + 코드 작성 서술형, 매년 5월 시험(1~5점).', 'Java 문법과 코드 작성 서술형'],
+  'ap-computer-science-principles': ['컴퓨팅 원리 전반을 다루는 AP 과목이에요.', '객관식 시험 70% + Create 수행 과제 30%.', '개념 정리와 수행 과제 구조'],
+  'ap-computer-science': ['학교 과목표에 AP Computer Science로만 적힌 과목이에요. A·Principles 중 어느 쪽인지는 학교 안내로 확인해요.', '매년 5월 시험(1~5점).', '학교가 정한 범위에 맞춘 정리'],
+  'igcse-biology': ['영국식 Year 10~11 생물 자격 과목이에요.', '시험 기관마다 구성이 달라요. Cambridge는 Core·Extended 단계와 실험 시험(또는 대체 필기)이 있어요.', '기출 위주 단원 정리와 실험 문항'],
+  'igcse-chemistry': ['영국식 Year 10~11 화학 자격 과목이에요.', '시험 기관마다 구성이 달라요. Cambridge는 Core·Extended 단계와 실험 시험(또는 대체 필기)이 있어요.', '기출 위주 단원 정리와 계산 문항'],
+  'igcse-physics': ['영국식 Year 10~11 물리 자격 과목이에요.', '시험 기관마다 구성이 달라요. Cambridge는 Core·Extended 단계와 실험 시험(또는 대체 필기)이 있어요.', '기출 위주 단원 정리와 계산 문항'],
+  'igcse-combined-science': ['물리·화학·생물을 한 과목으로 묶은 IGCSE 과학이에요(Co-ordinated·Combined 등).', '시험 기관마다 구성이 달라요.', '세 과목 단원을 시험 범위 기준으로 정리'],
+  'igcse-computer-science': ['영국식 Year 10~11 컴퓨터 과학 자격 과목이에요.', '이론 시험과 문제 해결·프로그래밍 시험으로 구성돼요(시험 기관마다 다름).', '이론 정리와 의사코드·프로그래밍 문항'],
+  'a-level-biology': ['영국식 Year 12~13 생물 과목이에요.', 'AS·A2 외부 시험과 실험 기술 평가가 있어요(시험 기관마다 다름).', '단원 정리와 실험 기술 문항'],
+  'a-level-chemistry': ['영국식 Year 12~13 화학 과목이에요.', 'AS·A2 외부 시험과 실험 기술 평가가 있어요(시험 기관마다 다름).', '단원 정리와 계산·실험 문항'],
+  'a-level-physics': ['영국식 Year 12~13 물리 과목이에요.', 'AS·A2 외부 시험과 실험 기술 평가가 있어요(시험 기관마다 다름).', '단원 정리와 계산·실험 문항'],
+  'a-level-computer-science': ['영국식 Year 12~13 컴퓨터 과학 과목이에요.', '외부 시험과 프로그래밍 과제로 구성돼요(시험 기관마다 다름).', '이론 정리와 프로그래밍 과제'],
+};
+const STAGEX = { math: { 'IB PYP': 'PYP 수학(주제 통합 수업)', 'IB MYP': 'MYP Mathematics(4~5년차 표준·심화)' }, english: { 'IB PYP': 'PYP 언어(영어) 수업', 'IB MYP': 'MYP Language and Literature / Language Acquisition' }, science: { 'IB PYP': 'PYP 과학(주제 통합 수업)', 'IB MYP': 'MYP Sciences' } };
+const ORDS = ['IB PYP', 'IB MYP', 'IGCSE', 'IB DP', 'A Level', 'AP'];
+const sHref = (S) => '/school/' + S.slug + '.html';
+const gHref = (key) => '/subject/' + key + '.html';
+const labs = (S, k, n = 3) => { const a = S.subj[k].map(x => x.lab); return a.length ? a.slice(0, n).join(', ') + (a.length > n ? ` 외 ${a.length - n}` : '') : '-'; };
+const disclaim0 = (S) => `<p class="x-src">이 페이지는 ${esc(S.ko)}와 관계없는 비공식 과외 안내예요. 학교 공식 자료를 ${CHECKED}에 확인해 옮겼고, 학교 공지가 바뀌면 학교 안내가 우선이에요. 학교 로고·사진은 쓰지 않아요.</p>`;
+
+// 학교마다 다른 "고를 때 볼 점"
+const choicePts = (S, k) => {
+  const has = (re) => S.subj[k].some(x => re.test(x.lab)); const out = [];
+  if (k === 'math') {
+    if (has(/Math AA/) && has(/Math AI/)) out.push(pick([`${S.nm} 과목표에는 IB Math AA와 AI가 둘 다 있어요. 11학년 전에 둘 중 하나와 SL·HL 수준을 정해야 해요.`, `AA·AI 둘 다 열려 있어서, ${S.nm} DP 시작 전 과목·수준 선택이 첫 단계예요.`, `IB 수학은 AA와 AI 중 하나를 골라요. ${S.nm}에는 두 과목이 모두 있어요.`], S.slug));
+    else if (has(/Math AA/)) out.push(`${S.nm} 과목표의 IB 수학은 AA만 확인돼요(AI는 공개 목록에 없어요).`);
+    else if (has(/Math AI/)) out.push(`${S.nm} 과목표의 IB 수학은 AI만 확인돼요(AA는 공개 목록에 없어요).`);
+    if (has(/Calculus AB/) && has(/Calculus BC/)) out.push('AP Calculus AB와 BC가 둘 다 열려 있어요. BC는 AB 범위에 단원이 더 붙은 과목이라, 어느 쪽을 들을지 먼저 정해요.');
+    else if (has(/Calculus BC/)) out.push('AP 미적분은 BC가 공개 목록에 있어요.');
+    if (has(/Statistics/) && has(/Calculus/)) out.push('AP Statistics와 AP 미적분이 따로 있어서, 두 과목을 같은 해에 듣는지에 따라 수업 시간을 나눠요.');
+    if (has(/Precalculus/)) out.push('AP Precalculus가 있어서 미적분 전 단계도 학교 과목 이름 그대로 준비할 수 있어요.');
+    if (has(/Additional/)) out.push('IGCSE 수학 위에 Additional Mathematics가 따로 있어요.');
+    if (has(/Further/)) out.push('A Level Further Mathematics까지 열려 있어요.');
+  } else if (k === 'english') {
+    if (has(/Language and Literature/) && has(/English A: Literature/)) out.push(`${S.nm}에는 IB English A가 언어와 문학(L&L), 문학(Literature) 두 과목 다 있어요. 비문학 글 분석 비중이 달라서 어느 쪽을 고르는지가 중요해요.`);
+    else if (has(/Language and Literature/)) out.push(`${S.nm}의 IB English A는 언어와 문학(L&L)이 공개 목록에 있어요.`);
+    else if (has(/English A: Literature/)) out.push(`${S.nm}의 IB English A는 문학(Literature)이 공개 목록에 있어요.`);
+    if (has(/English B/)) out.push('영어를 외국어로 배우는 학생용 IB English B도 열려 있어요. English A와 B 중 어디에 배정되는지 먼저 확인해요.');
+    if (has(/AP English Language/) && has(/AP English Literature/)) out.push('AP English Language와 Literature가 둘 다 있어요. 앞은 논증·수사 분석, 뒤는 문학 분석이에요.');
+    if (has(/IGCSE English Literature/) && has(/IGCSE English (Language|as)/)) out.push('IGCSE 영어가 언어와 문학 두 과목으로 나뉘어 있어요.');
+    if (S.eal) out.push(`학교 영어 지원(EAL): ${esc(S.eal)}`);
+  } else {
+    const n = S.subj[k].length, big = ['Biology', 'Chemistry', 'Physics'].filter(b => has(new RegExp(b)));
+    out.push(`${S.nm}에서 확인된 과학 과목은 ${n}개예요${big.length ? `. ${big.join('·')}가 들어 있어요` : ''}.`);
+    if (has(/Physics 1/) || has(/Physics 2/) || has(/Physics C/)) out.push(`AP 물리는 ${S.subj[k].filter(x => /AP Physics/.test(x.lab)).map(x => x.lab.replace('AP ', '')).join(', ')}가 열려 있어요.`);
+    if (has(/Computer Science/)) out.push(`컴퓨터 과학(${S.subj[k].filter(x => /Computer Science/.test(x.lab)).map(x => x.lab).join(', ')})도 과학 과목군에 있어요.`);
+    if (has(/Environmental/)) out.push('환경 과목(ESS·AP Environmental Science)이 따로 있어요.');
+    if (has(/Sports/) || has(/Design/)) out.push(`${S.subj[k].filter(x => /Sports|Design/.test(x.lab)).map(x => x.lab).join(', ')}처럼 실험·프로젝트 비중이 큰 과목도 있어요.`);
+  }
+  return out;
+};
+
+const VAR = {
+  math: { lead: (S, X, C, n, progs) => pick([`${jo(S.ko + (S.en && S.en !== S.ko ? '(' + esc(S.en) + ')' : ''), '은', '는')} ${progs.join('·') || '국제'} 과정 학교예요. ${n ? `학교 과목표에서 확인한 수학은 ${C.map(x => x.lab).slice(0, 4).join(', ')}${n > 4 ? ` 등 ${n}개` : ''}이고, 이 과목 이름 그대로 수학 과외 범위를 잡아요.` : '수학 과외는 학교 과정 순서에 맞춰 잡아요.'}`, `${S.nm} 수학 과외는 학교 과목표부터 봐요. ${n ? `${S.nm}에서 열리는 수학 과목은 ${n}개, ${C.map(x => x.lab).slice(0, 3).join(' · ')}${n > 3 ? ' 등' : ''}이에요.` : ''} ${where(S) || S.country} 학교예요.`], S.slug, 4),
+    end: (S) => `${jo(S.nm, '이', '가')} 쓰는 수학 과목 그대로 준비해요`, faqEnd: (S) => [`${S.nm} 수학 과외는 어디서 해요?`, `온라인 1:1이에요. ${S.city || S.country} 현지 시간 저녁이나 주말로 맞추고, 학교 과제와 시험 범위를 먼저 받아서 시작해요.`],
+    disc: (S) => pick([`${jo(S.ko, '과', '와')} 직접 관련 없는 수학 과외 안내 페이지예요. 과목 목록과 학교 정보는 ${CHECKED} 학교 공식 자료 기준이고, 학교 공지가 우선이에요.`, `학교 공식 페이지가 아니에요. ${S.nm} 수학 과목은 ${CHECKED}에 학교가 공개한 자료로 확인했어요.`, `${S.ko} 비공식 안내예요. 확인 시점 ${CHECKED}, 학교 안내가 바뀌면 그쪽이 맞아요.`], S.slug, 8) },
+  english: { lead: (S, X, C, n, progs) => pick([`${S.ko} 영어 과외 안내예요. ${n ? `${S.nm} 과목표의 영어 과목은 ${C.map(x => x.lab).slice(0, 4).join(', ')}${n > 4 ? ` 등 ${n}개` : ''}예요.` : ''} ${S.eal ? '학교에 영어 지원(EAL)도 있어서, 지원 단계와 정규 영어 수업을 같이 봐요.' : '에세이와 읽기 과제를 학교 과목 기준으로 같이 봐요.'}`, `${S.nm} 영어는 ${n ? C.map(x => x.lab).slice(0, 2).join('과 ') + (n > 2 ? ` 등 ${n}개 과목` : '') : progs.join('·') + ' 과정'} 기준으로 준비해요. ${S.city || S.country} ${S.nm} 학생의 영어 에세이·읽기·구술을 1:1로 봐요.`], S.slug, 5),
+    end: (S) => `${S.nm} 영어 에세이와 과제, 같이 봐요`, faqEnd: (S) => [`${S.nm} 영어 과외는 무엇부터 봐요?`, `지금 쓰고 있는 에세이나 읽기 과제부터 봐요. ${S.city || S.country} 시간대에 맞춘 1:1 화상 수업이에요.`],
+    disc: (S) => pick([`비공식 영어 과외 안내예요. ${S.ko} 공식 사이트가 아니에요. ${CHECKED}에 학교가 공개한 자료로 정리했고, 바뀌면 학교 안내를 따라요.`, `${S.nm} 영어 과목 정보는 ${CHECKED} 학교 공개 자료 기준이에요. 학교와 관계없는 과외 안내예요.`, `학교가 직접 운영하는 페이지가 아니에요(${CHECKED} 확인).`], S.slug, 2) },
+  science: { lead: (S, X, C, n, progs) => pick([`${S.ko} 과학 과외 안내예요. ${n ? `${S.nm}에서 고를 수 있는 과학 과목은 ${n}개이고, ${C.map(x => x.lab).slice(0, 4).join(', ')}${n > 4 ? ' 등' : ''}이 있어요.` : ''} 실험 보고서와 시험 준비를 학교 과목 기준으로 같이 해요.`, `${S.nm} 과학은 ${C.slice(0, 3).map(x => x.lab).join(' · ')}${n > 3 ? ` 외 ${n - 3}개` : ''}예요. 과목마다 평가 방식이 달라서 ${S.nm} 과목표 그대로 나눠서 준비해요.`], S.slug, 6),
+    end: (S) => `${S.nm} 과학, 실험 보고서부터 시험까지`, faqEnd: (S) => [`${S.nm} 과학 과외는 과목을 몇 개까지 같이 봐요?`, `학생이 듣는 과학 과목마다 따로 범위를 잡아요. 수업은 ${S.city || S.country} 시간대에 맞춘 1:1 화상이에요.`],
+    disc: (S) => pick([`이 과학 과외 안내는 ${S.ko}에서 만든 페이지가 아니에요. ${CHECKED} 기준 학교 공개 자료로 과목을 정리했고, 학교 사정에 따라 달라질 수 있어요.`, `${S.nm} 과학 과목표는 ${CHECKED}에 확인했어요. 비공식 안내라 학교 공지가 우선이에요.`, `학교 공식 자료(${CHECKED})로 만든 비공식 과학 과외 안내예요.`], S.slug, 5) },
+};
+const BLK = [
+  (S, x, peersTxt, raw) => `${jo(S.nm, '은', '는')} ${x.lab}를 ${x.P} 과정 안에서 열어요${WHEN[x.P] ? `(${WHEN[x.P]})` : ''}.${raw} ${peersTxt}`,
+  (S, x, peersTxt, raw) => `${x.P} 과정 과목이에요${WHEN[x.P] ? ` · ${WHEN[x.P]}` : ''}.${raw} ${peersTxt}`,
+  (S, x, peersTxt, raw) => `${S.nm} 과목표에 ${x.P} 과목으로 올라 있어요.${raw} ${peersTxt}`,
+];
+const srcFor = (S, fields) => { const out = []; for (const f of fields) for (const u of [].concat(sv(S.raw[f]) || [])) if (u && /^https?:/.test(u) && !out.includes(u)) out.push(u); return out; };
+const subjSchool = (S, k, X, ctx, o, L) => {
+  const file = 'school/' + S.slug + '.html', V = VAR[k];
+  const C = S.subj[k], n = C.length;
+  const sh = S.short && S.short !== S.ko ? `(${S.short})` : '';
+  const top = C.slice(0, 2).map(x => x.lab).join(' · ');
+  const progs = S.progs.filter(p => PROG[p]);
+  const title = pick([
+    `${S.ko}${sh} ${X} 과외 | ${top || progs.join('·')} | ${o.siteName}`,
+    `${S.nm} ${X}과외 · ${top || progs.join('·')} | ${S.city || S.country} 국제학교 | ${o.siteName}`,
+    `${S.nm} ${X} 과외 | ${n ? `학교 ${X} 과목 ${n}개 기준` : progs.join('·') + ' 기준'} | ${o.siteName}`,
+  ], S.slug + k).replace(/\s+/g, ' ');
+  const lead = V.lead(S, X, C, n, progs).replace(/\s+/g, ' ').trim();
+  const stRows = ORDS.filter(p => S.progs.includes(p)).map(p => { const cs = C.filter(x => x.P === p); return [p, PROG[p][0], cs.length ? cs.map(x => GUIDE[x.key] ? `<a href="${gHref(x.key)}">${esc(x.lab)}</a>` : esc(x.lab)).join(', ') : (STAGEX[k][p] || '과목 목록 비공개')]; });
+  const secP = stRows.length > 1 || (stRows.length && !n) ? sec('PATHWAY', `${S.nm} 학년별 ${X} 흐름`, `${jo(S.nm, '이', '가')} 운영하는 과정 순서대로 ${jo(X, '이', '가')} 어떻게 이어지는지 정리했어요.`, tbl(['과정', '단계', `${S.nm} ${X}`], stRows), true) : '';
+  const blocks = C.map((x) => {
+    const peers = L.filter(p => p !== S && p.ckey === S.ckey && p.subj[k].some(y => y.key === x.key)).sort((a, b) => hash(S.slug + x.key + a.slug) - hash(S.slug + x.key + b.slug));
+    const STD = /^(Mathematics: (Analysis and Approaches|Applications and Interpretation)|English A: (Language and Literature|Literature)|English B|Biology|Chemistry|Physics|Computer Science|Design Technology|Environmental Systems and Societies|Sports, Exercise and Health Science)$/;
+    const raw = cleanC(x.raw) !== x.lab && !STD.test(cleanC(x.raw)) && !x.lab.endsWith(cleanC(x.raw)) ? ` 학교 표기는 "${esc(x.raw)}"예요.` : '';
+    const pt = peers.length ? pick([`같은 ${S.city || S.country}에서 ${peers.slice(0, 2).map(p => `<a href="${sHref(p)}">${esc(p.nm)}</a>`).join(', ')}${peers.length > 2 ? ` 등 ${peers.length}곳` : ''}도 이 과목을 열어요.`, `${S.city || S.country} 학교 중 ${peers.length}곳이 이 과목을 같이 열어요(예: <a href="${sHref(peers[0])}">${esc(peers[0].nm)}</a>).`], S.slug + x.key) : `정리된 ${S.city || S.country} 학교 중 이 과목은 ${S.nm}에서만 확인돼요.`;
+    return `<div class="x-cblk"><h3>${esc(S.nm)} ${esc(x.lab)} 과외</h3><p>${pick(BLK, S.slug + x.key)(S, x, pt, raw)}${GUIDE[x.key] ? ` <a href="${gHref(x.key)}">${esc(x.lab)} 평가 구성 →</a>` : ''}</p></div>`;
+  }).join('');
+  const secC = n ? sec('COURSES', `${S.nm} ${X} 과목별 과외`, pick([`학교 공식 과목표에 있는 ${X} ${n}개를 과목마다 나눴어요.`, `${n}개 과목, 학교 표기 그대로예요.`, `${S.nm} ${X} 과목 ${n}개예요.`], S.slug + k), blocks) : '';
+  const pts = choicePts(S, k);
+  const secQ = pts.length ? sec('CHECK', `${S.nm} ${X}, 먼저 확인할 것`, '', `<ul class="x-notes">${pts.map(t => `<li>${t}</li>`).join('')}</ul>`, true) : '';
+  const tk = S.tests.filter(t => TESTK[k].test(t));
+  let facts = [];
+  if (k === 'math') facts = [tk.length ? ['입학 수학 평가', esc(tk.join(', ')), link(sv(S.raw.admission_tests), '출처')] : null, S.results ? ['학교 공개 결과', esc(S.results), link(sv(S.raw.results), '출처')] : null, S.grades ? ['학년 범위', esc(S.grades), link(sv(S.raw.grades), '출처')] : null, S.founded ? ['개교', S.founded + '년', link(sv(S.raw.founded), '출처')] : null, S.students ? ['학생 수', esc(S.students), link(sv(S.raw.students), '출처')] : null, S.area ? ['위치', esc(where(S)), S.website ? link(S.website, host(S.website)) : ''] : null];
+  else if (k === 'english') facts = [tk.length ? ['입학 영어 평가', esc(tk.join(', ')), link(sv(S.raw.admission_tests), '출처')] : null, S.langp ? ['언어 수업', esc(S.langp), link(sv(S.raw.language_policy), '출처')] : null, S.nats ? ['학생 국적', esc(S.nats), link(sv(S.raw.nationalities), '출처')] : null, S.yearStart ? ['학년 시작', esc(S.yearStart), link(sv(S.raw.year_start), '출처')] : null];
+  else { facts = [S.accr.length ? ['인증', esc(S.accr.join(', ')), link(sv(S.raw.accreditation), '출처')] : null, S.boarding !== null && S.boarding !== undefined ? ['기숙사', S.boarding === true ? '있음' : S.boarding === false ? '없음' : esc(S.boarding), link(sv(S.raw.boarding), '출처')] : null, S.website ? ['학교 사이트', link(S.website, host(S.website)), ''] : null, S.yearStart ? ['학년 시작', esc(S.yearStart), link(sv(S.raw.year_start), '출처')] : null]; }
+  facts = facts.filter(Boolean);
+  const secF = facts.length ? sec('SCHOOL', pick([`${S.nm} ${X} 수업 전에 볼 학교 정보`, `${S.nm} 학교 정보(${X} 관련)`], S.slug + k), '', tbl(['항목', '내용', k === 'science' ? '' : '자료'], facts)) : '';
+  const near = L.filter(p => p !== S && p.ckey === S.ckey).sort((a, b) => hash(k + S.slug + a.slug) - hash(k + S.slug + b.slug)).slice(0, 4);
+  const secN = near.length ? sec('NEARBY', `${S.city || S.country} 다른 국제학교 ${X} 과외`, '', `<div class="x-chips2">${near.map(p => `<a href="${sHref(p)}">${esc(p.nm)} ${X} 과외</a>`).join('')}</div>`, true) : '';
+  const faq = [];
+  if (n && !(k === 'math' && n === C.filter(x => /Math A[AI]/.test(x.lab)).length)) faq.push([`${S.nm} ${jo(X, '은', '는')} 어떤 과목이 있어요?`, `${C.map(x => x.lab).join(', ')}${n > 1 ? `, ${n}개` : ''}예요(학교 공개 과목표 기준).`]);
+  if (tk.length) faq.push([`${S.nm} 입학할 때 ${X} 평가가 있어요?`, `학교 입학 안내에 ${esc(tk.join(', '))}${/[가-힣]$/.test(tk[tk.length - 1]) ? jo(tk[tk.length - 1], '이', '가').slice(tk[tk.length - 1].length) : '가'} 적혀 있어요.`]);
+  if (k === 'math' && C.some(x => x.P === 'AP')) faq.push([`${S.nm} AP 수학 시험은 언제예요?`, `AP 시험은 매년 5월 College Board 일정이에요. ${S.nm}의 AP 수학은 ${C.filter(x => x.P === 'AP').map(x => x.lab).join(', ')}이에요.`]);
+  if (k === 'math' && C.some(x => /Math A[AI]/.test(x.lab))) faq.push(pick([[`${S.nm} IB 수학은 AA·AI 중 뭐가 있어요?`, `${C.filter(x => /Math A[AI]/.test(x.lab)).map(x => x.lab).join('와 ')}가 과목표에 있어요. SL·HL 수준은 학생별로 정해요.`], [`${S.nm}에서 IB 수학은 어떤 과목으로 들어요?`, `학교 과목표 기준 ${C.filter(x => /Math A[AI]/.test(x.lab)).map(x => x.lab).join(', ')}이에요.`]], S.slug, 3));
+  if (k === 'english' && S.eal) faq.push([`${S.nm}에 영어 지원(EAL)이 있어요?`, esc(S.eal)]);
+  if (k === 'english' && C.some(x => /English B/.test(x.lab))) faq.push([`${S.nm}에서 English A와 B는 어떻게 달라요?`, `English A는 모국어 수준 문학·언어 과목이고, English B는 영어를 외국어로 배우는 과목이에요. ${S.nm}에는 둘 다 있어서 배정을 먼저 확인해요.`]);
+  if (k === 'science' && C.some(x => x.P === 'IB DP')) faq.push([`${S.nm} IB 과학 IA도 봐줘요?`, `${C.filter(x => x.P === 'IB DP').slice(0, 3).map(x => x.lab.replace('IB ', '')).join(', ')} 같은 ${S.nm} 과목 기준으로 연구 질문, 실험 설계, 데이터 처리를 피드백해요. 보고서는 학생이 직접 써요.`]);
+  if (k === 'science' && C.some(x => x.P === 'AP')) faq.push([`${S.nm} AP 과학은 몇 과목이에요?`, `공개 목록 기준 ${C.filter(x => x.P === 'AP').length}개(${C.filter(x => x.P === 'AP').map(x => x.lab.replace('AP ', '')).join(', ')})예요.`]);
+  faq.push(V.faqEnd(S));
+  const srcs = srcFor(S, k === 'math' ? ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'results', 'admission_tests', 'grades'] : k === 'english' ? ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'eal', 'language_policy', 'admission_tests', 'nationalities', 'year_start'] : ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'programmes', 'year_start']);
+  const secS = sec('SOURCES', `${S.nm} ${X} 자료 출처`, '', (srcs.length ? `<ul class="x-notes">${srcs.slice(0, 5).map(u => `<li>${link(u, esc(host(u)) + ' · ' + esc((() => { const pth = u.replace(/^https?:\/\/[^/]+/, ''); try { return decodeURI(pth); } catch (e) { return pth; } })().slice(0, 50) || '/'))}</li>`).join('')}</ul>` : '') + `<p class="x-src">${V.disc(S)}</p>`);
+  const box = k === 'math' ? [`${esc(S.nm)} 수학 메모`, [n ? ['수학 과목', n + '개'] : null, C.some(x => /Math AA/.test(x.lab)) ? ['IB 수학', C.filter(x => /Math A[AI]/.test(x.lab)).map(x => x.lab.slice(-2)).join('·')] : null, C.some(x => x.P === 'AP') ? ['AP 수학', C.filter(x => x.P === 'AP').length + '과목'] : null, S.grades ? ['학년', esc(S.grades)] : null]]
+    : k === 'english' ? [`${esc(S.nm)} 영어 메모`, [n ? ['영어 과목', n + '개'] : null, ['EAL', S.eal ? '있음' : '공개 자료 없음'], S.yearStart ? ['학년 시작', esc(S.yearStart)] : null]]
+    : [`${esc(S.nm)} 과학 메모`, [['과학 과목', n + '개'], ...Object.entries(C.reduce((a, x) => (a[x.P] = (a[x.P] || 0) + 1, a), {})).map(([p, c]) => [p, c + '과목'])]];
+  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › <a href="/country/${S.cslug}.html">${esc(S.country)}</a> › ${esc(S.nm)}`, `${esc(S.city || S.country)} · ${esc(progs.join('·') || '국제학교')}`, `${esc(S.nm)} ${X} 과외<br><em>${esc(top || progs.join('·') || X)}</em>`, lead, T(S.nm + ' ' + X + ' 과외'), `${esc(S.nm)} ${X} 상담 →`, box)}
+${pick([[secC, secP, secQ, secF], [secQ, secC, secF, secP], [secC, secF, secQ, secP]], S.slug + k, 6).join('\n')}
+${secN}${faqHtml(faq.slice(0, 5), `${esc(S.nm)} ${X} 과외 자주 묻는 질문`)}${secS}
+${endBlk(V.end(S), S.nm + ' ' + X + ' 과외', '과외 상담 신청 →')}</div>`;
+  return { file, path: '/' + file, cls: 'x-home', title, desc: `${S.ko} ${X} 과외: ${n ? C.map(x => x.lab).slice(0, 4).join(', ') : progs.join('·')}. 학교 공식 과목표 기준 1:1 온라인 수업.`.slice(0, 160), body, jsonld: [faqLd(faq.slice(0, 5)), crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html'], [S.country, 'country/' + S.cslug + '.html'], [S.nm, file]])] };
+};
+
+const subjGuide = (key, k, X, L, o) => {
+  const g = GUIDE[key]; const list = L.filter(S => S.subj[k].some(x => x.key === key)); if (!g || !list.length) return null;
+  const lab = list[0].subj[k].find(x => x.key === key).lab, file = 'subject/' + key + '.html';
+  const byC = {}; for (const S of list) (byC[S.country] ||= []).push(S);
+  const rows = Object.entries(byC).sort((a, b) => b[1].length - a[1].length).flatMap(([c, l]) => l.map(S => [esc(c), `<a href="${sHref(S)}">${esc(S.nm)} ${esc(lab)} 과외</a>`, esc(S.city || '-')]));
+  const faq = [[`${lab}는 어떤 과목이에요?`, g[0]], [`${lab} 평가는 어떻게 해요?`, g[1]], [`${lab}를 여는 국제학교는 어디예요?`, `이 사이트에 정리된 학교 중 ${list.length}곳이에요. ${list.slice(0, 5).map(S => S.nm).join(', ')} 등이에요.`]];
+  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › ${esc(lab)}`, `${X} 과목 안내`, `${esc(lab)} 과외<br><em>개설 학교 ${list.length}곳</em>`, `${g[0]} 아래 학교를 고르면 그 학교 과목표 기준 ${esc(lab)} 과외 안내로 이어져요.`, T(lab + ' 과외'), `${esc(lab)} 상담 →`, [`${esc(lab)} 요약`, [['개설 학교', list.length + '곳'], ['나라', Object.keys(byC).length + '개']]])}
+${sec('ABOUT', `${esc(lab)} 평가 구성`, '', `<p>${g[1]}</p><p class="x-src">과목 시험 기관(IBO·College Board·Cambridge 등)이 공개한 평가 구조 기준이에요. 학교마다 수업 순서와 학년이 다를 수 있어요.</p>`)}
+${sec('TUTORING', `${esc(lab)} 과외에서 다루는 것`, '', `<p>${g[2]}. 학교 진도와 과제 일정에 맞춰 1:1로 진행해요.</p>`, true)}
+${sec('SCHOOLS', `${esc(lab)}를 여는 국제학교 ${list.length}곳`, '학교 공식 과목표에서 확인된 곳만 넣었어요.', tbl(['나라', '학교', '도시'], rows))}
+${faqHtml(faq, `${esc(lab)} 과외 자주 묻는 질문`)}${endBlk(`${esc(lab)}, 학교 진도대로 같이 가요`, lab + ' 과외', '상담 신청 →')}</div>`;
+  return { file, path: '/' + file, cls: 'x-home', title: `${lab} 과외 | 개설 국제학교 ${list.length}곳 · 평가 구성 | ${o.siteName}`, desc: `${lab} 과외 안내: ${g[1]}`.slice(0, 160), body, jsonld: [faqLd(faq), crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html'], [lab, file]])] };
+};
+
+const subjCountry = (c, list, k, X, o) => {
   const file = 'country/' + cslug(c) + '.html';
   const cities = {}; for (const S of list) (cities[S.city || c] ||= []).push(S);
-  const href = (p) => p.old ? '/korea/' + p.old + '.html' : '/school/' + p.slug + '.html';
-  const blocks = Object.entries(cities).sort((a, b) => b[1].length - a[1].length).map(([ci, l]) => sec(ci.toUpperCase ? 'CITY' : 'CITY', `${esc(ci)} 국제학교 ${l.length}곳`, '', tbl(['학교', '프로그램', '학년'], l.map(p => [`<a href="${href(p)}"><b>${esc(p.ko)}</b></a>${p.short && p.short !== p.ko ? ' <small>' + esc(p.short) + '</small>' : ''}`, esc(progTxt(p) || '-'), esc(p.grades || '-')]))));
-  const nIB = list.filter(p => p.progs.includes('IB DP')).length, nAP = list.filter(p => p.progs.includes('AP')).length, nUK = list.filter(p => p.progs.includes('A Level') || p.progs.includes('IGCSE')).length;
-  const faq = [[`${c} 국제학교는 몇 곳 정리돼 있어요?`, `${Object.keys(cities).length}개 도시 ${list.length}곳이에요.`], [`${c}에서 IB 디플로마를 하는 학교는?`, nIB ? `${nIB}곳이에요. ${list.filter(p => p.progs.includes('IB DP')).slice(0, 5).map(p => p.nm).join(', ')} 등이에요.` : '정리된 학교 중에는 없어요.']];
-  if (nAP) faq.push([`${c}에서 AP 과목을 여는 학교는?`, `${nAP}곳이에요. ${list.filter(p => p.progs.includes('AP')).slice(0, 5).map(p => p.nm).join(', ')} 등이에요.`]);
-  const body = `<div class="x-sp">${hero(`<a href="/schools.html">국제학교 찾기</a> › ${esc(c)}`, `${esc(c)} · ${list.length}곳`, `${esc(c)} 국제학교<br><em>${list.length}곳 한눈에</em>`, `${Object.keys(cities).join(', ')}의 국제학교를 학교 공식 자료로 정리했어요. IB 디플로마 ${nIB}곳, AP ${nAP}곳, 영국식(IGCSE·A Level) ${nUK}곳이에요.`, T(c + ' 국제학교 상담'), '학교 선택 상담 →', [`${esc(c)} 요약`, [['학교', list.length + '곳'], ['IB DP', nIB + '곳'], ['AP', nAP + '곳'], ['영국식', nUK + '곳']]])}
-${blocks.join('\n')}${faqHtml(faq, `${esc(c)} 국제학교 자주 묻는 질문`)}${endBlk(`${esc(c)} 학교 고르기, 같이 봐요`, c + ' 국제학교 상담', '상담 신청 →')}</div>`;
-  return { file, path: '/' + file, cls: 'x-home', title: `${c} 국제학교 ${list.length}곳 | 도시별 IB·AP·영국식 학교 목록 | ${o.siteName}`, desc: `${c} ${Object.keys(cities).slice(0, 4).join('·')} 국제학교 ${list.length}곳의 커리큘럼과 학년을 학교 공식 자료로 정리했어요.`, body, jsonld: [faqLd(faq), crumbLd(o.origin, [['국제학교 찾기', 'schools.html'], [c, file]])] };
+  const blocks = Object.entries(cities).sort((a, b) => b[1].length - a[1].length).map(([ci, l]) => sec('CITY', `${esc(ci)} 국제학교 ${X} 과외 ${l.length}곳`, '', tbl(['학교', `${X} 과목`, '과정'], l.map(S => [`<a href="${sHref(S)}"><b>${esc(S.nm)} ${X} 과외</b></a>`, esc(labs(S, k, 4)), esc(S.progs.filter(p => PROG[p]).join('·') || '-')]))));
+  const cnt = {}; for (const S of list) for (const x of S.subj[k]) cnt[x.lab] = (cnt[x.lab] || 0) + 1;
+  const topC = Object.entries(cnt).sort((a, b) => b[1] - a[1]).slice(0, 4);
+  const faq = [[`${c}에서 ${X} 과외 안내가 있는 국제학교는 몇 곳이에요?`, `${Object.keys(cities).length}개 도시 ${list.length}곳이에요.`]];
+  if (topC.length) faq.push([`${c} 국제학교에서 많이 여는 ${X} 과목은?`, topC.map(([l, n]) => `${l} ${n}곳`).join(', ') + '이에요(학교 공개 과목표 기준).']);
+  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › ${esc(c)}`, `${esc(c)} · ${list.length}곳`, `${esc(c)} 국제학교<br><em>${X} 과외 ${list.length}곳</em>`, `${Object.keys(cities).join(', ')} 국제학교의 ${X} 과목을 학교 공식 과목표로 정리했어요. 학교를 누르면 과목별 ${X} 과외 안내가 나와요.`, T(c + ' 국제학교 ' + X + ' 과외'), `${X} 과외 상담 →`, [`${esc(c)} ${X}`, [['학교', list.length + '곳'], ...topC.slice(0, 3).map(([l, n]) => [esc(l), n + '곳'])]])}
+${blocks.join('\n')}${faqHtml(faq, `${esc(c)} 국제학교 ${X} 과외 자주 묻는 질문`)}${endBlk(`${esc(c)} 국제학교 ${X}, 같이 준비해요`, c + ' ' + X + ' 과외', '상담 신청 →')}</div>`;
+  return { file, path: '/' + file, cls: 'x-home', title: `${c} 국제학교 ${X} 과외 | 학교 ${list.length}곳 과목별 | ${o.siteName}`, desc: `${c} ${Object.keys(cities).slice(0, 4).join('·')} 국제학교 ${list.length}곳의 ${X} 과목과 과목별 과외 안내.`.slice(0, 160), body, jsonld: [faqLd(faq), crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html'], [c, file]])] };
 };
 
-/* ───────── ontutor.kr : 학교 개설 과목 과외 ───────── */
-const SUBK = { math: '수학', english: '영어', science: '과학' };
-const ontutorSchool = (S, ctx, o) => {
-  const file = 'school/' + S.slug + '.html';
-  const n = S.courses.length, gk = GROUPS.filter(([k]) => (S.byGroup[k] || []).length);
-  const progs = (() => { const a = S.progs.filter(p => /IB|AP|IGCSE|A Level/.test(p)); const ib = a.filter(p => /^IB/.test(p)); return (ib.length ? [ib.includes('IB DP') ? 'IB' : ib.join('·')] : []).concat(a.filter(p => !/^IB/.test(p))); })();
-  const title = pick([
-    `${S.nm} 과외 | ${progs.join('·')} 과목별 1:1 온라인 | ${o.siteName}`,
-    `${S.ko} ${progs[0] || ''} 과외 | 학교 개설 과목 ${n || ''}${n ? '개' : ''} 기준 | ${o.siteName}`,
-    `${S.nm} ${progs.join('·')} 과외 | ${S.city || S.country} 국제학교 과목 맞춤 | ${o.siteName}`,
-  ], S.slug).replace(/\s+\|/g, ' |').replace(/기준 \|/, n ? '기준 |' : '기준 |');
-  const lead = [`${jo(S.ko, '은', '는')} ${progs.join(', ')} 과정을 운영해요.`, n ? `학교가 공개한 과목 ${n}개를 과목군별로 나눴어요.` : '', S.results ? `학교 공개 결과: ${esc(S.results)}` : ''].filter(Boolean).join(' ');
-  const secA = gk.length ? sec('COURSES', `${S.nm} 개설 과목`, `${gk.map(([, l]) => l + ' ' + S.byGroup[gk.find(g => g[1] === l)[0]].length).join(', ')}개예요.`, tbl(['과목군', '과목', '과정'], gk.map(([k, l]) => [SUBK[k] ? `<a href="/school/${S.slug}/${k}.html">${l}</a>` : l, esc(S.byGroup[k].map(x => x[1]).join(', ')), [...new Set(S.byGroup[k].map(x => x[0]))].join('·')]))) : sec('COURSES', `${S.nm} 과정`, '학교가 과목 목록을 공개하지 않아 과정 단위로 정리했어요.', tbl(['과정', '내용'], progs.map(p => [p, PROG[p] ? PROG[p][1] : '-'])));
-  const chips = S.courses.slice().sort((a, b) => GORDER.indexOf(groupOf(a[1])) - GORDER.indexOf(groupOf(b[1]))).slice(0, 14).map(([p, c]) => `<span>${esc(S.nm)} ${esc(c.replace(/^AP /, 'AP '))} 과외</span>`).join('');
-  const secB = chips ? sec('TUTORING', `${S.nm} 과목별 1:1 과외`, '학교 과목 이름 그대로 수업 범위를 잡아요.', `<div class="x-chips2">${chips}</div>`, true) : '';
-  const subs = SUBS.filter(([k]) => (S.byGroup[k] || []).length);
-  const secC = subs.length ? sec('SUBJECT PAGES', `${S.nm} 과목별 페이지`, '', `<div class="x-chips2">${subs.map(([k, l]) => `<a href="/school/${S.slug}/${k}.html">${esc(S.nm)} ${l} 과외 →</a>`).join('')}</div>`) : '';
-  const same = ctx.L.filter(p => p !== S && p.country === S.country && p.progs.some(x => S.progs.includes(x) && /IB DP|^AP|IGCSE|A Level/.test(x))).sort((a, b) => hash(S.slug + a.slug) - hash(S.slug + b.slug)).slice(0, 4);
-  const secD = same.length ? sec('SAME CURRICULUM', `${S.country}에서 같은 과정을 하는 학교`, '', tbl(['학교', '과정', '공개 과목 수'], same.map(p => [`<a href="/school/${p.slug}.html">${esc(p.nm)}</a>`, esc(p.progs.filter(x => /IB|AP|IGCSE|A Level/.test(x)).join('·')), p.courses.length ? p.courses.length + '개' : '-']))) : '';
-  const faq = [];
-  const mAA = S.dp.filter(c => /analysis/i.test(c)).length, mAI = S.dp.filter(c => /interpretation/i.test(c)).length;
-  if (mAA || mAI) faq.push([`${S.nm} IB 수학은 AA와 AI 중 뭐가 있어요?`, `${[mAA ? 'Analysis and Approaches(AA)' : '', mAI ? 'Applications and Interpretation(AI)' : ''].filter(Boolean).join('와 ')}가 학교 과목표에 있어요.`]);
-  if (S.ap.length) faq.push([`${S.nm}에는 AP 과목이 몇 개 있어요?`, `학교가 공개한 목록 기준 ${S.ap.length}개예요. ${S.ap.slice(0, 5).join(', ')} 등이에요.`]);
-  if (S.uk.length) faq.push([`${S.nm} IGCSE·A Level 과목은 뭐가 있어요?`, `${S.uk.slice(0, 6).join(', ')} 등 ${S.uk.length}개가 공개돼 있어요.`]);
-  if (S.results) faq.push([`${S.nm} 시험 결과는 공개돼 있어요?`, `학교가 공개한 내용은 이래요: ${esc(S.results)}`]);
-  faq.push([`${S.nm} 학생은 ${S.country === '한국' ? '방과 후' : '현지 시간'}에 맞춰 수업할 수 있어요?`, `온라인 1:1이라 ${S.city || S.country} 시간대에 맞춰 요일과 시간을 정해요.`]);
-  const ld = [['학교별 과외', 'schools.html'], [S.nm, file]];
-  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 과외</a> › ${esc(S.country)} › ${esc(S.nm)}`, `${esc(S.city || S.country)} · ${esc(progs.join('·'))}`, `${esc(S.nm)}<br><em>${esc(progs.join('·'))} 과외</em>`, lead, T(S.nm + ' 과외'), `${esc(S.nm)} 과외 상담 →`, [`${esc(S.nm)} 과목 메모`, [['과정', esc(progs.join('·'))], n ? ['공개 과목', n + '개'] : null, mAA || mAI ? ['IB 수학', [mAA ? 'AA' : '', mAI ? 'AI' : ''].filter(Boolean).join('·')] : null, S.ap.length ? ['AP', S.ap.length + '과목'] : null]], subs[0] ? `<a class="x-btn s" href="/school/${S.slug}/${subs[0][0]}.html">${esc(S.nm)} ${subs[0][1]} 과외</a>` : '')}
-${pick([[secA, secC, secB], [secA, secB, secC], [secC, secA, secB]], S.slug, 3).join('\n')}
-${secD}${faqHtml(faq.slice(0, 5), `${esc(S.nm)} 과외 자주 묻는 질문`)}${srcList(S, 5)}
-${endBlk(`${esc(S.nm)} 과목, 학교 진도대로 같이 가요`, S.nm + ' 과외', '과외 상담 신청 →')}</div>`;
-  return { file, path: '/' + file, cls: 'x-home', title, desc: `${S.ko} ${progs.join('·')} 과외. ${n ? '학교 개설 과목 ' + n + '개' : '학교 과정'} 기준 1:1 온라인 수업, ${S.city || S.country} 시간대 맞춤.`.slice(0, 160), body, jsonld: [faqLd(faq.slice(0, 5)), crumbLd(o.origin, ld)] };
-};
-const TEST = {
-  'IB DP': (c) => /analysis/i.test(c) ? 'SL: Paper 1(계산기 없음)·Paper 2 80% + IA 20% / HL: Paper 1~3 80% + IA 20%' : /interpretation/i.test(c) ? 'SL: Paper 1·2(계산기 사용) 80% + IA 20% / HL: Paper 1~3 80% + IA 20%' : /math/i.test(c) ? '외부 시험 80% + 내부평가(IA) 20%' : /language and literature|literature/i.test(c) ? 'SL: Paper 1·2 70% + 개별 구술(IO) 30% / HL: Paper 1·2 + HL 에세이 + IO' : /physics|chemistry|biology|sports/i.test(c) ? 'Paper 1·2 외부 시험 80% + 과학 탐구(IA) 20%' : /economics|history|geography|psychology|business|global politics/i.test(c) ? '외부 시험 + 내부평가(IA)' : '외부 시험 + 내부평가(IA)',
-  'AP': (c) => /calculus|statistics|precalc/i.test(c) ? '객관식 50% + 서술형 50%, 5월 시험(1~5점)' : /english/i.test(c) ? '객관식 45% + 서술형 에세이 55%, 5월 시험' : /physics|chemistry|biology|environmental/i.test(c) ? '객관식 + 서술형(실험 설계 포함), 5월 시험' : '객관식 + 서술형, 5월 시험(1~5점)',
-  'IGCSE': () => '학년 말 외부 시험(보통 Year 11 5~6월)', 'A Level': () => 'AS(Year 12)·A2(Year 13) 외부 시험',
-};
-const WHEN = { 'IB DP': '11~12학년(2년)', 'AP': '학교가 정한 학년(보통 10~12학년)', 'IGCSE': 'Year 10~11', 'A Level': 'Year 12~13' };
-const ontutorSub = (S, k, ctx, o) => {
-  const L = S.byGroup[k] || []; if (!L.length) return null;
-  const X = SUBK[k], file = 'school/' + S.slug + '/' + k + '.html';
-  const top = L.slice(0, 2).map(x => x[1]).join(' · ');
-  const title = `${S.nm} ${X}과외 · ${top} | ${o.siteName}`.replace(/\s+/g, ' ');
-  const byP = {}; for (const [p, c] of L) (byP[p] ||= []).push(c);
-  const lead = `${S.ko} ${X} 과목은 ${Object.entries(byP).map(([p, l]) => `${p} ${l.length}개`).join(', ')}예요. 학교 과목 이름 그대로 범위를 잡아 1:1로 수업해요.`;
-  const secA = sec('COURSES', `${S.nm} ${X} 과목`, '학교 공식 과목표 기준이에요.', tbl(['과목', '과정·학년', '평가 구성'], L.map(([p, c]) => [esc(c), p + '<br><small>' + (WHEN[p] || '') + '</small>', TEST[p] ? TEST[p](c) : '-'])));
-  const others = ctx.L.filter(p => p !== S && p.ckey === S.ckey && (p.byGroup[k] || []).length).sort((a, b) => hash(S.slug + a.slug) - hash(S.slug + b.slug)).slice(0, 4);
-  const og = GROUPS.filter(([kk]) => kk !== k && (S.byGroup[kk] || []).length);
-  const secO = og.length ? sec('COMBINATION', `${S.nm}에서 ${jo(X, '과', '와')} 같이 고르는 과목`, `${S.nm} 과목표의 나머지 ${og.reduce((a, [kk]) => a + S.byGroup[kk].length, 0)}개예요. 과목 조합에 따라 ${X} 수업 시간을 나눠요.`, tbl(['과목군', '과목'], og.map(([kk, l]) => [l + ' ' + S.byGroup[kk].length, esc(S.byGroup[kk].map(x => x[1]).slice(0, 12).join(', ') + (S.byGroup[kk].length > 12 ? ' 외' : ''))])), true) : '';
-  const facts = [S.results ? `<li><b>학교 공개 결과</b> ${esc(S.results)}</li>` : '', S.yearStart ? `<li><b>학년 시작</b> ${esc(S.yearStart)}</li>` : '', S.students ? `<li><b>학생 수</b> ${esc(S.students)}</li>` : '', S.grades ? `<li><b>학년</b> ${esc(S.grades)}</li>` : ''].filter(Boolean);
-  const secF = facts.length ? sec('SCHOOL', `${S.nm} 기본 정보`, '', `<ul class="x-notes">${facts.join('')}</ul>`) : '';
-  const secB = others.length ? sec('NEARBY', `${S.city || S.country} 다른 학교 ${X}과외`, '', `<div class="x-chips2">${others.map(p => `<a href="/school/${p.slug}/${k}.html">${esc(p.nm)} ${X}과외 · ${esc(p.byGroup[k][0][1])}${p.byGroup[k].length > 1 ? ' 외 ' + (p.byGroup[k].length - 1) : ''}</a>`).join('')}</div>`, true) : '';
-  const sib = SUBS.filter(([kk]) => kk !== k && (S.byGroup[kk] || []).length);
-  const secK = sec('KEYWORDS', `${S.nm} ${X} 수업 범위`, '학교 과목 이름 하나하나를 수업 단위로 잡아요.', `<div class="x-chips2">${L.map(([p, c]) => `<span>${esc(S.nm)} ${esc(c)} 과외</span>`).join('')}${sib.map(([kk, l]) => `<a href="/school/${S.slug}/${kk}.html">${esc(S.nm)} ${l}과외 →</a>`).join('')}</div>`);
-  const faq = [[`${S.nm} ${jo(X, '은', '는')} 어떤 과목이 있어요?`, `${L.length > 6 ? L.map(x => x[1]).slice(0, 6).join(', ') + ' 등이에요' : L.map(x => x[1]).join(', ') + '가 있어요'}.`]];
-  if (byP['IB DP']) faq.push(pick([[`${S.nm} IB ${X} IA도 같이 봐요?`, `${byP['IB DP'][0]} IA는 주제 잡기와 구조, 선생님 피드백 반영까지 같이 봐요. 글은 학생이 직접 써요(IB 학업 윤리 규정).`], [`${S.nm} ${X} 내부평가는 어떻게 준비해요?`, `${S.nm} 과목표의 ${byP['IB DP'].length}개 IB ${X} 과목 중 학생이 듣는 과목 기준으로 IA 주제부터 정해요. 대신 써 주지는 않아요.`]], S.slug + k));
-  if (byP['AP']) faq.push([`${S.nm} AP ${X} 시험은 언제예요?`, 'AP 시험은 매년 5월 College Board 일정으로 치러요. 학교 수업 진도에 맞춰 3~4월부터 기출 위주로 정리해요.']);
-  if (byP['IGCSE'] || byP['A Level']) faq.push([`${S.nm} ${X} IGCSE·A Level 준비는 어떻게 해요?`, '학교가 쓰는 시험 기관(Cambridge·Edexcel 등)의 기출과 채점 기준에 맞춰 준비해요.']);
-  if (og.length) faq.push([`${S.nm}에서 ${X} 말고 다른 과목도 같이 봐줄 수 있어요?`, `${og.slice(0, 2).map(([kk, l]) => l + '(' + S.byGroup[kk][0][1] + ' 등)').join(', ')}도 같은 방식으로 수업해요.`]);
-  else faq.push([`${S.nm} ${X}과외는 온라인으로 해요?`, `네, 1:1 화상 수업이고 ${S.city || S.country} 시간대에 맞춰요.`]);
-  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 과외</a> › <a href="/school/${S.slug}.html">${esc(S.nm)}</a> › ${X}`, `${esc(S.city || S.country)} · ${esc(S.nm)} ${X}`, `${esc(S.nm)} ${X}과외<br><em>${esc(L[0][1])}</em>`, lead, T(S.nm + ' ' + X + ' 과외'), `${esc(S.nm)} ${X} 상담 →`, [`${esc(S.nm)} ${X} 메모`, Object.entries(byP).map(([p, l]) => [p, l.length + '과목'])], sib.length ? `<a class="x-btn s" href="/school/${S.slug}/${sib[0][0]}.html">${esc(S.nm)} ${sib[0][1]}과외</a>` : '')}
-${secA}${pick([[secO, secF, secK], [secF, secO, secK], [secK, secO, secF]], S.slug, 9).join('')}${secB}${faqHtml(faq.slice(0, 5), `${esc(S.nm)} ${X}과외 자주 묻는 질문`)}${endBlk(`${esc(S.nm)} ${X}, 학교 과목 그대로 준비해요`, S.nm + ' ' + X + ' 과외', '과외 상담 신청 →')}</div>`;
-  return { file, path: '/' + file, cls: 'x-home', title, desc: `${S.ko} ${X}과외: ${L.map(x => x[1]).slice(0, 4).join(', ')}. 학교 공식 과목표 기준 1:1 온라인.`.slice(0, 160), body, jsonld: [faqLd(faq.slice(0, 5)), crumbLd(o.origin, [['학교별 과외', 'schools.html'], [S.nm, 'school/' + S.slug + '.html'], [X, file]])] };
-};
-
-/* ───────── intlschool.co.kr : 입학·전학 ───────── */
-const TESTD = [[/MAP/i, 'MAP Growth', '컴퓨터 적응형 수학·읽기 시험'], [/WIDA|MODEL|ACCESS/i, 'WIDA', '영어 4영역(듣기·말하기·읽기·쓰기) 수준 평가'], [/CAT4|CAT 4|cognitive/i, 'CAT4', '언어·수리·비언어·공간 추론 인지 검사'], [/ISEB|pretest/i, 'ISEB Pre-Test', '영국식 사립학교 입학 적성 시험'], [/interview|면접/i, '면접', '학생(·학부모) 면담'], [/writing|essay|에세이|작문/i, '작문', '영어 글쓰기 샘플'], [/math|수학/i, '수학 평가', '학교 자체 수학 시험'], [/english|reading|영어/i, '영어 평가', '학교 자체 영어 평가'], [/report|transcript|성적/i, '성적표', '이전 학교 성적 서류'], [/recommend|reference|추천/i, '추천서', '이전 학교 교사 추천서']];
-const testRows = (tests) => { const out = []; for (const t of tests) { const m = TESTD.find(([re]) => re.test(t)); out.push([esc(t), m ? m[2] : '학교 안내 참고']); } return out; };
-const intlSchool = (S, ctx, o) => {
-  const file = 'school/' + S.slug + '.html';
-  const title = pick([
-    `${S.ko} 입학 | 입학 평가·나이 기준·EAL·전학 준비 | ${o.siteName}`,
-    `${S.nm} 입학 준비 | ${S.tests.length ? S.tests.slice(0, 2).join('·') + ' 평가' : '지원 절차'}·학년 배정 | ${o.siteName}`,
-    `${S.nm} 입학·전학 가이드 | ${S.city || S.country} ${S.yearStart ? S.yearStart + ' 학년 시작' : '지원 절차'} | ${o.siteName}`,
-  ], S.slug);
-  const lead = [S.yearStart ? `${jo(S.ko, '은', '는')} 새 학년이 ${esc(S.yearStart)}에 시작해요.` : `${S.ko} 입학 준비를 학교 공식 안내로 정리했어요.`, S.tests.length ? `입학 때 ${esc(S.tests.slice(0, 3).join(', '))}${S.tests.length > 3 ? ' 등' : ''}을 봐요.` : '', S.eal ? '영어 지원 과정이 있어요.' : ''].filter(Boolean).join(' ');
-  const secA = S.steps.length ? sec('STEPS', `${S.nm} 지원 순서`, `학교 입학 안내에 적힌 ${S.steps.length}단계예요.`, `<ol class="x-notes">${S.steps.map(x => `<li>${esc(x)}</li>`).join('')}</ol>${S.fee ? `<p class="x-src">지원비: ${esc(S.fee)} · ${link(sv(S.raw.application_fee), '출처')}</p>` : ''}`) : '';
-  const secB = S.tests.length ? sec('ASSESSMENT', `${S.nm} 입학 평가`, '평가 이름은 학교 표기 그대로예요.', tbl(['평가', '무엇을 보나'], testRows(S.tests)) + `<p class="x-src">${link(sv(S.raw.admission_tests), '학교 입학 평가 안내')}</p>`, true) : '';
-  const secC = S.cutoff || S.yearStart ? sec('AGE & GRADE', `${S.nm} 나이·학년 기준`, '학년 배정은 생일 기준일로 정해요. 한국 학년과 다를 수 있어요.', `<ul class="x-notes">${[S.cutoff ? `<li><b>생일 기준</b> ${esc(S.cutoff)} · ${link(sv(S.raw.age_cutoff), '출처')}</li>` : '', S.yearStart ? `<li><b>학년 시작</b> ${esc(S.yearStart)}</li>` : '', S.grades ? `<li><b>학년 범위</b> ${esc(S.grades)}</li>` : ''].join('')}</ul>`) : '';
-  const secD = S.eal || S.langp ? sec('ENGLISH SUPPORT', `${S.nm} 영어 지원(EAL)`, '', `<ul class="x-notes">${[S.eal ? `<li>${esc(S.eal)} · ${link(sv(S.raw.eal), '출처')}</li>` : '', S.langp ? `<li><b>언어 수업</b> ${esc(S.langp)}</li>` : ''].join('')}</ul>`, true) : '';
-  const secE = S.knote ? sec('ELIGIBILITY', `한국 학생 ${S.nm} 입학 자격`, '', `<p>${esc(S.knote)}</p><p class="x-src">${link(sv(S.raw.korean_note), '출처')}</p>`) : '';
-  const pe = peersOf(ctx, S).filter(p => p.tests.length || p.yearStart || p.eal);
-  const secF = pe.length ? sec('COMPARE', `${S.city || S.country} 다른 학교 입학 비교`, '', tbl(['학교', '학년 시작', '입학 평가', '영어 지원'], pe.map(p => [`<a href="/school/${p.slug}.html">${esc(p.nm)}</a>`, esc(p.yearStart || '-'), esc(p.tests.slice(0, 3).join(', ') || '-'), p.eal ? '있음' : '-'])), true) : '';
-  const faq = [];
-  if (S.tests.length) faq.push([`${S.nm} 입학시험은 뭐예요?`, `${esc(S.tests.join(', '))}이에요. 학교 공식 입학 안내 기준이에요.`]);
-  if (S.cutoff) faq.push([`${jo(S.nm, '은', '는')} 생일로 학년을 어떻게 정해요?`, esc(S.cutoff)]);
-  if (S.eal) faq.push([`영어를 잘 못해도 ${S.nm}에 들어갈 수 있어요?`, esc(S.eal)]);
-  if (S.knote) faq.push([`한국 학생이 ${S.nm}에 지원할 때 확인할 조건은?`, esc(S.knote)]);
-  if (S.fee) faq.push([`${S.nm} 지원비는 얼마예요?`, `${esc(S.fee)}예요. 학교 공지 기준이고 바뀔 수 있어요.`]);
-  if (S.yearStart) faq.push([`${S.nm}에 학기 중간에 전학할 수 있어요?`, `새 학년은 ${esc(S.yearStart)}에 시작해요. 학기 중 입학 가능 여부와 자리는 학교 입학처에 확인해야 해요.`]);
-  const ld = [['학교별 입학 가이드', 'schools.html'], [S.nm, file]];
-  const box = [S.yearStart ? ['학년 시작', esc(S.yearStart)] : null, S.tests.length ? ['입학 평가', esc(S.tests.slice(0, 3).join(', '))] : null, S.eal ? ['영어 지원', '있음'] : null, S.fee ? ['지원비', esc(S.fee)] : null];
-  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 입학 가이드</a> › ${esc(S.country)} › ${esc(S.nm)}`, `${esc(S.city || S.country)} · 입학·전학`, `${esc(S.nm)} 입학,<br><em>무엇을 준비하나요</em>`, lead, T(S.nm + ' 입학 상담'), `${esc(S.nm)} 입학 상담 →`, [`${esc(S.nm)} 입학 메모`, box])}
-${pick([[secB, secA, secC], [secA, secB, secC], [secC, secB, secA]], S.slug, 5).join('\n')}${secD}${secE}${secF}
-${faqHtml(faq.slice(0, 5), `${esc(S.nm)} 입학 Q&amp;A`, 'Q&amp;A')}${srcList(S, 5)}
-${endBlk(`${esc(S.nm)} 입학, 평가부터 같이 준비해요`, S.nm + ' 입학 상담', '입학 상담 신청 →')}</div>`;
-  return { file, path: '/' + file, cls: 'x-home', title, desc: `${S.ko} 입학 가이드: ${[S.yearStart ? '학년 시작 ' + S.yearStart : '', S.tests.length ? '입학 평가 ' + S.tests.slice(0, 3).join('·') : '', S.eal ? 'EAL 영어 지원' : ''].filter(Boolean).join(', ')}. 학교 공식 안내 기준.`.slice(0, 160), body, jsonld: [faqLd(faq.slice(0, 5)), crumbLd(o.origin, ld)] };
-};
-
-/* 허브 /schools.html */
-const hub = (key, ctx, o, L, href, cols, row, title, h1, lead, note) => {
+const subjHub = (k, X, L, guides, o) => {
   const byC = {}; for (const S of L) (byC[S.country] ||= []).push(S);
   const order = Object.entries(byC).sort((a, b) => (a[0] === '한국' ? -1 : b[0] === '한국' ? 1 : b[1].length - a[1].length));
-  const blocks = order.map(([c, l]) => sec(key === 'kukje' ? `<a href="/country/${cslug(c)}.html">${esc(c)} →</a>` : 'COUNTRY', `${esc(c)} ${l.length}곳`, '', tbl(cols, l.map(row))));
-  const body = `<div class="x-sp">${hero(h1.crumb, h1.eye, h1.h, lead, T(h1.topic), h1.cta, [h1.boxT, order.slice(0, 6).map(([c, l]) => [c, l.length + '곳'])])}${blocks.join('\n')}${note || ''}</div>`;
-  return { file: 'schools.html', path: '/schools.html', cls: 'x-home', title, desc: lead.slice(0, 160), body, jsonld: [crumbLd(o.origin, [[h1.eye, 'schools.html']])] };
+  const blocks = order.map(([c, l]) => sec(`<a href="/country/${cslug(c)}.html">${esc(c)} →</a>`, `${esc(c)} ${l.length}곳`, '', tbl(['학교', '도시', `${X} 과목`], l.map(S => [`<a href="${sHref(S)}"><b>${esc(S.nm)} ${X} 과외</b></a>`, esc(S.city || '-'), esc(labs(S, k))]))));
+  const gl = guides.length ? sec('SUBJECTS', `${X} 과목별 안내`, '과목을 고르면 평가 구성과 그 과목을 여는 학교가 나와요.', `<div class="x-chips2">${guides.map(([key, lab, n]) => `<a href="${gHref(key)}">${esc(lab)} 과외 · ${n}곳</a>`).join('')}</div>`, true) : '';
+  const lead = `국제학교 ${L.length}곳의 ${X} 과목을 학교 공식 과목표로 정리했어요. 학교를 고르면 그 학교 ${X} 과목마다 과외 안내가 나와요.`;
+  const body = `<div class="x-sp">${hero('학교별 ' + X + ' 과외', `학교별 ${X} 과외`, `우리 학교 ${X},<br><em>과목 이름 그대로</em>`, lead, T('학교별 ' + X + ' 과외'), `${X} 과외 상담 →`, ['나라별 학교 수', order.slice(0, 6).map(([c, l]) => [c, l.length + '곳'])])}${gl}${blocks.join('\n')}</div>`;
+  return { file: 'schools.html', path: '/schools.html', cls: 'x-home', title: `학교별 ${X} 과외 | 국제학교 ${L.length}곳 ${X} 과목 기준 | ${o.siteName}`, desc: lead.slice(0, 160), body, jsonld: [crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html']])] };
 };
 
+const META = {};
 const ORIG = (key) => ({ origin: SITES[key].origin || ('https://' + SITES[key].domain), siteName: SITES[key].name });
 const build = async (key) => {
-  const ctx = await load(); const o = ORIG(key); const pages = [];
-  if (key === 'kukje') {
-    const L = ctx.L;
-    for (const S of L) if (!S.old) pages.push(kukjeSchool(S, ctx, o));
-    for (const [c, l] of Object.entries(ctx.byCountry)) pages.push(kukjeCountry(c, l, ctx, o));
-    pages.push(hub(key, ctx, o, L, null, ['학교', '도시', '프로그램', '학년'], (p) => [`<a href="${p.old ? '/korea/' + p.old + '.html' : '/school/' + p.slug + '.html'}"><b>${esc(p.ko)}</b></a>`, esc(p.city || '-'), esc(progTxt(p) || '-'), esc(p.grades || '-')],
-      `국제학교 찾기 | 한국·해외 국제학교 ${L.length}곳 커리큘럼·학년 | ${o.siteName}`, { crumb: '국제학교 찾기', eye: '국제학교 찾기', h: `국제학교 ${L.length}곳,<br><em>나라별로 찾기</em>`, topic: '국제학교 선택 상담', cta: '학교 선택 상담 →', boxT: '나라별 학교 수' },
-      `한국과 해외에서 한국 학생이 많이 찾는 국제학교 ${L.length}곳을 학교 공식 자료로 정리했어요. 학교를 누르면 커리큘럼, 학년, 개교 연도, 같은 도시 학교 비교가 나와요.`));
-  } else if (key === 'ontutor') {
-    const L = ctx.L.filter(S => S.progs.some(p => /IB|AP|IGCSE|A Level/.test(p)));
-    for (const S of L) { pages.push(ontutorSchool(S, ctx, o)); for (const [k] of SUBS) { const p = ontutorSub(S, k, ctx, o); if (p) pages.push(p); } }
-    pages.push(hub(key, ctx, o, L, null, ['학교', '과정', '과목 과외'], (p) => [`<a href="/school/${p.slug}.html"><b>${esc(p.nm)}</b></a> <small>${esc(p.city || '')}</small>`, esc(p.progs.filter(x => /IB|AP|IGCSE|A Level/.test(x)).join('·')), SUBS.filter(([k]) => (p.byGroup[k] || []).length).map(([k, l]) => `<a href="/school/${p.slug}/${k}.html">${l}</a>`).join(' · ') || '-'],
-      `학교별 IB·AP 과외 | 국제학교 ${L.length}곳 개설 과목 기준 | ${o.siteName}`, { crumb: '학교별 과외', eye: '학교별 과외', h: `우리 학교 과목 그대로,<br><em>학교별 IB·AP 과외</em>`, topic: '학교별 과외 상담', cta: '과외 상담 →', boxT: '나라별 학교 수' },
-      `IB·AP·IGCSE·A Level을 운영하는 국제학교 ${L.length}곳의 개설 과목을 학교 공식 자료로 정리했어요. 학교와 과목을 고르면 그 과목 이름 그대로 1:1 수업 범위를 잡아요.`));
-  } else if (key === 'intl') {
-    const L = ctx.L.filter(S => S.tests.length || S.steps.length || S.yearStart || S.eal || S.knote || S.cutoff);
-    for (const S of L) pages.push(intlSchool(S, ctx, o));
-    pages.push(hub(key, ctx, o, L, null, ['학교', '학년 시작', '입학 평가', '영어 지원'], (p) => [`<a href="/school/${p.slug}.html"><b>${esc(p.nm)}</b></a> <small>${esc(p.city || '')}</small>`, esc(p.yearStart || '-'), esc(p.tests.slice(0, 3).join(', ') || '-'), p.eal ? '있음' : '-'],
-      `학교별 입학 가이드 | 국제학교 ${L.length}곳 입학 평가·나이 기준·EAL | ${o.siteName}`, { crumb: '학교별 입학 가이드', eye: '학교별 입학 가이드', h: `국제학교 ${L.length}곳,<br><em>입학 준비 한눈에</em>`, topic: '국제학교 입학 상담', cta: '입학 상담 →', boxT: '나라별 학교 수' },
-      `국제학교 ${L.length}곳의 입학 평가, 생일 기준, 학년 시작 월, 영어 지원(EAL), 한국 학생 입학 자격을 학교 공식 입학 안내로 정리했어요.`));
-  }
+  const ctx = await load(); prepSubj(ctx); const o = ORIG(key); const [k, X] = SUBJ[key]; const pages = [];
+  const L = ctx.L.filter(S => eligible(S, k));
+  for (const S of L) pages.push(subjSchool(S, k, X, ctx, o, L));
+  const cnt = {}; for (const S of L) for (const x of S.subj[k]) { (cnt[x.key] ||= [x.lab, 0])[1]++; }
+  const guides = [];
+  for (const [key, [lab, n]] of Object.entries(cnt).sort((a, b) => b[1][1] - a[1][1])) { const p = subjGuide(key, k, X, L, o); if (p) { pages.push(p); guides.push([key, lab, n]); } }
+  const byC = {}; for (const S of L) (byC[S.country] ||= []).push(S);
+  for (const [c, l] of Object.entries(byC)) pages.push(subjCountry(c, l, k, X, o));
+  pages.push(subjHub(k, X, L, guides, o));
+  META[key] = { L, guides, byC, k, X, o };
   return pages;
 };
 
 const PREP = {};
 const prepare = async () => { for (const k of ['kukje', 'ontutor', 'intl']) PREP[k] = await build(k); return Object.fromEntries(Object.entries(PREP).map(([k, v]) => [k, v.length])); };
-// 메뉴에 학교 찾기 추가 + 페이지 합치기
-const NAVADD = { kukje: ['/schools.html', '국제학교 찾기'], ontutor: ['/schools.html', '학교별 과외'], intl: ['/schools.html', '학교별 입학'] };
+// 과목 전문 사이트: 이름·메뉴·홈 교체 + 페이지 합치기
+if (SITES.intl) { SITES.intl.name = 'IntlSchool 과학'; SITES.intl.short = 'IntlSchool 과학'; }
+const BRAND = {
+  kukje: { about: '국제학교 수학 전문. IB Math AA·AI, AP 미적분, IGCSE·A Level 수학을 학교 과목표 그대로 1:1로 준비해요.', title: (n) => `국제학교 수학 과외 | 학교별 IB·AP·IGCSE 수학 ${n}곳 | 국제학교.kr`, nav: [['/schools.html', '학교별 수학 과외'], ['/subject/ib-math-aa.html', 'IB 수학'], ['/subject/ap-calculus-ab.html', 'AP 수학'], ['/subject/igcse-mathematics.html', 'IGCSE·A레벨 수학'], ['/korea/', '한국 국제학교'], ['/contact.html', '수학 상담']] },
+  ontutor: { about: '국제학교 영어 전문. IB English A·B, AP English, IGCSE 영어를 학교 과목표 그대로 1:1로 준비해요.', title: (n) => `국제학교 영어 과외 | 학교별 IB English·AP 영어 ${n}곳 | ontutor`, nav: [['/schools.html', '학교별 영어 과외'], ['/subject/ib-english-a-language-and-literature.html', 'IB English A'], ['/subject/ib-english-b.html', 'IB English B'], ['/subject/ap-english-language.html', 'AP 영어'], ['/about.html', '선생님·수업'], ['/contact.html', '영어 상담']] },
+  intl: { about: '국제학교 과학 전문. IB·AP·IGCSE 물리·화학·생물과 실험 보고서(IA)를 학교 과목표 그대로 1:1로 준비해요.', logo: '<span class="mark mk-i">i</span><span>Intl<b>School</b> 과학</span>', title: (n) => `국제학교 과학 과외 | 학교별 IB·AP 물리·화학·생물 ${n}곳 | IntlSchool 과학`, nav: [['/schools.html', '학교별 과학 과외'], ['/subject/ib-biology.html', 'IB 생물'], ['/subject/ib-chemistry.html', 'IB 화학'], ['/subject/ib-physics.html', 'IB 물리'], ['/subject/ap-biology.html', 'AP 과학'], ['/contact.html', '과학 상담']] },
+};
+const HOWX = {
+  kukje: { h: '수학 과외는 이렇게 시작해요', items: [['과목·수준부터', 'IB Math AA·AI와 SL·HL, AP Calculus AB·BC처럼 학생이 듣는 수학 과목과 수준을 먼저 정리해요.'], ['단원과 시험 범위', '학교 진도표와 다음 시험 범위를 받아서 단원별로 수업 순서를 짜요.'], ['IA·서술형', 'IB 탐구 보고서(IA)는 주제와 구조를 피드백하고, AP 서술형은 풀이 쓰는 법을 연습해요.']],
+    faq: [['IB 수학 AA와 AI 중 어느 쪽이든 돼요?', '네, 학생 학교 과목표에 있는 과목 기준으로 수업해요. SL·HL도 학생 수준에 맞춰요.'], ['AP 미적분도 해요?', 'AP Calculus AB·BC, AP Statistics, AP Precalculus를 학교 수업 진도에 맞춰 준비해요.'], ['수업은 어디서 해요?', '1:1 화상 수업이에요. 학생이 있는 나라 시간대에 맞춰요.']] },
+  ontutor: { h: '영어 과외는 이렇게 시작해요', items: [['지금 쓰는 글부터', '학생이 쓰고 있는 에세이나 읽기 과제를 먼저 받아서 무엇이 막히는지 봐요.'], ['과목 기준 맞추기', 'IB English A·B, AP English Language·Literature처럼 학교 과목에 따라 평가 기준이 달라서 그 기준으로 피드백해요.'], ['구술·발표', 'IB 개별 구술(IO)이나 English B 구술처럼 말하기 평가도 연습해요.']],
+    faq: [['IB English A와 B는 어떻게 달라요?', 'English A는 모국어 수준의 문학·언어 과목이고, English B는 영어를 외국어로 배우는 과목이에요. 학교가 배정한 과목 기준으로 수업해요.'], ['에세이 대필도 해줘요?', '아니요. 구조와 근거, 표현을 피드백하고 글은 학생이 직접 써요.'], ['수업 시간은요?', '학생이 있는 나라 시간대에 맞춘 1:1 화상 수업이에요.']] },
+  intl: { h: '과학 과외는 이렇게 시작해요', items: [['과목·수준 확인', 'IB Biology·Chemistry·Physics(SL·HL), AP Physics 1·2·C처럼 학생 과목과 수준을 먼저 확인해요.'], ['실험 보고서(IA)', 'IB 과학 IA는 연구 질문, 실험 설계, 데이터 처리와 오차 분석을 단계별로 피드백해요.'], ['시험 문항', '계산 문항, 자료 분석, 서술형을 학교 시험과 외부 시험 형식에 맞춰 연습해요.']],
+    faq: [['과학 과목 여러 개를 같이 봐줄 수 있어요?', '학생이 듣는 과학 과목마다 범위를 나눠서 수업해요.'], ['IA 보고서를 대신 써줘요?', '아니요. 연구 질문과 설계, 데이터 처리를 피드백하고 보고서는 학생이 직접 써요(IB 학업 윤리 규정).'], ['수업은 어디서 해요?', '1:1 화상 수업이고 학생이 있는 나라 시간대에 맞춰요.']] },
+};
+const specHome = (key) => {
+  const { L, guides, byC, X, o } = META[key];
+  const order = Object.entries(byC).sort((a, b) => (a[0] === '한국' ? -1 : b[0] === '한국' ? 1 : b[1].length - a[1].length));
+  const secG = sec('SUBJECTS', `국제학교 ${X} 과목별 과외`, '과목을 고르면 평가 구성과 그 과목을 여는 학교가 나와요.', `<div class="x-chips2">${guides.map(([g, lab, n]) => `<a href="/subject/${g}.html">${esc(lab)} 과외 · ${n}곳</a>`).join('')}</div>`);
+  const secC = sec('COUNTRIES', `나라별 국제학교 ${X} 과외`, '', `<div class="x-chips2">${order.map(([c, l]) => `<a href="/country/${cslug(c)}.html">${esc(c)} ${X} 과외 · ${l.length}곳</a>`).join('')}</div>`, true);
+  const secS = order.slice(0, 6).map(([c, l]) => sec(esc(c), `${esc(c)} 학교별 ${X} 과외`, '', `<div class="x-chips2">${l.slice(0, 10).map(S => `<a href="/school/${S.slug}.html">${esc(S.nm)} ${X} 과외</a>`).join('')}${l.length > 10 ? `<a href="/country/${cslug(c)}.html">${esc(c)} 전체 ${l.length}곳 →</a>` : ''}</div>`)).join('');
+  const HX = HOWX[key]; const how = sec('HOW', HX.h, '', `<ol class="x-notes">${HX.items.map(([b, t]) => `<li><b>${b}</b> ${t}</li>`).join('')}</ol>`, true);
+  const faq = [[`어느 학교 ${X} 과외를 하나요?`, `${order.length}개 나라 국제학교 ${L.length}곳의 ${X} 과목이 정리돼 있어요. 목록에 없는 학교도 상담할 수 있어요.`]].concat(HX.faq);
+  const body = `<div class="x-sp">${hero(`국제학교 ${X} 전문`, `국제학교 ${X} 전문 · ${L.length}곳`, `국제학교 ${X} 과외<br><em>학교 과목 이름 그대로</em>`, `국제학교 ${L.length}곳의 ${X} 과목을 학교 공식 과목표로 정리했어요. 학교를 고르면 그 학교 ${X} 과목마다 1:1 과외 안내가 나와요.`, '/schools.html', `학교별 ${X} 과외 찾기 →`, [`${X} 전문`, [['학교', L.length + '곳'], ['과목 안내', guides.length + '개'], ['나라', order.length + '개']]], `<a class="x-btn s" href="${T('국제학교 ' + X + ' 과외')}">${X} 상담 신청</a>`)}${secG}${secC}${secS}${how}${faqHtml(faq, `국제학교 ${X} 과외 자주 묻는 질문`)}${endBlk(`국제학교 ${X}, 학교 과목 그대로 준비해요`, '국제학교 ' + X + ' 과외', '상담 신청 →')}</div>`;
+  return { spec: true, file: 'index.html', path: '/', cls: 'x-home', title: BRAND[key].title(L.length), desc: `국제학교 ${X} 전문 1:1 과외. ${L.length}개 학교의 ${X} 과목을 학교 공식 과목표로 정리했어요.`, body, jsonld: [faqLd(faq), { '@context': 'https://schema.org', '@type': 'WebSite', name: o.siteName, url: o.origin + '/' }] };
+};
 const _ws = globalThis.writeSite;
 globalThis.writeSite = (s, pages, css) => {
   const add = PREP[s.key];
   if (!add || !add.length) return _ws(s, pages, css);
-  if (Array.isArray(s.nav) && !s.nav.some(n => n[0] === NAVADD[s.key][0])) s = Object.assign({}, s, { nav: [s.nav[0], NAVADD[s.key]].concat(s.nav.slice(1)) });
-  const c = KIT.sites && KIT.sites[s.key]; if (c && Array.isArray(c.nav) && !c.nav.some(n => n[0] === NAVADD[s.key][0])) c.nav = [c.nav[0], NAVADD[s.key]].concat(c.nav.slice(1));
-  const have = new Set(pages.map(p => p.path));
-  return _ws(s, pages.concat(add.filter(p => !have.has(p.path))), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}');
+  const B = BRAND[s.key]; const paths = new Set(add.map(p => p.path).concat(pages.map(p => p.path)));
+  const nav = B.nav.filter(([h]) => h.startsWith('/contact') || paths.has(h) || paths.has(h + 'index.html'));
+  s = Object.assign({}, s, { nav, about: B.about, tagline: B.about }, B.logo ? { logo: B.logo, name: 'IntlSchool 과학', short: 'IntlSchool 과학' } : {});
+  const c = KIT.sites && KIT.sites[s.key]; if (c) { c.nav = nav; c.home = null; }
+  const home = specHome(s.key);
+  const addPaths = new Set(add.map(p => p.path));
+  const base = pages.filter(p => p.path !== '/' && p.path !== '/index.html' && !addPaths.has(p.path));
+  return _ws(s, [home].concat(base, add), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}.x-cblk{padding:16px 0;border-top:1px solid var(--line,#e8e8e8)}.x-cblk:first-child{border-top:0}.x-cblk h3{font-size:19px;margin:0 0 6px}.x-cblk p{margin:4px 0}');
 };
 globalThis.INTLSCH = { load, prepare, build, PREP };
 })();
