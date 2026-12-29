@@ -112,7 +112,7 @@ const peersOf = (ctx, S, n = 4, salt = 0) => { const P = (ctx.byCity[S.ckey] || 
 const hero = (crumb, eye, h1, lead, ctaHref, ctaLabel, box, sec2) => `<section class="x-hero"><div class="wrap x-grid">
  <div><div class="x-crumb">${crumb}</div><span class="x-eye">${eye}</span><h1>${h1}</h1><p class="x-sub">${lead}</p>
   <div class="x-cta"><a class="x-btn p" href="${ctaHref}"><span>${ctaLabel}</span></a>${sec2 || ''}</div></div>
- <aside class="x-whobox"><h3>${box[0]}</h3><ul>${box[1].filter(Boolean).map(([b, t]) => `<li><b>${b}</b> ${t}</li>`).join('')}</ul></aside>
+ ${typeof box === 'string' ? box : `<aside class="x-whobox"><h3>${box[0]}</h3><ul>${box[1].filter(Boolean).map(([b, t]) => `<li><b>${b}</b> ${t}</li>`).join('')}</ul></aside>`}
 </div></section>`;
 const endBlk = (h, topic, label) => `<section class="x-end"><div class="wrap"><h2>${h}</h2><div class="x-cta" style="justify-content:center"><a class="x-btn g" href="${T(topic)}">${label}</a><button type="button" class="x-btn o" data-chat>실시간 채팅</button></div></div></section>`;
 
@@ -263,6 +263,49 @@ const BLK = [
   (S, x, peersTxt, raw) => `${S.nm} 과목표에 ${x.P} 과목으로 올라 있어요.${raw} ${peersTxt}`,
 ];
 const srcFor = (S, fields) => { const out = []; for (const f of fields) for (const u of [].concat(sv(S.raw[f]) || [])) if (u && /^https?:/.test(u) && !out.includes(u)) out.push(u); return out; };
+// ── 디자인 2 (2026-12-29): 카드형 학교 페이지 + KIT 홈 틀 ──
+const PGS = (P) => ({ 'IB DP': 'IB', 'AP': 'AP', 'IGCSE': 'IGCSE', 'A Level': 'A Level', 'IB MYP': 'MYP' }[P] || P || '');
+const shortLab = (l) => String(l).replace(': Language and Literature', ' 언어·문학').replace(': Literature', ' 문학').replace('Environmental Systems and Societies', 'ESS').replace('Sports, Exercise and Health Science', 'SEHS');
+const bare = (l) => shortLab(l).replace(/^(IB|AP|IGCSE|A Level) /, '');
+const IMGX = { math: ['/assets/img/hero.jpg', '국제학교 캠퍼스 (연출 이미지)'], english: ['/assets/img/student.jpg', '화상 수업을 듣는 학생 (연출 이미지)'], science: ['/assets/img/hall.jpg', '국제학교 복도를 걷는 학생들 (연출 이미지)'] };
+const ICX = (P) => ({ 'IB DP': 'cap', 'AP': 'chart', 'IGCSE': 'book', 'A Level': 'pen' }[P] || 'book');
+const sbox = (S, k, X, C, rows) => `<aside class="x-sbox"><div class="hd"><small>${esc(S.city || S.country)}${S.progs.filter(p => PROG[p]).length ? ' · ' + esc(S.progs.filter(p => PROG[p]).join('·')) : ''}</small><b>${esc(S.nm)} ${X} 과목</b></div><div class="bd">${C.length ? `<ul class="tg">${C.slice(0, 9).map(x => `<li><i>${esc(PGS(x.P))}</i>${esc(bare(x.lab))}</li>`).join('')}${C.length > 9 ? `<li class="more">외 ${C.length - 9}개</li>` : ''}</ul>` : `<p class="em">학교가 ${X} 과목 목록을 따로 공개하지 않았어요. 상담에서 학생 과목표로 맞춰요.</p>`}${rows.length ? `<dl>${rows.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl>` : ''}</div><div class="ft"><span>학교 공식 자료 · ${CHECKED} 확인</span><a href="${T(S.nm + ' ' + X + ' 과외')}">상담 →</a></div></aside>`;
+const trustBar = (items) => `<div class="x-trust"><div class="wrap">${items.map(([b, t]) => `<div><b>${b}</b>${t}</div>`).join('')}</div></div>`;
+const TRUSTX = {
+  math: [['학교 과목표 기준', '학교가 공개한 수학 과목 이름 그대로'], ['1:1 화상 수업', '학생이 있는 나라 시간대에 맞춰요'], ['IA·서술형까지', '탐구 보고서는 피드백, 글은 학생이 직접'], ['상담 010-2068-5776', '전화·실시간 채팅']],
+  english: [['학교 과목표 기준', 'English A·B, AP 영어를 학교 배정대로'], ['1:1 화상 수업', '학생이 있는 나라 시간대에 맞춰요'], ['에세이·구술', '첨삭과 피드백, 대필은 안 해요'], ['상담 010-2068-5776', '전화·실시간 채팅']],
+  science: [['학교 과목표 기준', '물리·화학·생물 과목 이름 그대로'], ['1:1 화상 수업', '학생이 있는 나라 시간대에 맞춰요'], ['실험 보고서(IA)', '설계·데이터 처리 피드백, 작성은 학생'], ['상담 010-2068-5776', '전화·실시간 채팅']],
+};
+const gcards = (guides) => `<div class="x-gcards">${guides.map(([g, lab, n]) => { const P = /^IB /.test(lab) ? 'IB' : /^AP /.test(lab) ? 'AP' : /^IGCSE /.test(lab) ? 'IGCSE' : /^A Level /.test(lab) ? 'A Level' : ''; return `<a href="/subject/${g}.html"><i>${P}</i><b>${esc(bare(lab))}</b><small>개설 학교 ${n}곳</small></a>`; }).join('')}</div>`;
+const ncards = (list, k, X) => `<div class="x-ncards">${list.map(p => `<a href="${sHref(p)}"><b>${esc(p.nm)} ${X} 과외</b><small>${esc(p.city || p.country)}${p.subj[k].length ? ` · ${X} 과목 ${p.subj[k].length}개` : ''}</small></a>`).join('')}</div>`;
+const DESIGN2_CSS = `
+.x-sbox{background:#fff;border:1px solid #eadfe3;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -34px rgba(42,11,22,.35);align-self:start}
+.x-sbox .hd{background:linear-gradient(135deg,#8c1d40,#6e1532);color:#fff;padding:20px 24px}.x-sbox .hd small{display:block;font-size:12.5px;opacity:.8;margin-bottom:4px}.x-sbox .hd b{font-size:19px;letter-spacing:-.02em}
+.x-sbox .bd{padding:20px 24px}.x-sbox .tg{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.x-sbox .tg li{display:inline-flex;align-items:center;gap:6px;background:#fbf8f6;border:1px solid #eadfe3;border-radius:10px;padding:7px 10px;font-size:13.5px;font-weight:600;color:#1d1418}
+.x-sbox .tg li i{font-style:normal;font-size:11px;font-weight:800;color:#fff;background:#8c1d40;border-radius:6px;padding:2px 6px}.x-sbox .tg li.more{color:#6b5e63;font-weight:500}
+.x-sbox .em{margin:0;font-size:14px;color:#6b5e63}.x-sbox dl{margin:16px 0 0;padding-top:12px;border-top:1px dashed #eadfe3}.x-sbox dl div{display:flex;gap:12px;padding:6px 0;font-size:14px}.x-sbox dt{color:#6b5e63;min-width:72px}.x-sbox dd{margin:0;color:#1d1418;font-weight:600}
+.x-sbox .ft{display:flex;justify-content:space-between;align-items:center;padding:14px 24px;border-top:1px solid #eadfe3;font-size:12.5px;color:#6b5e63}.x-sbox .ft a{font-weight:800;color:#8c1d40;font-size:14px;text-decoration:none}
+.x-ccards{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.x-cc{background:#fff;border:1px solid #eadfe3;border-radius:18px;padding:22px;display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}.x-cc:hover{border-color:#d8b9c4;box-shadow:0 18px 40px -28px rgba(42,11,22,.4)}
+.x-cc .pg{align-self:flex-start;font-size:11.5px;font-weight:800;color:#8c1d40;background:#f7e9ee;border-radius:999px;padding:4px 10px}
+.x-cc h3{font-size:18px;margin:12px 0 8px;letter-spacing:-.02em;line-height:1.4}.x-cc p{margin:0 0 14px;font-size:14.5px;line-height:1.7;color:#4a3d42}
+.x-cc .lk{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}.x-cc .lk a{font-size:13.5px;font-weight:700;text-decoration:none;border-radius:10px;padding:8px 12px;border:1px solid #eadfe3;color:#1d1418}.x-cc .lk a.c{background:#8c1d40;border-color:#8c1d40;color:#fff}
+.x-gcards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.x-gcards a{display:flex;flex-direction:column;gap:4px;background:#fff;border:1px solid #eadfe3;border-radius:16px;padding:16px 18px;text-decoration:none;color:#1d1418;transition:border-color .15s,transform .15s}.x-gcards a:hover{border-color:#8c1d40;transform:translateY(-2px)}
+.x-gcards i{font-style:normal;font-size:11px;font-weight:800;color:#c08a16;letter-spacing:.04em}.x-gcards b{font-size:15.5px;line-height:1.35}.x-gcards small{font-size:12.5px;color:#6b5e63}
+.x-ncards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.x-ncards a{background:#fff;border:1px solid #eadfe3;border-radius:16px;padding:16px 18px;text-decoration:none;color:#1d1418}.x-ncards a:hover{border-color:#8c1d40}.x-ncards b{display:block;font-size:15px;line-height:1.4}.x-ncards small{display:block;margin-top:4px;font-size:12.5px;color:#6b5e63}
+.x-cty{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.x-cty .cc{background:#fff;border:1px solid #eadfe3;border-radius:18px;padding:20px 22px;display:flex;flex-direction:column}
+.x-cty .h{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:10px;border-bottom:1px solid #eadfe3}.x-cty .h b{font-size:18px}.x-cty .h span{font-size:13px;font-weight:700;color:#8c1d40}
+.x-cty ul{list-style:none;margin:8px 0 12px;padding:0}.x-cty li{padding:7px 0;border-bottom:1px dashed #eadfe3;font-size:14.5px}.x-cty li:last-child{border-bottom:0}.x-cty li a{color:#1d1418;text-decoration:none;font-weight:600}.x-cty li a:hover{color:#8c1d40}.x-cty li small{display:block;font-size:12px;color:#6b5e63;margin-top:2px}
+.x-cty .all{margin-top:auto;font-size:13.5px;font-weight:800;color:#8c1d40;text-decoration:none}
+.x-more{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}.x-more a{font-size:13.5px;padding:7px 12px;border:1px solid #eadfe3;border-radius:999px;background:#fff;color:#1d1418;text-decoration:none}.x-more a:hover{border-color:#8c1d40}
+.x-home #situ .x-cards{grid-template-columns:repeat(3,1fr)}
+.x-pts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.x-pts>div{display:flex;gap:12px;align-items:flex-start;background:#f7e9ee;border:1px solid #f3dbe3;border-radius:16px;padding:16px 18px}.x-pts span{flex:none;width:24px;height:24px;border-radius:50%;background:#8c1d40;color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center}.x-pts p{margin:0;font-size:15px;line-height:1.6;color:#1d1418}
+@media(max-width:900px){.x-home #situ .x-cards{grid-template-columns:1fr 1fr}.x-ccards{grid-template-columns:1fr}.x-gcards,.x-ncards{grid-template-columns:1fr 1fr}.x-cty{grid-template-columns:1fr}}
+`;
+
 const subjSchool = (S, k, X, ctx, o, L) => {
   const file = 'school/' + S.slug + '.html', V = VAR[k];
   const C = S.subj[k], n = C.length;
@@ -282,11 +325,11 @@ const subjSchool = (S, k, X, ctx, o, L) => {
     const STD = /^(Mathematics: (Analysis and Approaches|Applications and Interpretation)|English A: (Language and Literature|Literature)|English B|Biology|Chemistry|Physics|Computer Science|Design Technology|Environmental Systems and Societies|Sports, Exercise and Health Science)$/;
     const raw = cleanC(x.raw) !== x.lab && !STD.test(cleanC(x.raw)) && !x.lab.endsWith(cleanC(x.raw)) ? ` 학교 표기는 "${esc(x.raw)}"예요.` : '';
     const pt = peers.length ? pick([`같은 ${S.city || S.country}에서 ${peers.slice(0, 2).map(p => `<a href="${sHref(p)}">${esc(p.nm)}</a>`).join(', ')}${peers.length > 2 ? ` 등 ${peers.length}곳` : ''}도 이 과목을 열어요.`, `${S.city || S.country} 학교 중 ${peers.length}곳이 이 과목을 같이 열어요(예: <a href="${sHref(peers[0])}">${esc(peers[0].nm)}</a>).`], S.slug + x.key) : `정리된 ${S.city || S.country} 학교 중 이 과목은 ${S.nm}에서만 확인돼요.`;
-    return `<div class="x-cblk"><h3>${esc(S.nm)} ${esc(x.lab)} 과외</h3><p>${pick(BLK, S.slug + x.key)(S, x, pt, raw)}${GUIDE[x.key] ? ` <a href="${gHref(x.key)}">${esc(x.lab)} 평가 구성 →</a>` : ''}</p></div>`;
+    return `<article class="x-cc"><span class="pg">${esc(x.P)}</span><h3>${esc(S.nm)} ${esc(x.lab)} 과외</h3><p>${pick(BLK, S.slug + x.key)(S, x, pt, raw)}</p><div class="lk">${GUIDE[x.key] ? `<a href="${gHref(x.key)}">평가 구성 보기</a>` : ''}<a class="c" href="${T(S.nm + ' ' + x.lab + ' 과외')}">이 과목 상담</a></div></article>`;
   }).join('');
-  const secC = n ? sec('COURSES', `${S.nm} ${X} 과목별 과외`, pick([`학교 공식 과목표에 있는 ${X} ${n}개를 과목마다 나눴어요.`, `${n}개 과목, 학교 표기 그대로예요.`, `${S.nm} ${X} 과목 ${n}개예요.`], S.slug + k), blocks) : '';
+  const secC = n ? sec('COURSES', `${S.nm} ${X} 과목별 과외`, pick([`학교 공식 과목표에 있는 ${X} ${n}개를 과목마다 나눴어요.`, `${n}개 과목, 학교 표기 그대로예요.`, `${S.nm} ${X} 과목 ${n}개예요.`], S.slug + k), `<div class="x-ccards">${blocks}</div>`) : '';
   const pts = choicePts(S, k);
-  const secQ = pts.length ? sec('CHECK', `${S.nm} ${X}, 먼저 확인할 것`, '', `<ul class="x-notes">${pts.map(t => `<li>${t}</li>`).join('')}</ul>`, true) : '';
+  const secQ = pts.length ? sec('CHECK', `${S.nm} ${X}, 먼저 확인할 것`, '', `<div class="x-pts">${pts.map(t => `<div><span>✓</span><p>${t}</p></div>`).join('')}</div>`, true) : '';
   const tk = S.tests.filter(t => TESTK[k].test(t));
   let facts = [];
   if (k === 'math') facts = [tk.length ? ['입학 수학 평가', esc(tk.join(', ')), link(sv(S.raw.admission_tests), '출처')] : null, S.results ? ['학교 공개 결과', esc(S.results), link(sv(S.raw.results), '출처')] : null, S.grades ? ['학년 범위', esc(S.grades), link(sv(S.raw.grades), '출처')] : null, S.founded ? ['개교', S.founded + '년', link(sv(S.raw.founded), '출처')] : null, S.students ? ['학생 수', esc(S.students), link(sv(S.raw.students), '출처')] : null, S.area ? ['위치', esc(where(S)), S.website ? link(S.website, host(S.website)) : ''] : null];
@@ -295,7 +338,7 @@ const subjSchool = (S, k, X, ctx, o, L) => {
   facts = facts.filter(Boolean);
   const secF = facts.length ? sec('SCHOOL', pick([`${S.nm} ${X} 수업 전에 볼 학교 정보`, `${S.nm} 학교 정보(${X} 관련)`], S.slug + k), '', tbl(['항목', '내용', k === 'science' ? '' : '자료'], facts)) : '';
   const near = L.filter(p => p !== S && p.ckey === S.ckey).sort((a, b) => hash(k + S.slug + a.slug) - hash(k + S.slug + b.slug)).slice(0, 4);
-  const secN = near.length ? sec('NEARBY', `${S.city || S.country} 다른 국제학교 ${X} 과외`, '', `<div class="x-chips2">${near.map(p => `<a href="${sHref(p)}">${esc(p.nm)} ${X} 과외</a>`).join('')}</div>`, true) : '';
+  const secN = near.length ? sec('NEARBY', `${S.city || S.country} 다른 국제학교 ${X} 과외`, '', ncards(near, k, X), true) : '';
   const faq = [];
   if (n && !(k === 'math' && n === C.filter(x => /Math A[AI]/.test(x.lab)).length)) faq.push([`${S.nm} ${jo(X, '은', '는')} 어떤 과목이 있어요?`, `${C.map(x => x.lab).join(', ')}${n > 1 ? `, ${n}개` : ''}예요(학교 공개 과목표 기준).`]);
   if (tk.length) faq.push([`${S.nm} 입학할 때 ${X} 평가가 있어요?`, `학교 입학 안내에 ${esc(tk.join(', '))}${/[가-힣]$/.test(tk[tk.length - 1]) ? jo(tk[tk.length - 1], '이', '가').slice(tk[tk.length - 1].length) : '가'} 적혀 있어요.`]);
@@ -308,10 +351,8 @@ const subjSchool = (S, k, X, ctx, o, L) => {
   faq.push(V.faqEnd(S));
   const srcs = srcFor(S, k === 'math' ? ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'results', 'admission_tests', 'grades'] : k === 'english' ? ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'eal', 'language_policy', 'admission_tests', 'nationalities', 'year_start'] : ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'programmes', 'year_start']);
   const secS = sec('SOURCES', `${S.nm} ${X} 자료 출처`, '', (srcs.length ? `<ul class="x-notes">${srcs.slice(0, 5).map(u => `<li>${link(u, esc(host(u)) + ' · ' + esc((() => { const pth = u.replace(/^https?:\/\/[^/]+/, ''); try { return decodeURI(pth); } catch (e) { return pth; } })().slice(0, 50) || '/'))}</li>`).join('')}</ul>` : '') + `<p class="x-src">${V.disc(S)}</p>`);
-  const box = k === 'math' ? [`${esc(S.nm)} 수학 메모`, [n ? ['수학 과목', n + '개'] : null, C.some(x => /Math AA/.test(x.lab)) ? ['IB 수학', C.filter(x => /Math A[AI]/.test(x.lab)).map(x => x.lab.slice(-2)).join('·')] : null, C.some(x => x.P === 'AP') ? ['AP 수학', C.filter(x => x.P === 'AP').length + '과목'] : null, S.grades ? ['학년', esc(S.grades)] : null]]
-    : k === 'english' ? [`${esc(S.nm)} 영어 메모`, [n ? ['영어 과목', n + '개'] : null, ['EAL', S.eal ? '있음' : '공개 자료 없음'], S.yearStart ? ['학년 시작', esc(S.yearStart)] : null]]
-    : [`${esc(S.nm)} 과학 메모`, [['과학 과목', n + '개'], ...Object.entries(C.reduce((a, x) => (a[x.P] = (a[x.P] || 0) + 1, a), {})).map(([p, c]) => [p, c + '과목'])]];
-  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › <a href="/country/${S.cslug}.html">${esc(S.country)}</a> › ${esc(S.nm)}`, `${esc(S.city || S.country)} · ${esc(progs.join('·') || '국제학교')}`, `${esc(S.nm)} ${X} 과외<br><em>${esc(top || progs.join('·') || X)}</em>`, lead, T(S.nm + ' ' + X + ' 과외'), `${esc(S.nm)} ${X} 상담 →`, box)}
+  const box = sbox(S, k, X, C, [S.grades ? ['학년', esc(S.grades)] : null, k === 'english' ? ['EAL', S.eal ? '있음' : '공개 자료 없음'] : null, S.yearStart ? ['학년 시작', esc(S.yearStart)] : null, k === 'math' && tk.length ? ['입학 수학', esc(tk.slice(0, 2).join(', '))] : null].filter(Boolean).slice(0, 3));
+  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › <a href="/country/${S.cslug}.html">${esc(S.country)}</a> › ${esc(S.nm)}`, `${esc(S.city || S.country)} · ${esc(progs.join('·') || '국제학교')}`, `${esc(S.nm)} ${X} 과외<br><em>${esc(top || progs.join('·') || X)}</em>`, lead, T(S.nm + ' ' + X + ' 과외'), `${esc(S.nm)} ${X} 상담 →`, box)}${trustBar(TRUSTX[k])}
 ${pick([[secC, secP, secQ, secF], [secQ, secC, secF, secP], [secC, secF, secQ, secP]], S.slug + k, 6).join('\n')}
 ${secN}${faqHtml(faq.slice(0, 5), `${esc(S.nm)} ${X} 과외 자주 묻는 질문`)}${secS}
 ${endBlk(V.end(S), S.nm + ' ' + X + ' 과외', '과외 상담 신청 →')}</div>`;
@@ -349,7 +390,7 @@ const subjHub = (k, X, L, guides, o) => {
   const byC = {}; for (const S of L) (byC[S.country] ||= []).push(S);
   const order = Object.entries(byC).sort((a, b) => (a[0] === '한국' ? -1 : b[0] === '한국' ? 1 : b[1].length - a[1].length));
   const blocks = order.map(([c, l]) => sec(`<a href="/country/${cslug(c)}.html">${esc(c)} →</a>`, `${esc(c)} ${l.length}곳`, '', tbl(['학교', '도시', `${X} 과목`], l.map(S => [`<a href="${sHref(S)}"><b>${esc(S.nm)} ${X} 과외</b></a>`, esc(S.city || '-'), esc(labs(S, k))]))));
-  const gl = guides.length ? sec('SUBJECTS', `${X} 과목별 안내`, '과목을 고르면 평가 구성과 그 과목을 여는 학교가 나와요.', `<div class="x-chips2">${guides.map(([key, lab, n]) => `<a href="${gHref(key)}">${esc(lab)} 과외 · ${n}곳</a>`).join('')}</div>`, true) : '';
+  const gl = guides.length ? sec('SUBJECTS', `${X} 과목별 안내`, '과목을 고르면 평가 구성과 그 과목을 여는 학교가 나와요.', gcards(guides), true) : '';
   const lead = `국제학교 ${L.length}곳의 ${X} 과목을 학교 공식 과목표로 정리했어요. 학교를 고르면 그 학교 ${X} 과목마다 과외 안내가 나와요.`;
   const body = `<div class="x-sp">${hero('학교별 ' + X + ' 과외', `학교별 ${X} 과외`, `우리 학교 ${X},<br><em>과목 이름 그대로</em>`, lead, T('학교별 ' + X + ' 과외'), `${X} 과외 상담 →`, ['나라별 학교 수', order.slice(0, 6).map(([c, l]) => [c, l.length + '곳'])])}${gl}${blocks.join('\n')}</div>`;
   return { file: 'schools.html', path: '/schools.html', cls: 'x-home', title: `학교별 ${X} 과외 | 국제학교 ${L.length}곳 ${X} 과목 기준 | ${o.siteName}`, desc: lead.slice(0, 160), body, jsonld: [crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html']])] };
@@ -388,16 +429,40 @@ const HOWX = {
   intl: { h: '과학 과외는 이렇게 시작해요', items: [['과목·수준 확인', 'IB Biology·Chemistry·Physics(SL·HL), AP Physics 1·2·C처럼 학생 과목과 수준을 먼저 확인해요.'], ['실험 보고서(IA)', 'IB 과학 IA는 연구 질문, 실험 설계, 데이터 처리와 오차 분석을 단계별로 피드백해요.'], ['시험 문항', '계산 문항, 자료 분석, 서술형을 학교 시험과 외부 시험 형식에 맞춰 연습해요.']],
     faq: [['과학 과목 여러 개를 같이 봐줄 수 있어요?', '학생이 듣는 과학 과목마다 범위를 나눠서 수업해요.'], ['IA 보고서를 대신 써줘요?', '아니요. 연구 질문과 설계, 데이터 처리를 피드백하고 보고서는 학생이 직접 써요(IB 학업 윤리 규정).'], ['수업은 어디서 해요?', '1:1 화상 수업이고 학생이 있는 나라 시간대에 맞춰요.']] },
 };
+const PICK6 = {
+  kukje: ['ib-math-aa', 'ib-math-ai', 'ap-calculus-ab', 'ap-calculus-bc', 'ap-statistics', 'igcse-mathematics', 'a-level-mathematics'],
+  ontutor: ['ib-english-a-language-and-literature', 'ib-english-a-literature', 'ib-english-b', 'ap-english-language', 'ap-english-literature', 'igcse-english-language', 'igcse-english-as-a-second-language'],
+  intl: ['ib-biology', 'ib-chemistry', 'ib-physics', 'ap-biology', 'ap-chemistry', 'ap-physics-1', 'igcse-physics'],
+};
+const HEROX = {
+  kukje: { eye: '국제학교 수학 전문 · 1:1 화상과외', h1: '국제학교 수학,<br><em>학교 과목 그대로</em><br>1:1로 준비해요', q: '어떤 수학 과목을 들어요?' },
+  ontutor: { eye: '국제학교 영어 전문 · 1:1 화상과외', h1: '국제학교 영어,<br><em>에세이와 구술까지</em><br>1:1로 준비해요', q: '어떤 영어 과목을 들어요?' },
+  intl: { eye: '국제학교 과학 전문 · 1:1 화상과외', h1: '국제학교 과학,<br><em>실험 보고서까지</em><br>1:1로 준비해요', q: '어떤 과학 과목을 들어요?' },
+};
 const specHome = (key) => {
-  const { L, guides, byC, X, o } = META[key];
+  const { L, guides, byC, k, X, o } = META[key]; const HX = HOWX[key]; const HZ = HEROX[key];
   const order = Object.entries(byC).sort((a, b) => (a[0] === '한국' ? -1 : b[0] === '한국' ? 1 : b[1].length - a[1].length));
-  const secG = sec('SUBJECTS', `국제학교 ${X} 과목별 과외`, '과목을 고르면 평가 구성과 그 과목을 여는 학교가 나와요.', `<div class="x-chips2">${guides.map(([g, lab, n]) => `<a href="/subject/${g}.html">${esc(lab)} 과외 · ${n}곳</a>`).join('')}</div>`);
-  const secC = sec('COUNTRIES', `나라별 국제학교 ${X} 과외`, '', `<div class="x-chips2">${order.map(([c, l]) => `<a href="/country/${cslug(c)}.html">${esc(c)} ${X} 과외 · ${l.length}곳</a>`).join('')}</div>`, true);
-  const secS = order.slice(0, 6).map(([c, l]) => sec(esc(c), `${esc(c)} 학교별 ${X} 과외`, '', `<div class="x-chips2">${l.slice(0, 10).map(S => `<a href="/school/${S.slug}.html">${esc(S.nm)} ${X} 과외</a>`).join('')}${l.length > 10 ? `<a href="/country/${cslug(c)}.html">${esc(c)} 전체 ${l.length}곳 →</a>` : ''}</div>`)).join('');
-  const HX = HOWX[key]; const how = sec('HOW', HX.h, '', `<ol class="x-notes">${HX.items.map(([b, t]) => `<li><b>${b}</b> ${t}</li>`).join('')}</ol>`, true);
+  const gmap = Object.fromEntries(guides.map(([g, lab, n]) => [g, [lab, n]]));
+  let keys = PICK6[key].filter(g => gmap[g] && GUIDE[g]); for (const [g] of guides) { if (keys.length >= 6) break; if (!keys.includes(g) && GUIDE[g]) keys.push(g); } keys = keys.slice(0, 6);
+  const opts = keys.map(g => {
+    const [lab, n] = gmap[g]; const G = GUIDE[g]; const P = /^IB /.test(lab) ? 'IB DP' : /^AP /.test(lab) ? 'AP' : /^IGCSE /.test(lab) ? 'IGCSE' : 'A Level';
+    const ex = L.filter(S => S.subj[k].some(x => x.key === g)).slice(0, 2).map(S => S.nm);
+    return { k: g, t: shortLab(lab), sm: `개설 학교 ${n}곳`, ic: ICX(P), file: 'subject/' + g + '.html', topic: lab + ' 과외', pk: shortLab(lab), pt: G[0].split('.')[0].replace(/이에요$|예요$/, ''), st: [['평가 구성', G[1]], ['수업에서 하는 것', G[2]], ['학교 진도 맞춤', '학교 과제·시험 일정에 맞춰 1:1 화상으로 진행해요']], pq: `<b>개설 학교 ${n}곳</b> · ${ex.join(', ')} 등. 학교 공식 과목표 기준이에요.`, li: G[2].split(/,\s*/).slice(0, 3), who: `${ex.join(', ')} 등 ${n}곳` };
+  });
+  const mid = `<section class="x-blk x-white" id="schools"><div class="wrap"><div class="x-sh"><span>SCHOOLS</span><h2>학교별 ${X} 과외</h2><p>학교를 누르면 그 학교 ${X} 과목마다 과외 안내가 나와요. ${order.length}개 나라 ${L.length}곳.</p></div>
+<div class="x-cty">${order.slice(0, 6).map(([c, l]) => `<div class="cc"><div class="h"><b>${esc(c)}</b><span>${l.length}곳</span></div><ul>${l.slice(0, 6).map(S => `<li><a href="${sHref(S)}">${esc(S.nm)} ${X} 과외</a><small>${esc(S.city || c)}${S.subj[k].length ? ' · ' + esc(S.subj[k].slice(0, 2).map(x => shortLab(x.lab)).join(', ')) : ''}</small></li>`).join('')}</ul><a class="all" href="/country/${cslug(c)}.html">${esc(c)} 전체 ${l.length}곳 →</a></div>`).join('')}</div>
+${order.length > 6 ? `<div class="x-more">${order.slice(6).map(([c, l]) => `<a href="/country/${cslug(c)}.html">${esc(c)} · ${l.length}곳</a>`).join('')}<a href="/schools.html"><b>전체 학교 보기 →</b></a></div>` : ''}
+</div></section>
+<section class="x-blk"><div class="wrap"><div class="x-sh"><span>ALL SUBJECTS</span><h2>${X} 과목 안내 ${guides.length}개</h2><p>과목마다 평가 구성과 그 과목을 여는 학교를 정리했어요.</p></div>${gcards(guides)}</div></section>`;
   const faq = [[`어느 학교 ${X} 과외를 하나요?`, `${order.length}개 나라 국제학교 ${L.length}곳의 ${X} 과목이 정리돼 있어요. 목록에 없는 학교도 상담할 수 있어요.`]].concat(HX.faq);
-  const body = `<div class="x-sp">${hero(`국제학교 ${X} 전문`, `국제학교 ${X} 전문 · ${L.length}곳`, `국제학교 ${X} 과외<br><em>학교 과목 이름 그대로</em>`, `국제학교 ${L.length}곳의 ${X} 과목을 학교 공식 과목표로 정리했어요. 학교를 고르면 그 학교 ${X} 과목마다 1:1 과외 안내가 나와요.`, '/schools.html', `학교별 ${X} 과외 찾기 →`, [`${X} 전문`, [['학교', L.length + '곳'], ['과목 안내', guides.length + '개'], ['나라', order.length + '개']]], `<a class="x-btn s" href="${T('국제학교 ' + X + ' 과외')}">${X} 상담 신청</a>`)}${secG}${secC}${secS}${how}${faqHtml(faq, `국제학교 ${X} 과외 자주 묻는 질문`)}${endBlk(`국제학교 ${X}, 학교 과목 그대로 준비해요`, '국제학교 ' + X + ' 과외', '상담 신청 →')}</div>`;
-  return { spec: true, file: 'index.html', path: '/', cls: 'x-home', title: BRAND[key].title(L.length), desc: `국제학교 ${X} 전문 1:1 과외. ${L.length}개 학교의 ${X} 과목을 학교 공식 과목표로 정리했어요.`, body, jsonld: [faqLd(faq), { '@context': 'https://schema.org', '@type': 'WebSite', name: o.siteName, url: o.origin + '/' }] };
+  const c = {
+    eye: HZ.eye, h1: HZ.h1, sub: `국제학교 ${L.length}곳의 ${X} 과목을 학교 공식 과목표로 정리했어요. 과목을 고르면 평가 구성과 수업 순서가 보여요.`, q: HZ.q,
+    opts, cta: `${X} 상담 신청`, cta2: ['/schools.html', `학교별 ${X} 과외`], chips: [`학교 ${L.length}곳`, `과목 안내 ${guides.length}개`, `${order.length}개 나라`, '1:1 화상 · 시차 맞춤'],
+    img: IMGX[k], planNote: '과목 시험 기관 공개 구조 기준이에요.', planLink: '과목 안내 보기',
+    trust: TRUSTX[k], cards: { span: 'SUBJECTS', h2: `많이 듣는 ${X} 과목`, p: `국제학교 과목표에 가장 많이 나오는 ${X} 과목이에요.`, cta: '이 과목 상담' },
+    mid, flow: { span: 'HOW', h2: HX.h, p: '', items: HX.items }, faq, end: [`국제학교 ${X}, 학교 과목 그대로 준비해요`, `학교 이름과 과목만 알려 주셔도 돼요.`, '상담 신청'],
+  };
+  return { spec: true, file: 'index.html', path: '/', cls: 'home x-home', title: BRAND[key].title(L.length), desc: `국제학교 ${X} 전문 1:1 과외. ${L.length}개 학교의 ${X} 과목을 학교 공식 과목표로 정리했어요.`, body: KIT.HOME(c), jsonld: [faqLd(faq), { '@context': 'https://schema.org', '@type': 'WebSite', name: o.siteName, url: o.origin + '/' }] };
 };
 const _ws = globalThis.writeSite;
 globalThis.writeSite = (s, pages, css) => {
@@ -410,7 +475,7 @@ globalThis.writeSite = (s, pages, css) => {
   const home = specHome(s.key);
   const addPaths = new Set(add.map(p => p.path));
   const base = pages.filter(p => p.path !== '/' && p.path !== '/index.html' && !addPaths.has(p.path));
-  return _ws(s, [home].concat(base, add), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}.x-cblk{padding:16px 0;border-top:1px solid var(--line,#e8e8e8)}.x-cblk:first-child{border-top:0}.x-cblk h3{font-size:19px;margin:0 0 6px}.x-cblk p{margin:4px 0}');
+  return _ws(s, [home].concat(base, add), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + (KIT.theme ? KIT.theme(DESIGN2_CSS, s.key) : DESIGN2_CSS) + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}.x-cblk{padding:16px 0;border-top:1px solid var(--line,#e8e8e8)}.x-cblk:first-child{border-top:0}.x-cblk h3{font-size:19px;margin:0 0 6px}.x-cblk p{margin:4px 0}');
 };
 globalThis.INTLSCH = { load, prepare, build, PREP };
 })();

@@ -95,6 +95,7 @@ document.querySelectorAll('.x-sit button').forEach(function(b){b.addEventListene
 show(${JSON.stringify(o0.k)});})();</script>`;
 };
 
+KIT.HOME = HOME;
 /* ───── 랜딩 ───── */
 const PAGE = (c, p) => {
   const L = c.land, all = c.pages;
