@@ -381,17 +381,141 @@ const DESIGN3_CSS = `
 @media(max-width:900px){.x-tcards{grid-template-columns:1fr}.x-acomp{grid-template-columns:1fr}.x-acard .nums b{font-size:19px}.x-h1i .x-sico{display:none}}
 `;
 
+
+// ── 과목 상세 (2026-12-30): 학교 페이지 과목 블록용. 공식 커리큘럼 단원 이름 기준, 숫자는 공식 평가 구조만. ──
+const DEEP = {
+  'ib-math-aa': { ko: 'IB 수학 AA', u: ['수와 대수: 수열·급수, 지수·로그, 이항정리', '함수: 그래프 변환, 이차·유리·지수·로그 함수', '기하와 삼각법: 라디안, 삼각함수 그래프와 방정식', '통계와 확률: 회귀, 조건부확률, 이항·정규분포', '미적분: 극한, 미분, 적분과 운동 문제'], adv: 'HL은 복소수, 수학적 귀납법, 3차원 벡터, 매클로린 급수, 미분방정식이 더해지고 Paper 3(긴 문제 해결)이 붙어요.', ia: 'IA는 학생이 고른 수학 주제를 12~20쪽 보고서로 탐구하는 과제예요.', st: ['계산기 없이 푸는 Paper 1에서 로그·삼각 계산 실수가 쌓여요.', '"Show that" 문항에서 풀이 과정을 논리적으로 이어 쓰는 게 어려워요.', '미적분 응용(최적화·운동 문제)을 식으로 세우는 단계에서 막혀요.', 'IA 주제를 너무 크게 잡아서 수학 내용이 얕아지는 경우가 많아요.'] },
+  'ib-math-ai': { ko: 'IB 수학 AI', u: ['수와 대수: 근사와 오차, 금융 수학(복리·대출 상환)', '함수: 선형·지수·삼각 모델로 자료 표현', '기하와 삼각법: 보로노이 다이어그램, 넓이·부피', '통계와 확률: 회귀·상관, 카이제곱 검정, 정규분포', '미적분: 미분으로 최적화, 사다리꼴 공식 넓이 근사'], adv: 'HL은 행렬, 그래프 이론, 미분방정식, 확장된 가설 검정이 더해지고 Paper 3이 붙어요.', ia: 'IA는 실제 자료나 상황을 수학으로 분석하는 12~20쪽 탐구 보고서예요.', st: ['GDC(그래픽 계산기)를 어느 단계에서 어떻게 쓰는지 익숙하지 않아요.', '긴 문장으로 된 실생활 문제를 식으로 옮기는 데 시간이 걸려요.', '검정 결과를 "그래서 무엇을 뜻하는지" 문장으로 해석하는 문항에서 점수가 빠져요.', 'IA 자료를 모으고 나서 어떤 분석을 할지 정하지 못하는 경우가 많아요.'] },
+  'ap-calculus-ab': { ko: 'AP 미적분 AB', u: ['극한과 연속', '미분의 정의와 기본 성질', '합성·음함수·역함수 미분', '미분의 활용: 관련 변화율, 선형 근사', '미분으로 그래프 분석: 극값·변곡점', '적분과 누적 변화', '미분방정식: 기울기장, 변수분리', '적분의 활용: 넓이, 회전체 부피'], adv: '', ia: '', st: ['서술형(FRQ)에서 정리 이름과 근거를 빼먹어 감점돼요.', '관련 변화율·누적 변화 같은 문장형 문제를 식으로 세우는 게 어려워요.', '계산기 구간과 비계산기 구간의 시간 배분이 흔들려요.', '그래프·표로 주어진 함수에서 미분·적분 값을 읽는 문항이 낯설어요.'] },
+  'ap-calculus-bc': { ko: 'AP 미적분 BC', u: ['AB 범위 전체(극한·미분·적분·미분방정식)', '부분적분, 부분분수, 이상적분', '오일러 방법, 로지스틱 모델', '매개변수·극좌표·벡터 함수', '무한급수: 수렴 판정, 테일러·매클로린 급수'], adv: 'BC 성적표에는 AB 범위 하위 점수도 따로 나와요.', ia: '', st: ['급수 단원에서 어떤 수렴 판정을 써야 할지 고르는 게 어려워요.', '테일러 다항식 오차 한계 문항에서 많이 틀려요.', 'AB 범위를 빨리 끝내야 해서 BC 추가 단원에 쓸 시간이 부족해요.', '극좌표 넓이 적분 범위를 잡는 데서 실수가 나와요.'] },
+  'ap-calculus': { ko: 'AP 미적분', u: ['극한과 연속', '미분과 그 활용', '적분과 누적 변화', '미분방정식', 'BC라면 매개변수·극좌표·급수 단원 추가'], adv: '학교 과목표에 AB·BC 구분이 없어서, 실제로 어느 시험을 보는지 먼저 확인해요.', ia: '', st: ['AB·BC 중 어느 범위인지 모른 채 공부를 시작하는 경우가 있어요.', '서술형(FRQ)에서 근거를 빼먹어 감점돼요.', '문장형 응용 문제를 식으로 세우는 데서 막혀요.'] },
+  'ap-precalculus': { ko: 'AP 프리캘큘러스', u: ['다항·유리 함수와 변화율', '지수·로그 함수와 모델링', '삼각·극좌표 함수', '매개변수·벡터·행렬(학교 수업 단원, AP 시험 범위 밖)'], adv: '', ia: '', st: ['평균 변화율로 함수의 성질을 설명하는 문항이 낯설어요.', '지수·로그 모델을 자료에 맞추는 문장 문제에서 막혀요.', '극좌표 그래프를 읽는 단원에서 시간이 걸려요.'] },
+  'ap-statistics': { ko: 'AP 통계', u: ['한 변수 자료 탐색', '두 변수 자료와 회귀', '자료 수집: 표본조사·실험 설계', '확률, 확률변수, 확률분포', '표본분포', '비율 추론', '평균 추론', '카이제곱 검정', '회귀 기울기 추론'], adv: '', ia: '', st: ['추론 문제에서 조건 확인과 결론을 문맥에 맞게 쓰는 게 어려워요.', '실험 설계와 관찰 연구를 구분하는 서술에서 점수가 빠져요.', 'p값과 신뢰구간을 정확한 영어 문장으로 해석하는 데서 막혀요.', '탐구 과제(Investigative Task) 문항이 처음 보는 형식이라 당황해요.'] },
+  'igcse-mathematics': { ko: 'IGCSE 수학', u: ['수', '대수와 그래프', '좌표기하', '기하(원의 성질 등)', '측정: 넓이·부피', '삼각법', '변환과 벡터', '확률', '통계'], adv: 'Cambridge는 Core(Paper 1·3)와 Extended(Paper 2 비계산기·Paper 4 계산기)로 나뉘고, Edexcel은 Foundation·Higher로 나뉘어요.', ia: '', st: ['Extended 대수(인수분해·연립방정식·부등식) 풀이 과정을 끝까지 쓰지 못해요.', '원의 성질처럼 이유를 적어야 하는 기하 문항에서 감점돼요.', '함수 단원(합성·역함수)에서 개념이 섞여요.', '비계산기 시험에서 분수·근호 계산 속도가 느려요.'] },
+  'igcse-additional-mathematics': { ko: 'IGCSE 추가 수학', u: ['함수와 이차함수', '방정식·부등식과 그래프', '다항식 인수정리', '지수·로그 함수', '직선 그래프와 원의 방정식', '라디안과 삼각법', '순열·조합, 이항정리', '등차·등비수열', '벡터', '미분과 적분 기초'], adv: '', ia: '', st: ['로그·지수 방정식에서 식 변형이 막혀요.', '처음 배우는 미분·적분을 응용 문제에 쓰는 게 어려워요.', '삼각 항등식 증명 문항에서 시작을 못 해요.', 'IGCSE 수학과 병행하느라 진도가 밀려요.'] },
+  'a-level-mathematics': { ko: 'A Level 수학', u: ['순수수학: 대수·함수, 좌표기하', '순수수학: 수열·급수, 삼각법', '순수수학: 지수·로그, 미분·적분, 수치해법', '순수수학: 벡터', '통계: 확률분포, 가설검정', '역학: 운동학, 힘과 뉴턴 법칙, 모멘트'], adv: 'Cambridge(9709)는 Pure·Mechanics·Probability & Statistics 시험을 조합하고, Edexcel IAL은 P1~P4와 S1·M1 같은 모듈로 봐요.', ia: '', st: ['Pure 후반부 적분 기법(부분적분·치환)에서 막혀요.', '역학 문제에서 자유물체도를 정확히 그리지 못해요.', '가설검정 결론을 문맥에 맞게 쓰는 데서 감점돼요.', 'AS와 A2 시험 범위가 헷갈려요.'] },
+  'a-level-further-mathematics': { ko: 'A Level 심화 수학', u: ['Further Pure: 복소수, 행렬', 'Further Pure: 수학적 귀납법, 급수', 'Further Pure: 극좌표, 쌍곡선함수, 미분방정식', '선택 단원: 심화 통계·심화 역학·결정 수학'], adv: '', ia: '', st: ['복소수·행렬처럼 처음 보는 개념이 한꺼번에 나와요.', 'A Level 수학과 같이 들어서 두 과목 진도를 맞추기 어려워요.', '증명형 문항에서 논리 순서를 세우는 데 시간이 걸려요.'] },
+  'ib-english-a-language-and-literature': { ko: 'IB 영어 A 언어와 문학', u: ['탐구 영역: 독자·작가·텍스트', '탐구 영역: 시간과 공간', '탐구 영역: 상호텍스트성(텍스트 연결하기)', '문학 작품과 광고·기사·연설 같은 비문학 글을 함께 분석', '학습 포트폴리오(Learner Portfolio) 작성'], adv: 'HL은 Paper 1에서 지문 2개를 분석하고, 1,200~1,500단어 HL 에세이가 더해져요.', ia: '개별 구술(IO)은 문학 작품 1편과 비문학 글 묶음에서 발췌해, 하나의 세계적 이슈를 10분 발표하고 5분 질의응답을 해요.', st: ['처음 보는 비문학 글에서 이미지·레이아웃 같은 시각 요소를 분석하는 걸 어려워해요.', 'Paper 2 비교 에세이에서 두 작품을 나란히 엮는 구조를 잡지 못해요.', 'IO에서 세계적 이슈를 너무 넓게 잡아서 발표가 흐려져요.', '분석이 줄거리 요약으로 흐르는 경우가 많아요.'] },
+  'ib-english-a-literature': { ko: 'IB 영어 A 문학', u: ['탐구 영역: 독자·작가·텍스트', '탐구 영역: 시간과 공간', '탐구 영역: 상호텍스트성', '시·소설·희곡 등 여러 장르와 번역 작품 읽기', '학습 포트폴리오(Learner Portfolio) 작성'], adv: 'HL은 Paper 1에서 지문 2개를 분석하고, 1,200~1,500단어 HL 에세이가 더해져요.', ia: '개별 구술(IO)은 수업에서 읽은 문학 작품 2편에서 발췌해, 하나의 세계적 이슈를 10분 발표하고 5분 질의응답을 해요.', st: ['처음 보는 시 지문 분석(Paper 1)에서 무엇부터 써야 할지 막혀요.', '작품 근거(인용)를 골라 주장과 연결하는 힘이 부족해요.', 'Paper 2에서 시험장에 들고 갈 작품 조합을 미리 정해두지 않아요.', 'HL 에세이 주제를 좁히는 데 시간이 오래 걸려요.'] },
+  'ib-english-b': { ko: 'IB 영어 B', u: ['주제: 정체성', '주제: 경험', '주제: 인간의 독창성', '주제: 사회 조직', '주제: 지구 공유', '이메일·블로그·기사·연설 등 글 유형별 쓰기'], adv: 'HL은 문학 작품 2편을 읽고, 구술 시험도 문학 발췌로 봐요.', ia: '개별 구술은 SL은 시각 자료, HL은 문학 발췌를 보고 말한 뒤 대화로 이어져요.', st: ['글 유형마다 형식(격식, 독자, 구성)을 맞추는 게 헷갈려요.', 'Paper 2 듣기 문항에서 속도를 따라가지 못해요.', '구술에서 준비 없이 이어 말하는 데 자신이 없어요.', '어휘는 아는데 문장을 자연스럽게 잇지 못해요.'] },
+  'ib-literature-and-performance': { ko: 'IB 문학과 공연', u: ['문학 작품을 무대 공연으로 옮겨 보며 해석', '희곡·소설 등 작품 분석', '공연 기획과 연출 의도 설명'], adv: 'SL로만 열리는 과목이에요(그룹 1·6 학제 간 과목).', ia: '공연 관련 내부평가와 외부 시험이 함께 있어요.', st: ['작품 분석과 공연 해석을 글로 연결하는 데 어려움을 느껴요.', '연출 의도를 근거와 함께 설명하는 글이 약해요.'] },
+  'ap-english-language': { ko: 'AP 영어 작문', u: ['수사적 상황: 화자·청중·목적', '주장과 근거 구성', '문장 구조와 문체 선택', '종합(Synthesis) 에세이: 여러 자료로 주장 세우기', '수사 분석 에세이', '논증 에세이'], adv: '', ia: '', st: ['종합 에세이에서 자료를 요약만 하고 내 주장에 엮지 못해요.', '수사 분석에서 "무엇을 썼나"만 쓰고 "왜·어떻게"를 놓쳐요.', '40분 안에 에세이 한 편을 끝내는 속도가 부족해요.', '객관식 지문(비문학) 독해 속도가 느려요.'] },
+  'ap-english-literature': { ko: 'AP 영어 문학', u: ['단편소설 분석', '시 분석', '장편소설·희곡 분석', '인물·배경·구조·화자·비유 같은 문학 요소', '문학 논증 에세이'], adv: '', ia: '', st: ['시 분석 에세이에서 비유와 주제를 연결하지 못해요.', '문학 논증 에세이에 쓸 작품을 미리 준비해두지 않아요.', '객관식에서 옛 영어 문체 지문이 어려워요.', '논지(thesis)를 한 문장으로 세우는 게 약해요.'] },
+  'igcse-english-language': { ko: 'IGCSE 영어(First Language)', u: ['읽기: 지문 이해와 요약', '읽기: 작가의 언어 효과 분석', '지시형 글쓰기(기사·편지·연설 등)', '창작 글쓰기: 서술·묘사'], adv: 'Cambridge(0500)는 읽기 시험과 글쓰기 시험(또는 코스워크)으로, Edexcel은 Language A 시험 구성으로 봐요.', ia: '', st: ['요약 문항에서 자기 말로 줄이는 게 어려워요.', '작가의 단어 선택 효과를 구체적으로 설명하지 못해요.', '묘사 글에서 표현이 단조로워요.', '시험 시간 안에 글 두 편을 끝내지 못해요.'] },
+  'igcse-english-as-a-second-language': { ko: 'IGCSE 영어(제2언어)', u: ['읽기', '쓰기: 이메일·기사·보고서', '듣기', '말하기(학교 선택에 따라 별도 평가)'], adv: '', ia: '', st: ['글 유형별 형식을 맞추는 데서 감점돼요.', '듣기 세부 정보 문항에서 놓치는 게 많아요.', '쓰기에서 문법 실수가 반복돼요.'] },
+  'igcse-english-literature': { ko: 'IGCSE 영어 문학', u: ['지정 시 작품 분석', '지정 산문(소설) 분석', '지정 희곡 분석', '처음 보는 지문 분석(시험 기관에 따라)'], adv: '', ia: '', st: ['작품 줄거리는 아는데 인용을 근거로 쓰지 못해요.', '시 분석에서 형식과 의미를 연결하지 못해요.', '에세이 구조(서론·논지·결론)가 흔들려요.'] },
+  'a-level-english-literature': { ko: 'A Level 영어 문학', u: ['지정 시·산문·희곡 작품 비평', '처음 보는 지문 분석', '비평 관점과 맥락 읽기'], adv: '', ia: '', st: ['비평 관점을 에세이에 자연스럽게 넣지 못해요.', '처음 보는 지문 분석에서 시간이 모자라요.', '작품 비교 에세이 구조가 약해요.'] },
+  'a-level-english-language': { ko: 'A Level 영어 언어', u: ['언어 분석 용어와 틀', '언어 변이와 사회', '언어 습득·언어 변화', '창작·논평 글쓰기'], adv: '', ia: '', st: ['언어학 용어를 정확히 쓰는 데 익숙하지 않아요.', '자료 분석을 이론과 연결하지 못해요.'] },
+  'ib-biology': { ko: 'IB 생물', u: ['주제 A 통일성과 다양성: 물·핵산, 세포 구조, 종 분류', '주제 B 형태와 기능: 탄수화물·단백질, 기체 교환, 수송', '주제 C 상호작용과 상호의존: 효소·대사, 신경·호르몬, 생태계', '주제 D 연속성과 변화: DNA 복제, 유전, 진화, 항상성'], adv: 'HL은 같은 주제 안에서 더 깊은 내용이 추가돼요.', ia: '과학 탐구(IA)는 학생이 직접 설계한 연구를 최대 3,000단어 보고서로 써요.', st: ['정확한 생물 용어로 서술해야 점수가 나와서 답이 흐려지면 감점돼요.', 'Paper 1B·2의 낯선 실험 자료(그래프·표) 해석이 어려워요.', '외울 양이 많아서 단원 간 연결이 끊겨요.', 'IA 연구 질문과 변인 통제를 구체적으로 잡지 못해요.'] },
+  'ib-chemistry': { ko: 'IB 화학', u: ['구조 1: 입자 모델, 원자 구조, 몰', '구조 2: 이온·공유·금속 결합 모델', '구조 3: 주기율표, 유기 화합물 분류', '반응성 1: 반응 에너지(엔탈피·엔트로피)', '반응성 2: 반응 속도와 평형', '반응성 3: 산·염기, 산화·환원, 반응 메커니즘'], adv: 'HL은 같은 주제 안에서 더 깊은 내용(엔트로피·깁스 에너지, 유기 반응 메커니즘 등)이 추가돼요.', ia: '과학 탐구(IA)는 직접 설계한 실험을 최대 3,000단어 보고서로 써요.', st: ['몰 계산·화학량론에서 단위와 유효숫자 실수가 나와요.', '평형과 속도 개념이 섞여요.', '유기 반응 메커니즘의 화살표 표기가 어려워요(HL).', 'IA에서 오차 분석과 불확도 처리가 약해요.'] },
+  'ib-physics': { ko: 'IB 물리', u: ['주제 A 공간·시간·운동: 역학, 운동량, 회전(HL), 상대성(HL)', '주제 B 입자로 본 물질: 열, 기체, 열역학(HL)', '주제 C 파동: 진동, 파동 모델, 정상파, 도플러 효과', '주제 D 장: 중력장, 전기장·자기장, 전자기 유도(HL)', '주제 E 핵·양자 물리: 원자 구조, 방사능, 핵분열·핵융합'], adv: 'HL은 회전 운동, 상대성, 열역학, 전자기 유도 같은 내용이 더해져요.', ia: '과학 탐구(IA)는 직접 설계한 실험을 최대 3,000단어 보고서로 써요.', st: ['공식은 아는데 상황을 말로 설명하는 서술형에서 막혀요.', '그래프 기울기·넓이가 무엇을 뜻하는지 해석하지 못해요.', '불확도 계산과 오차 막대 처리가 약해요.', '장(field) 단원의 벡터 개념이 어려워요.'] },
+  'ib-environmental-systems-and-societies': { ko: 'IB ESS(환경 시스템과 사회)', u: ['기초: 관점, 시스템, 지속가능성', '생태학', '생물다양성과 보전', '물', '토지', '대기와 기후 변화', '천연자원', '인구와 도시 시스템'], adv: '그룹 3·4 겸용 학제 간 과목이라 과학과 사회 과목 요건을 같이 채울 수 있어요.', ia: '개인 탐구(IA)는 환경 문제 하나를 연구 질문으로 잡아 자료를 모으고 분석하는 보고서예요.', st: ['사례 연구를 외웠는데 문항에 맞게 꺼내 쓰지 못해요.', '자료(지도·그래프) 해석 문항에서 근거를 빼먹어요.', '관점(environmental value systems) 서술이 막연해요.', 'IA 자료 수집 방법을 정하지 못해요.'] },
+  'ib-computer-science': { ko: 'IB 컴퓨터 과학', u: ['컴퓨터 시스템과 구조', '네트워크', '계산적 사고와 알고리즘', '프로그래밍(객체 지향 포함)', 'HL 추가: 자료구조 심화, 사례 연구'], adv: '', ia: 'IA는 문제를 정하고 프로그램으로 해결하는 개발 프로젝트예요.', st: ['의사코드(pseudocode) 문항을 시험 형식대로 쓰지 못해요.', '이론 단원 용어를 정확히 서술하지 못해요.', 'IA 프로젝트 범위를 너무 크게 잡아요.', '재귀·자료구조 같은 HL 내용이 어려워요.'] },
+  'ib-design-technology': { ko: 'IB 디자인 테크놀로지', u: ['인간 중심 디자인과 인체공학', '재료와 제조 공정', '디자인 과정과 모델링', '혁신과 지속가능한 디자인'], adv: '', ia: 'IA는 문제 정의부터 시제품·평가까지 이어지는 디자인 프로젝트예요.', st: ['디자인 프로젝트 보고서에서 과정 기록이 부족해요.', '재료·공정 이론 용어를 정확히 쓰지 못해요.', '평가 기준(criteria)에 맞춰 보고서를 구성하지 못해요.'] },
+  'ib-sports-exercise-and-health-science': { ko: 'IB 스포츠·운동·건강 과학(SEHS)', u: ['근골격·심폐계 해부와 생리', '에너지 시스템과 영양', '생체역학', '운동 기술 습득과 심리', '훈련과 건강'], adv: '', ia: '과학 탐구(IA)는 운동·건강 관련 실험을 직접 설계해 보고서로 써요.', st: ['생리학 용어가 많아 서술형에서 정확도가 떨어져요.', '생체역학 계산 문항이 낯설어요.', 'IA에서 피험자 실험 설계와 변인 통제가 어려워요.'] },
+  'ib-food-science-and-technology': { ko: 'IB 식품 과학과 기술', u: ['식품 성분과 영양', '식품 가공과 보존', '식품 안전과 품질', '식품 개발'], adv: '', ia: '내부평가로 식품 관련 실험·탐구 과제가 있어요.', st: ['화학·생물 개념을 식품 맥락에 적용하는 서술이 약해요.', '실험 보고서 구조를 잡지 못해요.'] },
+  'ap-biology': { ko: 'AP 생물', u: ['생명의 화학', '세포 구조와 기능', '세포 에너지(광합성·호흡)', '세포 신호와 세포 주기', '유전', '유전자 발현과 조절', '자연선택', '생태학'], adv: '', ia: '', st: ['서술형에서 실험 설계·결과 해석 문항이 어려워요.', '유전자 발현 조절처럼 과정이 긴 단원을 순서대로 설명하지 못해요.', '자료 그래프를 근거로 주장하는 문장이 약해요.', '통계(카이제곱) 문항을 놓쳐요.'] },
+  'ap-chemistry': { ko: 'AP 화학', u: ['원자 구조와 성질', '화합물 구조와 성질', '분자 간 힘과 성질', '화학 반응', '반응 속도', '열화학', '화학 평형', '산과 염기', '열역학의 활용(엔트로피·전기화학)'], adv: '', ia: '', st: ['계산 문항에서 단위와 유효숫자 실수가 나와요.', '평형 상수와 반응 지수(Q) 비교가 헷갈려요.', '서술형에서 입자 수준 설명을 빠뜨려요.', '산·염기 적정 곡선 해석이 어려워요.'] },
+  'ap-physics-1': { ko: 'AP 물리 1', u: ['운동학', '힘과 병진 운동', '일·에너지·일률', '선운동량', '돌림힘과 회전 운동', '회전계의 에너지와 운동량', '진동', '유체'], adv: '', ia: '', st: ['계산보다 개념 설명형 서술(문단 논증)에서 점수가 빠져요.', '실험 설계 문항에서 측정·그래프 계획을 쓰지 못해요.', '회전 운동 단원에서 개념이 섞여요.', '그래프 선형화 문항이 낯설어요.'] },
+  'ap-physics-2': { ko: 'AP 물리 2', u: ['열역학', '전기력·전기장·전위', '전기 회로', '자기와 전자기 유도', '기하 광학', '파동·소리·물리 광학', '현대 물리'], adv: '', ia: '', st: ['전기장·전위 개념을 그림으로 설명하지 못해요.', '회로 문제에서 키르히호프 법칙 적용이 흔들려요.', '현대 물리 단원은 개념이 낯설어 외우기만 해요.'] },
+  'ap-physics-c-mechanics': { ko: 'AP 물리 C 역학', u: ['운동학', '힘과 병진 운동', '일·에너지·일률', '선운동량', '돌림힘과 회전 운동', '회전계의 에너지와 운동량', '진동'], adv: '미적분을 써서 푸는 역학이라 미적분 진도와 같이 봐요.', ia: '', st: ['미분·적분을 물리 상황에 쓰는 단계에서 막혀요.', '변하는 힘 문제를 적분식으로 세우지 못해요.', '회전 관성 계산이 어려워요.'] },
+  'ap-physics-c-electricity-and-magnetism': { ko: 'AP 물리 C 전자기', u: ['전하·전기장·가우스 법칙', '전위', '도체와 축전기', '전기 회로(RC 회로)', '자기장과 전자기', '전자기 유도'], adv: '미적분을 써서 푸는 전자기학이에요.', ia: '', st: ['가우스 법칙 대칭 설정이 어려워요.', 'RC 회로 미분방정식 풀이에서 막혀요.', '앙페르 법칙·패러데이 법칙 적용이 헷갈려요.'] },
+  'ap-physics': { ko: 'AP 물리', u: ['역학(물리 1·C 역학)', '전기·자기(물리 2·C 전자기)', '열·파동·광학·현대 물리(물리 2)'], adv: '학교 과목표에 번호 없이 적혀 있어서, 물리 1·2·C 중 어느 시험인지 먼저 확인해요.', ia: '', st: ['어느 AP 물리 시험인지 모른 채 공부를 시작해요.', '개념 설명형 서술에서 점수가 빠져요.'] },
+  'ap-environmental-science': { ko: 'AP 환경과학', u: ['생태계', '생물다양성', '개체군', '지구 시스템과 자원', '토지·물 이용', '에너지 자원과 소비', '대기 오염', '수질·토양 오염', '지구 환경 변화'], adv: '', ia: '', st: ['서술형에서 해결책을 구체적으로 제시하지 못해요.', '계산 문항(에너지·인구 증가율)에서 단위 환산 실수가 나와요.', '용어가 많아 단원끼리 섞여요.'] },
+  'ap-computer-science-a': { ko: 'AP 컴퓨터 과학 A', u: ['객체와 메서드 사용', '조건문과 반복문', '클래스 만들기', '자료 모음: 배열, ArrayList, 2차원 배열'], adv: 'Java로 코드를 읽고 쓰는 과목이에요.', ia: '', st: ['손으로 코드를 쓰는 서술형에서 문법 실수가 나와요.', '배열 경계(인덱스) 실수가 반복돼요.', '코드 추적(tracing) 문항에서 시간이 걸려요.'] },
+  'ap-computer-science-principles': { ko: 'AP 컴퓨터 과학 원리', u: ['창작 개발', '데이터', '알고리즘과 프로그래밍', '컴퓨터 시스템과 네트워크', '컴퓨팅의 영향'], adv: '', ia: 'Create 수행 과제는 학생이 만든 프로그램과 설명을 제출하는 과제예요.', st: ['Create 과제 프로그램 범위를 정하지 못해요.', '객관식 의사코드 문항 형식이 낯설어요.'] },
+  'ap-computer-science': { ko: 'AP 컴퓨터 과학', u: ['A라면 Java 프로그래밍', 'Principles라면 컴퓨팅 원리와 Create 과제'], adv: '학교 과목표에 A·Principles 구분이 없어서 어느 쪽인지 먼저 확인해요.', ia: '', st: ['어느 과목인지 확인하지 않고 준비를 시작하는 경우가 있어요.'] },
+  'igcse-biology': { ko: 'IGCSE 생물', u: ['생물의 특징과 분류', '세포, 물질 이동', '생체 분자와 효소', '식물·사람의 영양', '수송, 질병과 면역', '기체 교환, 호흡, 배설', '신경·호르몬 조절', '생식, 유전, 변이와 선택', '생태계와 인간의 영향, 생명공학'], adv: 'Cambridge는 Core·Extended 단계가 있고, 실험 시험(또는 실험 대체 필기)이 따로 있어요.', ia: '', st: ['정확한 용어로 서술하지 않아 감점돼요.', '실험 대체 필기 문항(변인·표·그래프)이 어려워요.', '외울 내용이 많아 단원별 정리가 밀려요.'] },
+  'igcse-chemistry': { ko: 'IGCSE 화학', u: ['물질의 상태, 원자 구조', '화학량론(몰 계산)', '전기화학', '반응 에너지와 반응 속도', '산·염기·염', '주기율표와 금속', '환경 화학', '유기화학', '실험 기법과 분석'], adv: 'Cambridge는 Core·Extended 단계가 있고, 실험 시험(또는 실험 대체 필기)이 따로 있어요.', ia: '', st: ['몰 계산이 막히면 뒤 단원까지 어려워져요.', '이온 반응식을 정확히 쓰지 못해요.', '실험 관찰 결과를 설명하는 문장이 약해요.'] },
+  'igcse-physics': { ko: 'IGCSE 물리', u: ['운동·힘·에너지', '열 물리', '파동(빛·소리)', '전기와 자기', '핵물리', '우주 물리'], adv: 'Cambridge는 Core·Extended 단계가 있고, 실험 시험(또는 실험 대체 필기)이 따로 있어요.', ia: '', st: ['공식에 넣기 전에 단위 변환을 놓쳐요.', '전기 회로 문항이 어려워요.', '실험 설계와 오차 설명 문항이 약해요.'] },
+  'igcse-combined-science': { ko: 'IGCSE 통합 과학', u: ['생물 단원', '화학 단원', '물리 단원'], adv: 'Co-ordinated(2배 인정)·Combined 등 학교가 고른 과목에 따라 범위가 달라요.', ia: '', st: ['세 과목 진도를 동시에 따라가기 벅차요.', '과목마다 서술 방식이 달라서 헷갈려요.'] },
+  'igcse-computer-science': { ko: 'IGCSE 컴퓨터 과학', u: ['자료 표현(2진수·16진수)', '자료 전송, 하드웨어, 소프트웨어', '인터넷과 보안', '알고리즘 설계와 의사코드', '프로그래밍, 데이터베이스, 논리 회로'], adv: '', ia: '', st: ['의사코드와 순서도를 시험 형식대로 쓰지 못해요.', '논리 회로·진리표 문항에서 실수해요.', '이론 용어를 정확히 설명하지 못해요.'] },
+  'igcse-design-technology': { ko: 'IGCSE 디자인 테크놀로지', u: ['디자인 과정', '재료와 부품', '제조 공정', '디자인 프로젝트(코스워크)'], adv: '', ia: '', st: ['코스워크 디자인 기록이 부족해요.', '재료 특성을 이유와 함께 설명하지 못해요.'] },
+  'a-level-biology': { ko: 'A Level 생물', u: ['생체 분자와 효소', '세포 구조와 세포 분열', '물질 수송과 기체 교환', '면역', '에너지와 호흡·광합성', '항상성과 조절', '유전과 진화', '생태계'], adv: 'AS·A2 외부 시험과 실험 기술 평가(시험 기관마다 다름)가 있어요.', ia: '', st: ['A2 서술형에서 과정 설명이 길어지면 논리가 흔들려요.', '실험 기술 문항(통계 검정 포함)이 어려워요.'] },
+  'a-level-chemistry': { ko: 'A Level 화학', u: ['원자 구조와 몰', '결합과 구조', '에너지론과 반응 속도', '평형과 산·염기', '주기율표와 전이 금속', '유기화학과 분석(스펙트럼)'], adv: 'AS·A2 외부 시험과 실험 기술 평가(시험 기관마다 다름)가 있어요.', ia: '', st: ['유기 합성 경로 문항에서 막혀요.', '스펙트럼(NMR·IR) 해석이 어려워요.', '평형·전기화학 계산 실수가 나와요.'] },
+  'a-level-physics': { ko: 'A Level 물리', u: ['역학과 재료', '파동과 빛', '전기', '원운동과 진동', '열물리', '장(중력·전기·자기)', '핵·입자 물리'], adv: 'AS·A2 외부 시험과 실험 기술 평가(시험 기관마다 다름)가 있어요.', ia: '', st: ['장 단원에서 개념과 식이 섞여요.', '실험 불확도 계산이 약해요.', '긴 서술형 설명 문항에서 감점돼요.'] },
+  'a-level-computer-science': { ko: 'A Level 컴퓨터 과학', u: ['자료 표현과 자료구조', '알고리즘', '프로그래밍 패러다임', '컴퓨터 구조와 네트워크', '프로그래밍 프로젝트(시험 기관에 따라)'], adv: '', ia: '', st: ['알고리즘 효율(빅오) 설명이 어려워요.', '프로젝트 문서화가 밀려요.'] },
+  'a-level-design-technology': { ko: 'A Level 디자인 테크놀로지', u: ['디자인 이론', '재료와 제조', '디자인 프로젝트'], adv: '', ia: '', st: ['프로젝트 기록과 평가가 부족해요.'] },
+};
+// 같은 학교 안 앞 단계 과목 → 이어지는 설명
+const PREV = {
+  'ib-math-aa': [['igcse-additional-mathematics', 'Additional Mathematics에서 배운 미분·삼각 항등식이 AA 미적분·삼각 단원으로 바로 이어져요'], ['igcse-mathematics', 'IGCSE Extended 대수·함수가 AA 1년차 기초가 돼요']],
+  'ib-math-ai': [['igcse-mathematics', 'IGCSE 통계·확률 단원이 AI 통계로 이어져요']],
+  'a-level-mathematics': [['igcse-additional-mathematics', 'Additional Mathematics의 미분·적분 기초가 A Level Pure로 이어져요'], ['igcse-mathematics', 'IGCSE Extended 대수가 A Level Pure 1의 출발점이에요']],
+  'a-level-further-mathematics': [['a-level-mathematics', 'A Level 수학과 같이 들으면서 진도를 맞춰요']],
+  'ap-calculus-ab': [['ap-precalculus', 'AP Precalculus의 함수 단원이 미적분의 바탕이에요']],
+  'ap-calculus-bc': [['ap-precalculus', 'AP Precalculus의 극좌표·함수 단원이 BC 단원으로 이어져요']],
+  'ib-english-a-language-and-literature': [['igcse-english-language', 'IGCSE 영어에서 연습한 언어 효과 분석이 Paper 1로 이어져요'], ['igcse-english-literature', 'IGCSE 문학 에세이 구조가 Paper 2 비교 에세이의 바탕이에요']],
+  'ib-english-a-literature': [['igcse-english-literature', 'IGCSE 문학에서 연습한 작품 에세이가 바로 이어져요']],
+  'ib-english-b': [['igcse-english-as-a-second-language', 'IGCSE 제2언어 영어의 글 유형 연습이 Paper 1로 이어져요']],
+  'a-level-english-literature': [['igcse-english-literature', 'IGCSE 문학 에세이가 A Level 비평의 출발점이에요']],
+  'ib-biology': [['igcse-biology', 'IGCSE 생물 개념 위에 IB 주제가 쌓여요'], ['igcse-combined-science', 'IGCSE 통합 과학 생물 단원이 바탕이에요']],
+  'ib-chemistry': [['igcse-chemistry', 'IGCSE 몰 계산·결합 개념이 IB 구조 단원의 출발점이에요'], ['igcse-combined-science', 'IGCSE 통합 과학 화학 단원이 바탕이에요']],
+  'ib-physics': [['igcse-physics', 'IGCSE 역학·전기 개념이 IB 주제 A·D로 이어져요'], ['igcse-combined-science', 'IGCSE 통합 과학 물리 단원이 바탕이에요']],
+  'ib-computer-science': [['igcse-computer-science', 'IGCSE 의사코드·자료 표현이 IB 이론으로 이어져요']],
+  'a-level-biology': [['igcse-biology', 'IGCSE 생물이 AS 단원의 바탕이에요']],
+  'a-level-chemistry': [['igcse-chemistry', 'IGCSE 화학이 AS 단원의 바탕이에요']],
+  'a-level-physics': [['igcse-physics', 'IGCSE 물리가 AS 단원의 바탕이에요']],
+  'a-level-computer-science': [['igcse-computer-science', 'IGCSE 컴퓨터 과학이 A Level의 바탕이에요']],
+  'ap-physics-2': [['ap-physics-1', '물리 1에서 배운 역학을 바탕으로 이어 들어요']],
+  'ap-physics-c-electricity-and-magnetism': [['ap-physics-c-mechanics', 'C 역학과 함께 보는 경우가 많아요']],
+};
+const DPX = { math: 'Paper 1·2 기출', english: 'Paper 1 지문 분석과 Paper 2 에세이', science: 'Paper 1(객관식·자료 문항)과 Paper 2 서술형' };
+const UKY = (S) => /Year\s*1[0-3]|Year 13|Y1[0-3]/i.test(String(S.grades || '') + ' ' + JSON.stringify((S.raw && S.raw.programmes) || ''));
+const yrOf = (S, P) => P === 'IB DP' ? (UKY(S) ? 'Year 12~13' : '11~12학년') : P === 'IGCSE' ? (UKY(S) ? 'Year 10~11' : '9~10학년') : P === 'A Level' ? 'Year 12~13' : P === 'AP' ? '보통 10~12학년' : '';
+const lvOf = (raw) => /HL\s*\/\s*SL|SL\s*\/\s*HL|HL\s*(and|&|,)\s*SL/i.test(raw) ? 'HL·SL 둘 다' : /\bHL\b/.test(raw) ? 'HL' : /\bSL\b/.test(raw) ? 'SL' : '';
+const deepPlan = (S, k, x, D) => {
+  const nm = S.nm, ko = D.ko;
+  if (x.P === 'IB DP') return [`${nm} ${ko} 진도표와 최근 과제·시험지를 먼저 받아서, 지금 배우는 단원부터 시작해요.`, `단원이 끝날 때마다 ${DPX[k]}로 실제 시험 형식에 익숙해지게 해요.`, k === 'english' ? `IO와 HL 에세이는 ${nm} 내부 마감에 맞춰 주제·구조를 같이 잡아요. 글과 발표는 학생이 직접 해요.` : `IA는 ${nm} 내부 마감에 맞춰 주제·구조·자료 처리를 피드백해요. 보고서는 학생이 직접 써요.`];
+  if (x.P === 'AP') return [`${nm} ${ko} 수업 단원과 학교 시험 일정부터 맞춰요.`, `학교 단원이 끝날 때마다 College Board 기출 서술형(FRQ)으로 채점 기준에 맞게 쓰는 연습을 해요.`, `5월 AP 시험 2~3달 전부터는 실전 시간에 맞춘 모의 연습으로 넘어가요.`];
+  if (x.P === 'IGCSE') return [`${jo(nm, '이', '가')} 쓰는 시험 기관(Cambridge·Edexcel 등)과 단계(Core·Extended 또는 Foundation·Higher)부터 확인해요.`, `학교 진도 단원마다 해당 시험 기관 기출로 풀이 과정까지 써 보는 연습을 해요.`, `${UKY(S) ? 'Year 11' : '10학년'} 외부 시험 전에는 기출을 시간 재고 풀고 틀린 유형만 다시 정리해요.`];
+  return [`${nm} ${jo(ko, '이', '가')} 어느 시험 기관·모듈인지(AS·A2)부터 확인해요.`, `모듈별 기출로 단원 정리와 서술 방식을 같이 연습해요.`, `외부 시험 전에는 기출을 시간 재고 풀어요.`];
+};
+const deepBlock = (S, k, x, peersTxt, rawTxt) => {
+  const D = DEEP[x.key]; const G = GUIDE[x.key];
+  const lv = x.P === 'IB DP' ? lvOf(x.raw) : '';
+  const yr = yrOf(S, x.P);
+  const prevs = (PREV[x.key] || []).filter(([pk]) => S.subj[k].some(y => y.key === pk));
+  const ctxT = [`${jo(S.nm, '은', '는')} ${x.lab}${D ? `(${D.ko})` + jo(D.ko, '을', '를').slice(D.ko.length) : '를'} ${x.P} 과정에서 열어요${yr ? `(${yr})` : ''}.`, lv ? (lv === 'HL·SL 둘 다' ? 'HL과 SL이 둘 다 열려 있어서, 수준 선택부터 같이 봐요.' : `학교 과목표에는 ${lv}로 올라 있어요.`) : '', rawTxt ? rawTxt.trim() : '', prevs.length ? `${S.nm}에서는 ${S.subj[k].find(y => y.key === prevs[0][0]).lab}를 먼저 들어요. ${prevs[0][1]}.` : '', peersTxt].filter(Boolean).join(' ');
+  if (!D) return { ctx: ctxT, dd: '' };
+  const st = D.st.length > 2 ? [D.st[hash(S.slug + x.key) % D.st.length], D.st[(hash(S.slug + x.key) + 1) % D.st.length], D.st[(hash(S.slug + x.key) + 2) % D.st.length]] : D.st;
+  const plan = deepPlan(S, k, x, D);
+  const A = G ? parseAssess(G[1]) : [];
+  const dd = `<div class="x-dd">
+<div class="c"><h4>${esc(S.nm)} ${esc(D.ko)}에서 배우는 내용</h4><ul class="un">${D.u.map(t => `<li>${esc(t)}</li>`).join('')}</ul>${D.adv ? `<p>${esc(D.adv)}</p>` : ''}</div>
+<div class="c"><h4>${esc(D.ko)} 평가 구성</h4>${A.length ? abar(A, true) : ''}${G ? `<p>${esc(G[1])}</p>` : ''}${D.ia ? `<p>${esc(D.ia)}</p>` : ''}</div>
+<div class="c"><h4>${esc(S.nm)} ${esc(D.ko)}, 자주 막히는 곳</h4><ul>${st.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>
+<div class="c"><h4>${esc(S.nm)} ${esc(D.ko)} 과외는 이렇게 해요</h4><ol>${plan.map(t => `<li>${t}</li>`).join('')}</ol></div>
+</div>`;
+  return { ctx: ctxT, dd };
+};
+const DEEP_CSS = `
+.x-cc.x-dc{display:block!important}
+.x-cc.x-dc h3 small{display:block;font-family:inherit;font-size:14px;font-weight:500;color:var(--l-mute,#777);margin-top:6px;letter-spacing:0}
+.x-cc.x-dc>p{max-width:860px}
+.x-dd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin:6px 0 22px;border-top:1px solid var(--l-line,#e5e5e5)}
+.x-dd .c{padding:20px 0;border-bottom:1px solid var(--l-line,#e5e5e5)}
+.x-dd h4{font-size:15px;font-weight:700;margin:0 0 10px;color:var(--l-ink,#111);letter-spacing:-.01em}
+.x-dd ul,.x-dd ol{margin:0;padding-left:18px}.x-dd li{font-size:14.5px;line-height:1.75;color:var(--l-mute,#555);margin:2px 0}
+.x-dd ul.un{list-style:none;padding:0}.x-dd ul.un li{padding-left:14px;position:relative}.x-dd ul.un li:before{content:"";position:absolute;left:0;top:.8em;width:6px;height:1px;background:var(--l-acc,#999)}
+.x-dd p{font-size:14px;line-height:1.75;color:var(--l-mute,#555);margin:10px 0 0}
+.lux .x-dd .x-ab{grid-area:auto;border-left:0!important;padding:0!important;margin:0 0 6px!important}
+.x-sis{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:0 40px;border-top:1px solid var(--l-ink,#111)}
+.x-sis a{display:block;padding:22px 0;border-bottom:1px solid var(--l-line,#e5e5e5);text-decoration:none;color:var(--l-ink,#111)}
+.x-sis a b{display:block;font-family:"Noto Serif KR",Georgia,serif;font-size:19px;font-weight:600}.x-sis a small{display:block;margin-top:6px;font-size:13.5px;color:var(--l-mute,#666)}
+.lux .x-sp .x-hero h1 em{display:block;font-size:.6em;line-height:1.35;margin-top:10px}
+@media(max-width:900px){.x-dd{grid-template-columns:1fr}}
+`;
+const SIS = { math: ['https://xn--9d0b4b115il9l.kr', '국제학교.kr', '수학'], english: ['https://ontutor.kr', 'ontutor.kr', '영어'], science: ['https://intlschool.co.kr', 'intlschool.co.kr', '과학'] };
+
 const subjSchool = (S, k, X, ctx, o, L) => {
   const file = 'school/' + S.slug + '.html', V = VAR[k];
   const C = S.subj[k], n = C.length;
   const sh = S.short && S.short !== S.ko ? `(${S.short})` : '';
   const top = C.slice(0, 2).map(x => x.lab).join(' · ');
   const progs = S.progs.filter(p => PROG[p]);
-  const title = pick([
-    `${S.ko}${sh} ${X} 과외 | ${top || progs.join('·')} | ${o.siteName}`,
-    `${S.nm} ${X}과외 · ${top || progs.join('·')} | ${S.city || S.country} 국제학교 | ${o.siteName}`,
-    `${S.nm} ${X} 과외 | ${n ? `학교 ${X} 과목 ${n}개 기준` : progs.join('·') + ' 기준'} | ${o.siteName}`,
-  ], S.slug + k).replace(/\s+/g, ' ');
+  const topKo = C.slice(0, 3).map(x => DEEP[x.key] ? DEEP[x.key].ko : x.lab).join('·');
+  const title = (`${S.ko}${sh} ${X}과외 | ${topKo ? topKo + ' 과외' : progs.join('·')} | ${o.siteName}`).replace(/\s+/g, ' ');
   const lead = V.lead(S, X, C, n, progs).replace(/\s+/g, ' ').trim();
   const stRows = ORDS.filter(p => S.progs.includes(p)).map(p => { const cs = C.filter(x => x.P === p); return [p, PROG[p][0], cs.length ? cs.map(x => GUIDE[x.key] ? `<a href="${gHref(x.key)}">${esc(x.lab)}</a>` : esc(x.lab)).join(', ') : (STAGEX[k][p] || '과목 목록 비공개')]; });
   const secP = stRows.length > 1 || (stRows.length && !n) ? sec('PATHWAY', `${S.nm} 학년별 ${X} 흐름`, `${jo(S.nm, '이', '가')} 운영하는 과정 순서대로 ${jo(X, '이', '가')} 어떻게 이어지는지 정리했어요.`, tbl(['과정', '단계', `${S.nm} ${X}`], stRows), true) : '';
@@ -400,7 +524,8 @@ const subjSchool = (S, k, X, ctx, o, L) => {
     const STD = /^(Mathematics: (Analysis and Approaches|Applications and Interpretation)|English A: (Language and Literature|Literature)|English B|Biology|Chemistry|Physics|Computer Science|Design Technology|Environmental Systems and Societies|Sports, Exercise and Health Science)$/;
     const raw = cleanC(x.raw) !== x.lab && !STD.test(cleanC(x.raw)) && !x.lab.endsWith(cleanC(x.raw)) ? ` 학교 표기는 "${esc(x.raw)}"예요.` : '';
     const pt = peers.length ? pick([`같은 ${S.city || S.country}에서 ${peers.slice(0, 2).map(p => `<a href="${sHref(p)}">${esc(p.nm)}</a>`).join(', ')}${peers.length > 2 ? ` 등 ${peers.length}곳` : ''}도 이 과목을 열어요.`, `${S.city || S.country} 학교 중 ${peers.length}곳이 이 과목을 같이 열어요(예: <a href="${sHref(peers[0])}">${esc(peers[0].nm)}</a>).`], S.slug + x.key) : `정리된 ${S.city || S.country} 학교 중 이 과목은 ${S.nm}에서만 확인돼요.`;
-    return `<article class="x-cc"><div class="top"><span class="x-sico sm">${sIcon(x.key, 18)}</span><span class="pg">${esc(x.P)}</span></div><h3>${esc(S.nm)} ${esc(x.lab)} 과외</h3>${GUIDE[x.key] ? abar(parseAssess(GUIDE[x.key][1]).slice(0, 1), true) : ''}<p>${pick(BLK, S.slug + x.key)(S, x, pt, raw)}</p><div class="lk">${GUIDE[x.key] ? `<a href="${gHref(x.key)}">평가 구성 보기</a>` : ''}<a class="c" href="${T(S.nm + ' ' + x.lab + ' 과외')}">이 과목 상담</a></div></article>`;
+    const DB = deepBlock(S, k, x, pt, raw); const lvx = x.P === 'IB DP' ? lvOf(x.raw) : '';
+    return `<article class="x-cc x-dc"><div class="top"><span class="x-sico sm">${sIcon(x.key, 18)}</span><span class="pg">${esc(x.P)}${lvx ? ' · ' + lvx.replace(' 둘 다', '') : ''}</span></div><h3>${esc(S.nm)} ${esc(x.lab)} 과외${DEEP[x.key] ? `<small>${esc(DEEP[x.key].ko)} 과외 · 학교 표기 ${esc(cleanC(x.raw) || x.raw)}</small>` : ''}</h3><p>${DB.ctx}</p>${DB.dd}<div class="lk">${GUIDE[x.key] ? `<a href="${gHref(x.key)}">평가 구성 보기</a>` : ''}<a class="c" href="${T(S.nm + ' ' + x.lab + ' 과외')}">이 과목 상담</a></div></article>`;
   }).join('');
   const secC = n ? sec('COURSES', `${S.nm} ${X} 과목별 과외`, pick([`학교 공식 과목표에 있는 ${X} ${n}개를 과목마다 나눴어요.`, `${n}개 과목, 학교 표기 그대로예요.`, `${S.nm} ${X} 과목 ${n}개예요.`], S.slug + k), `<div class="x-ccards${n === 1 ? ' one' : ''}">${blocks}</div>`) : '';
   const pts = choicePts(S, k);
@@ -413,6 +538,8 @@ const subjSchool = (S, k, X, ctx, o, L) => {
   facts = facts.filter(Boolean);
   const secF = facts.length ? sec('SCHOOL', pick([`${S.nm} ${X} 수업 전에 볼 학교 정보`, `${S.nm} 학교 정보(${X} 관련)`], S.slug + k), '', tbl(['항목', '내용', k === 'science' ? '' : '자료'], facts)) : '';
   const near = L.filter(p => p !== S && p.ckey === S.ckey).sort((a, b) => hash(k + S.slug + a.slug) - hash(k + S.slug + b.slug)).slice(0, 4);
+  const sis = Object.entries(SUBJ).filter(([sk, v]) => v[0] !== k && eligible(S, v[0])).map(([sk, v]) => { const Z = SIS[v[0]]; return `<a href="${Z[0]}/school/${S.slug}.html"><b>${esc(S.nm)} ${Z[2]} 과외</b><small>${Z[1]} · ${S.subj[v[0]].length ? esc(S.subj[v[0]].slice(0, 3).map(y => DEEP[y.key] ? DEEP[y.key].ko : y.lab).join(', ')) : Z[2] + ' 과정 상담'}</small></a>`; });
+  const secSis = sis.length ? sec('OTHER SUBJECTS', `${S.nm} 다른 과목 과외`, `${S.nm} 학생이 같이 많이 묻는 과목이에요. 과목마다 전문 사이트에서 같은 방식으로 정리했어요.`, `<div class="x-sis">${sis.join('')}</div>`) : '';
   const secN = near.length ? sec('NEARBY', `${S.city || S.country} 다른 국제학교 ${X} 과외`, '', ncards(near, k, X), true) : '';
   const faq = [];
   if (n && !(k === 'math' && n === C.filter(x => /Math A[AI]/.test(x.lab)).length)) faq.push([`${S.nm} ${jo(X, '은', '는')} 어떤 과목이 있어요?`, `${C.map(x => x.lab).join(', ')}${n > 1 ? `, ${n}개` : ''}예요(학교 공개 과목표 기준).`]);
@@ -427,9 +554,9 @@ const subjSchool = (S, k, X, ctx, o, L) => {
   const srcs = srcFor(S, k === 'math' ? ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'results', 'admission_tests', 'grades'] : k === 'english' ? ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'eal', 'language_policy', 'admission_tests', 'nationalities', 'year_start'] : ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'programmes', 'year_start']);
   const secS = sec('SOURCES', `${S.nm} ${X} 자료 출처`, '', (srcs.length ? `<ul class="x-notes">${srcs.slice(0, 5).map(u => `<li>${link(u, esc(host(u)) + ' · ' + esc((() => { const pth = u.replace(/^https?:\/\/[^/]+/, ''); try { return decodeURI(pth); } catch (e) { return pth; } })().slice(0, 50) || '/'))}</li>`).join('')}</ul>` : '') + `<p class="x-src">${V.disc(S)}</p>`);
   const box = sbox(S, k, X, C, [S.grades ? ['학년', esc(S.grades)] : null, k === 'english' ? ['EAL', S.eal ? '있음' : '공개 자료 없음'] : null, S.yearStart ? ['학년 시작', esc(S.yearStart)] : null, k === 'math' && tk.length ? ['입학 수학', esc(tk.slice(0, 2).join(', '))] : null].filter(Boolean).slice(0, 3));
-  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › <a href="/country/${S.cslug}.html">${esc(S.country)}</a> › ${esc(S.nm)}`, `${esc(S.city || S.country)} · ${esc(progs.join('·') || '국제학교')}`, `${esc(S.nm)} ${X} 과외<br><em>${esc(top || progs.join('·') || X)}</em>`, lead, T(S.nm + ' ' + X + ' 과외'), `${esc(S.nm)} ${X} 상담 →`, box)}${trustBar(TRUSTX[k])}
+  const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › <a href="/country/${S.cslug}.html">${esc(S.country)}</a> › ${esc(S.nm)}`, `${esc(S.city || S.country)} · ${esc(progs.join('·') || '국제학교')}`, `${esc(S.ko)} ${X}과외<br><em>${S.nm !== S.ko ? esc(S.nm) + ' ' : ''}${esc(top || progs.join('·') || X)}${top ? ' 과외' : ''}</em>`, lead, T(S.nm + ' ' + X + ' 과외'), `${esc(S.nm)} ${X} 상담 →`, box)}${trustBar(TRUSTX[k])}
 ${pick([[secC, secP, secQ, secF], [secQ, secC, secF, secP], [secC, secF, secQ, secP]], S.slug + k, 6).join('\n')}
-${secN}${faqHtml(faq.slice(0, 5), `${esc(S.nm)} ${X} 과외 자주 묻는 질문`)}${secS}
+${secSis}${secN}${faqHtml(faq.slice(0, 5), `${esc(S.nm)} ${X} 과외 자주 묻는 질문`)}${secS}
 ${endBlk(V.end(S), S.nm + ' ' + X + ' 과외', '과외 상담 신청 →')}</div>`;
   return { file, path: '/' + file, cls: 'x-home', title, desc: `${S.ko} ${X} 과외: ${n ? C.map(x => x.lab).slice(0, 4).join(', ') : progs.join('·')}. 학교 공식 과목표 기준 1:1 온라인 수업.`.slice(0, 160), body, jsonld: [faqLd(faq.slice(0, 5)), crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html'], [S.country, 'country/' + S.cslug + '.html'], [S.nm, file]])] };
 };
@@ -860,7 +987,7 @@ globalThis.writeSite = (s, pages, css) => {
   const home = luxHome(s.key);
   const addPaths = new Set(add.map(p => p.path));
   const base = pages.filter(p => p.path !== '/' && p.path !== '/index.html' && !addPaths.has(p.path));
-  return _ws(s, [home].concat(base, add), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + (KIT.theme ? KIT.theme(DESIGN2_CSS + FIND_CSS + DESIGN3_CSS, s.key) : DESIGN2_CSS + FIND_CSS + DESIGN3_CSS) + LUX_CSS.replace('@@V@@;', '').replace('@@K@@', LUXV.k).replace('@@O@@', LUXV.o).replace('@@I@@', LUXV.i) + 'body.lux header.site{border-top:0!important}' + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}.x-cblk{padding:16px 0;border-top:1px solid var(--line,#e8e8e8)}.x-cblk:first-child{border-top:0}.x-cblk h3{font-size:19px;margin:0 0 6px}.x-cblk p{margin:4px 0}');
+  return _ws(s, [home].concat(base, add), (css || '') + ((globalThis.SCHOOL && SCHOOL.CSS) || '') + (KIT.theme ? KIT.theme(DESIGN2_CSS + FIND_CSS + DESIGN3_CSS, s.key) : DESIGN2_CSS + FIND_CSS + DESIGN3_CSS) + LUX_CSS.replace('@@V@@;', '').replace('@@K@@', LUXV.k).replace('@@O@@', LUXV.o).replace('@@I@@', LUXV.i) + 'body.lux header.site{border-top:0!important}' + DEEP_CSS + '.x-notes li{margin:6px 0}.x-chips2{display:flex;flex-wrap:wrap;gap:8px}.x-chips2 a,.x-chips2 span{display:inline-block;padding:8px 14px;border:1px solid var(--line,#e3e3e3);border-radius:999px;background:#fff;font-size:14px;line-height:1.4}.x-chips2 a:hover{border-color:var(--brand)}.x-tbl td small{color:var(--sub,#777);margin-left:4px}.x-cblk{padding:16px 0;border-top:1px solid var(--line,#e8e8e8)}.x-cblk:first-child{border-top:0}.x-cblk h3{font-size:19px;margin:0 0 6px}.x-cblk p{margin:4px 0}');
 };
 const CSSV = Date.now().toString(36);
 const _layS = globalThis.layout;
