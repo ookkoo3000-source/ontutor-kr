@@ -460,7 +460,7 @@ const PREV = {
   'ap-physics-2': [['ap-physics-1', '물리 1에서 배운 역학을 바탕으로 이어 들어요']],
   'ap-physics-c-electricity-and-magnetism': [['ap-physics-c-mechanics', 'C 역학과 함께 보는 경우가 많아요']],
 };
-const DPX = { math: 'Paper 1·2 기출', english: 'Paper 1 지문 분석과 Paper 2 에세이', science: 'Paper 1(객관식·자료 문항)과 Paper 2 서술형' };
+const DPX = { econ: 'Paper 1 에세이와 Paper 2 자료 분석 기출', hum: '에세이와 사료·자료 문항 기출', math: 'Paper 1·2 기출', english: 'Paper 1 지문 분석과 Paper 2 에세이', science: 'Paper 1(객관식·자료 문항)과 Paper 2 서술형' };
 const UKY = (S) => /Year\s*1[0-3]|Year 13|Y1[0-3]/i.test(String(S.grades || '') + ' ' + JSON.stringify((S.raw && S.raw.programmes) || ''));
 const yrOf = (S, P) => P === 'IB DP' ? (UKY(S) ? 'Year 12~13' : '11~12학년') : P === 'IGCSE' ? (UKY(S) ? 'Year 10~11' : '9~10학년') : P === 'A Level' ? 'Year 12~13' : P === 'AP' ? '보통 10~12학년' : '';
 const lvOf = (raw) => /HL\s*\/\s*SL|SL\s*\/\s*HL|HL\s*(and|&|,)\s*SL/i.test(raw) ? 'HL·SL 둘 다' : /\bHL\b/.test(raw) ? 'HL' : /\bSL\b/.test(raw) ? 'SL' : '';
@@ -472,11 +472,11 @@ const deepPlan = (S, k, x, D) => {
   return [`${nm} ${jo(ko, '이', '가')} 어느 시험 기관·모듈인지(AS·A2)부터 확인해요.`, `모듈별 기출로 단원 정리와 서술 방식을 같이 연습해요.`, `외부 시험 전에는 기출을 시간 재고 풀어요.`];
 };
 const deepBlock = (S, k, x, peersTxt, rawTxt) => {
-  const D = DEEP[x.key]; const G = GUIDE[x.key];
+  const D = deepGet(x); const G = GUIDE[x.key] || (D && D.ex ? [0, D.ex] : null); const POOL = (S.subj[k] || (S.subjx && S.subjx[k]) || []);
   const lv = x.P === 'IB DP' ? lvOf(x.raw) : '';
   const yr = yrOf(S, x.P);
-  const prevs = (PREV[x.key] || []).filter(([pk]) => S.subj[k].some(y => y.key === pk));
-  const ctxT = [`${jo(S.nm, '은', '는')} ${x.lab}${D ? `(${D.ko})` + jo(D.ko, '을', '를').slice(D.ko.length) : '를'} ${x.P} 과정에서 열어요${yr ? `(${yr})` : ''}.`, lv ? (lv === 'HL·SL 둘 다' ? 'HL과 SL이 둘 다 열려 있어서, 수준 선택부터 같이 봐요.' : `학교 과목표에는 ${lv}로 올라 있어요.`) : '', rawTxt ? rawTxt.trim() : '', prevs.length ? `${S.nm}에서는 ${S.subj[k].find(y => y.key === prevs[0][0]).lab}를 먼저 들어요. ${prevs[0][1]}.` : '', peersTxt].filter(Boolean).join(' ');
+  const prevs = (PREV[x.key] || []).filter(([pk]) => POOL.some(y => y.key === pk));
+  const ctxT = [`${jo(S.nm, '은', '는')} ${x.lab}${D ? `(${D.ko})` + jo(D.ko, '을', '를').slice(D.ko.length) : '를'} ${x.P} 과정에서 열어요${yr ? `(${yr})` : ''}.`, lv ? (lv === 'HL·SL 둘 다' ? 'HL과 SL이 둘 다 열려 있어서, 수준 선택부터 같이 봐요.' : `학교 과목표에는 ${lv}로 올라 있어요.`) : '', rawTxt ? rawTxt.trim() : '', prevs.length ? `${S.nm}에서는 ${POOL.find(y => y.key === prevs[0][0]).lab}를 먼저 들어요. ${prevs[0][1]}.` : '', peersTxt].filter(Boolean).join(' ');
   if (!D) return { ctx: ctxT, dd: '' };
   const st = D.st.length > 2 ? [D.st[hash(S.slug + x.key) % D.st.length], D.st[(hash(S.slug + x.key) + 1) % D.st.length], D.st[(hash(S.slug + x.key) + 2) % D.st.length]] : D.st;
   const plan = deepPlan(S, k, x, D);
@@ -506,7 +506,140 @@ const DEEP_CSS = `
 .lux .x-sp .x-hero h1 em{display:block;font-size:.6em;line-height:1.35;margin-top:10px}
 @media(max-width:900px){.x-dd{grid-template-columns:1fr}}
 `;
-const SIS = { math: ['https://xn--9d0b4b115il9l.kr', '국제학교.kr', '수학'], english: ['https://ontutor.kr', 'ontutor.kr', '영어'], science: ['https://intlschool.co.kr', 'intlschool.co.kr', '과학'] };
+const SIS = { math: ['https://xn--9d0b4b115il9l.kr', '국제학교.kr', '수학·경제'], english: ['https://ontutor.kr', 'ontutor.kr', '영어·사회·외국어'], science: ['https://intlschool.co.kr', 'intlschool.co.kr', '과학'] };
+
+
+// ── 추가 과목군 (2026-12-30): 국제학교.kr = 수학 + 경제·경영, ontutor = 영어 + 사회 + 외국어. 같은 학교×과목 키워드는 한 사이트에만. ──
+const XGRP = { math: [['econ', '경제']], english: [['hum', '사회'], ['lang', '외국어']], science: [] };
+const LANGS = { korean: '한국어', chinese: '중국어', mandarin: '중국어', japanese: '일본어', french: '프랑스어', spanish: '스페인어', german: '독일어', italian: '이탈리아어', latin: '라틴어', 'classical greek': '고전 그리스어', dutch: '네덜란드어', indonesian: '인도네시아어', malay: '말레이어', arabic: '아랍어', hindi: '힌디어', russian: '러시아어', swedish: '스웨덴어', hebrew: '히브리어', tamil: '타밀어', vietnamese: '베트남어' };
+const LRE = /\b(korean|chinese|mandarin|japanese|french|spanish|german|italian|latin|classical greek|dutch|indonesian|malay|arabic|hindi|russian|swedish|hebrew|tamil|vietnamese)\b/i;
+const xgOf = (c0) => {
+  const c = cleanC(c0); if (/english|art history|btec|pre-ib|선택|\//i.test(c)) return null;
+  if (LRE.test(c) && !/history/i.test(c)) return 'lang';
+  if (/econom|business|accounting|personal finance/i.test(c)) return 'econ';
+  if (/history|geograph|psycholog|politic|government|philosoph|anthropolog|religio|sociolog|digital soc/i.test(c)) return 'hum';
+  return null;
+};
+const tcw = (s) => s.replace(/\b([a-z])/g, (m) => m.toUpperCase());
+const canonX = (g, P, c0) => {
+  let c = cleanC(c0).replace(/^(IGCSE|International GCSE|AS\/A Level|A Level|IB)\s*:?\s*/i, '').replace(/\s*\((Grade|Year) \d+\)/i, '').replace(/\s*-\s*/g, ' - ').trim();
+  let lab = null;
+  if (g === 'econ') {
+    if (P === 'AP') lab = /macro/i.test(c) && /micro/i.test(c) || /^AP Economics$/i.test(c) ? 'AP Economics (Micro·Macro)' : /macro/i.test(c) ? 'AP Macroeconomics' : /micro/i.test(c) ? 'AP Microeconomics' : /personal finance/i.test(c) ? 'AP Business with Personal Finance' : null;
+    else { const b = /business/i.test(c) ? (P === 'IB DP' ? 'Business Management' : P === 'IGCSE' ? 'Business Studies' : 'Business') : /accounting/i.test(c) ? 'Accounting' : /econom/i.test(c) ? 'Economics' : null; if (b) lab = PFX[P] + ' ' + b; }
+  } else if (g === 'hum') {
+    if (P === 'AP') lab = /comparative/i.test(c) ? 'AP Comparative Government and Politics' : /(u\.?s\.?|united states)\b.*(gov|politic)|gov.*\bus\b/i.test(c) ? 'AP US Government and Politics' : /gov|politic/i.test(c) ? 'AP Government and Politics' : /(u\.?s\.?|united states).*history/i.test(c) ? 'AP US History' : /world history/i.test(c) ? 'AP World History: Modern' : /european/i.test(c) ? 'AP European History' : /human geog/i.test(c) ? 'AP Human Geography' : /psycholog/i.test(c) ? 'AP Psychology' : null;
+    else { const m = c.match(/history|geography|psychology|global politics|politics|philosophy|digital society|social and cultural anthropology|world religions|religious studies|sociology/i); if (m) lab = PFX[P] + ' ' + tcw(m[0].toLowerCase()).replace(' And ', ' and '); }
+  } else if (g === 'lang') {
+    const m = c.match(LRE); if (!m || !/^(korean|chinese|mandarin|japanese|french|spanish|german|latin)$/i.test(m[1])) return null; const L = tcw(m[1].toLowerCase());
+    if (P === 'IB DP') {
+      const t = /ab\.? ?initio/i.test(c) ? 'ab initio' : /\bB\b|language b/i.test(c) ? 'B' : /lit/i.test(c) && !/lang\w*\s*(and|&)\s*lit|language and literature|\bLAL\b/i.test(c) ? 'A: Literature' : /lang\w*\s*(and|&)\s*lit|A:? Lang|\bA\b/i.test(c) ? 'A: Language and Literature' : /^(latin|classical greek)$/i.test(L) ? '' : 'B';
+      lab = 'IB ' + L + (t ? ' ' + t : '');
+    } else if (P === 'AP') lab = /latin/i.test(L) ? 'AP Latin' : /lit/i.test(c) ? `AP ${L} Literature and Culture` : `AP ${L === 'Mandarin' ? 'Chinese' : L} Language and Culture`;
+    else if (P === 'IGCSE') lab = `IGCSE ${L === 'Mandarin' ? 'Chinese' : L}` + (/first/i.test(c) ? ' (First Language)' : /second/i.test(c) ? ' (Second Language)' : /foreign/i.test(c) ? ' (Foreign Language)' : '');
+    else lab = `A Level ${L === 'Mandarin' ? 'Chinese' : L}`;
+    return { key: slugify(lab), lab, P, raw: c0, L, lk: LANGS[L.toLowerCase()] || L };
+  }
+  if (!lab) return null;
+  return { key: slugify(lab), lab, P, raw: c0 };
+};
+const prepX = (S) => {
+  if (S.subjx) return; S.subjx = { econ: [], hum: [], lang: [] }; const seen = {};
+  for (const [p, c] of S.courses) { const g = xgOf(c); if (!g) continue; const x = canonX(g, p, c); if (!x || seen[x.key]) continue; seen[x.key] = 1; S.subjx[g].push(x); }
+};
+const EX_AP_HIS = '객관식 40% + 단답형 20% + 문서 기반 에세이(DBQ) 25% + 서술형 에세이(LEQ) 15%, 매년 5월 시험(1~5점).';
+const DEEPX = {
+  'ib-economics': { ko: 'IB 경제', u: ['경제학 입문: 희소성과 선택, 경제 모델', '미시경제: 수요·공급, 탄력성, 시장 실패, 정부 개입', '거시경제: GDP, 실업·인플레이션, 재정·통화 정책', '세계 경제: 무역, 환율, 국제수지, 경제 발전'], adv: 'HL은 계산 문항과 심화 이론이 더해지고, 정책을 제안하는 Paper 3이 붙어요.', ia: 'IA는 실제 뉴스 기사로 경제 개념을 분석하는 논평 3편(포트폴리오)이에요.', ex: 'SL: Paper 1(에세이) 30% + Paper 2(자료 분석) 40% + IA 30%. HL: Paper 1 20% + Paper 2 30% + Paper 3(정책 제안) 30% + IA 20%.', st: ['그래프를 그리고 그 그래프로 설명을 이어 쓰는 게 약해요.', '에세이에 실제 사례(real-world example)를 구체적으로 넣지 못해요.', '평가(evaluation) 문단 없이 설명에서 끝나요.', 'IA 논평에 맞는 기사를 고르는 데 시간이 걸려요.'] },
+  'ib-business-management': { ko: 'IB 경영', u: ['경영 입문: 기업 형태, 이해관계자, 성장', '인적 자원 관리', '재무와 회계: 손익·현금흐름, 투자 평가', '마케팅', '운영 관리'], adv: 'HL은 경영 도구가 더 많고, 사회적 기업 사례를 다루는 Paper 3이 붙어요.', ia: 'IA는 실제 기업 하나를 경영 개념으로 분석하는 연구 보고서예요.', ex: 'SL: Paper 1(사전 공개 사례) 35% + Paper 2(정량 문항) 35% + IA 30%. HL: Paper 1 25% + Paper 2 30% + Paper 3(사회적 기업 사례) 25% + IA 20%.', st: ['재무 계산(비율 분석·투자 평가)에서 실수가 나와요.', '사례 지문에 맞춰 경영 도구를 고르는 게 어려워요.', '답이 일반론으로 흘러서 사례 근거가 빠져요.'] },
+  'ap-macroeconomics': { ko: 'AP 거시경제', u: ['기본 경제 개념', '경제 지표와 경기 순환', '국민소득과 물가 결정', '금융 부문', '안정화 정책의 장단기 효과', '개방 경제: 국제 무역과 금융'], ex: '객관식 66.7% + 서술형 33.3%, 매년 5월 시험(1~5점).', st: ['서술형에서 그래프를 정확히 그리고 축·곡선 이름을 다는 걸 놓쳐요.', '통화 정책과 재정 정책 효과가 섞여요.', '연쇄 효과(A가 오르면 B, C가 어떻게 되는지)를 순서대로 쓰지 못해요.'] },
+  'ap-microeconomics': { ko: 'AP 미시경제', u: ['기본 경제 개념', '수요와 공급', '생산·비용과 완전경쟁', '불완전경쟁', '생산요소 시장', '시장 실패와 정부 역할'], ex: '객관식 66.7% + 서술형 33.3%, 매년 5월 시험(1~5점).', st: ['비용 곡선(MC·ATC·AVC) 관계를 그래프로 그리지 못해요.', '독점·과점 그래프에서 이윤 넓이를 잘못 잡아요.', '게임 이론 문항이 낯설어요.'] },
+  'ap-economics-micro-macro': { ko: 'AP 경제(미시·거시)', u: ['미시경제: 수요·공급, 시장 구조, 생산요소 시장', '거시경제: 경제 지표, 국민소득, 금융, 안정화 정책, 개방 경제'], adv: '학교 과목표에 미시·거시가 묶여 있어서, 어느 시험(또는 둘 다)을 보는지 먼저 확인해요.', ex: '미시·거시 각각 객관식 66.7% + 서술형 33.3%, 매년 5월 시험(1~5점).', st: ['미시와 거시 그래프가 섞여요.', '서술형에서 그래프 이름과 축 표시를 빼먹어요.'] },
+  'ap-business-with-personal-finance': { ko: 'AP 경영·개인 금융', u: ['기업 경영 기초', '개인 금융: 예산, 신용, 저축과 투자'], st: ['금융 계산과 개념 서술을 같이 준비해야 해요.'] },
+  'igcse-economics': { ko: 'IGCSE 경제', u: ['기본 경제 문제: 희소성, 기회비용', '자원 배분: 시장과 가격', '개인·기업·노동자', '정부와 경제', '경제 발전', '국제 무역과 세계화'], ex: '객관식 시험과 서술형(자료·에세이) 시험으로 구성돼요(시험 기관마다 다름).', st: ['그래프를 근거로 설명하는 문항에서 감점돼요.', '"분석하라·평가하라" 지시어에 맞춰 답을 쓰지 못해요.', '수요·공급 이동과 곡선 위 이동을 헷갈려요.'] },
+  'igcse-business-studies': { ko: 'IGCSE 경영', u: ['기업 활동 이해', '인적 자원', '마케팅', '운영 관리', '재무 정보와 의사결정', '외부 영향'], ex: '단답·자료 문항 시험과 사례 연구 시험으로 구성돼요(시험 기관마다 다름).', st: ['사례 지문의 기업 상황을 답에 넣지 못하고 일반론으로 써요.', '손익·현금흐름 계산 문항에서 실수해요.'] },
+  'igcse-accounting': { ko: 'IGCSE 회계', u: ['회계 기초와 복식부기', '원장과 시산표', '오류 수정', '재무제표 작성', '재무제표 분석'], st: ['차변·대변 기록 원칙이 헷갈려요.', '재무제표 형식을 정확히 맞추지 못해요.'] },
+  'a-level-economics': { ko: 'A Level 경제', u: ['미시: 시장 메커니즘, 시장 실패', '거시: 국민소득, 거시 정책', '국제 경제: 무역, 환율'], ex: 'AS·A2 외부 시험, 시험 기관마다 구성이 달라요.', st: ['긴 에세이에서 평가 문단을 충분히 쓰지 못해요.', '자료 문항 시간 배분이 어려워요.'] },
+  'a-level-business': { ko: 'A Level 경영', u: ['기업과 환경', '인적 자원 관리', '마케팅', '운영 관리', '재무와 회계', '전략 경영'], ex: 'AS·A2 외부 시험, 시험 기관마다 구성이 달라요.', st: ['사례 연구 에세이에 근거를 엮지 못해요.', '재무 비율 해석이 약해요.'] },
+  'a-level-accounting': { ko: 'A Level 회계', u: ['재무 회계', '원가·관리 회계'], st: ['원가 계산 문항이 어려워요.'] },
+  'ib-history': { ko: 'IB 역사', u: ['지정 주제(Prescribed subjects): 사료 분석 단원', '세계사 주제(World history topics): 학교가 고른 20세기 주제(전쟁, 권위주의 국가, 냉전 등)', 'HL 지역사: 학교가 고른 지역(아시아·오세아니아, 유럽 등)'], ia: 'IA는 학생이 고른 역사 질문을 2,200단어로 탐구하는 역사 연구(Historical Investigation)예요.', ex: 'SL: Paper 1(사료 분석) 30% + Paper 2(에세이) 45% + IA 25%. HL: Paper 1 20% + Paper 2 25% + Paper 3(지역사 에세이) 35% + IA 20%.', st: ['사료의 기원·목적·가치·한계(OPVL) 분석이 약해요.', '에세이에서 사실 나열만 하고 논지가 흐려져요.', '여러 역사가의 해석을 비교해 쓰지 못해요.', 'IA 질문을 좁히는 데 시간이 오래 걸려요.'] },
+  'ib-geography': { ko: 'IB 지리', u: ['인구와 이주', '기후 변화와 자원', '도시·담수·해양 등 학교가 고른 선택 주제', 'HL 추가: 세계화와 상호작용'], ia: 'IA는 직접 현장 조사(Fieldwork)를 하고 결과를 분석하는 보고서예요.', ex: '외부 시험(선택 주제·핵심 주제) + 현장 조사 IA로 구성돼요.', st: ['사례 지역(case study)을 구체적인 숫자·지명으로 쓰지 못해요.', '지도·그래프 자료 해석 문항에서 근거를 빼먹어요.', '현장 조사 IA 자료 처리가 약해요.'] },
+  'ib-psychology': { ko: 'IB 심리학', u: ['생물학적 관점: 뇌, 호르몬, 유전', '인지적 관점: 기억, 의사결정', '사회문화적 관점', '연구 방법과 윤리', '응용 맥락: 건강, 인간관계, 발달, 학습 등'], ia: 'IA는 간단한 실험을 직접 설계·실행해 보고서로 쓰는 과제예요.', ex: '외부 시험(연구 근거 에세이·단답) + 실험 연구 IA로 구성돼요.', st: ['연구(study) 이름과 결과를 외웠는데 질문에 맞게 연결하지 못해요.', '연구 방법의 장단점 평가가 약해요.', 'IA 실험 통계(서술·추론 통계) 처리에서 막혀요.'] },
+  'ib-global-politics': { ko: 'IB 세계 정치', u: ['권력·주권·국제관계', '인권', '발전', '평화와 분쟁'], ia: 'IA는 정치 문제에 직접 참여·조사한 활동을 보고서로 정리하는 과제(Engagement Activity)예요.', ex: '외부 시험 + 참여 활동 IA로 구성돼요(HL은 추가 과제).', st: ['개념(정당성·주권 등)을 실제 사례에 적용하는 서술이 약해요.', '참여 활동 IA 주제를 정하지 못해요.'] },
+  'ib-philosophy': { ko: 'IB 철학', u: ['핵심 주제: 인간이란 무엇인가', '선택 주제: 윤리학, 정치철학, 인식론 등', '지정 철학 텍스트 읽기'], ia: 'IA는 철학 밖의 자료(영화·기사 등)를 철학적으로 분석하는 글이에요.', ex: '외부 시험(철학 에세이·지정 텍스트) + 철학 분석 IA로 구성돼요.', st: ['반론과 재반론을 넣어 논증을 세우는 게 어려워요.', '지정 텍스트 원문 독해에 시간이 걸려요.'] },
+  'ib-digital-society': { ko: 'IB 디지털 사회', u: ['개념: 변화, 표현, 정체성, 권력 등', '콘텐츠: 데이터, 알고리즘, 미디어, 네트워크', '맥락: 문화, 경제, 환경, 건강, 정치'], ia: 'IA는 디지털 시스템이 사람과 사회에 미치는 영향을 탐구하는 프로젝트예요.', ex: '외부 시험 + 탐구 프로젝트 IA로 구성돼요.', st: ['사례를 개념과 연결해 분석하는 서술이 약해요.', '탐구 프로젝트 범위를 좁히지 못해요.'] },
+  'ib-social-and-cultural-anthropology': { ko: 'IB 사회문화 인류학', u: ['인류학 핵심 개념', '민족지 읽기', '현장 조사 방법'], st: ['민족지 사례를 개념과 연결하지 못해요.'] },
+  'ib-world-religions': { ko: 'IB 세계 종교', u: ['여러 종교의 신념과 실천', '종교 텍스트 읽기'], st: ['종교별 개념을 비교해 쓰는 게 어려워요.'] },
+  'ap-us-history': { ko: 'AP 미국사', u: ['1491~1607 원주민과 유럽인의 접촉', '1607~1754 식민지 시대', '1754~1800 독립과 건국', '1800~1848 공화국의 성장', '1844~1877 남북전쟁과 재건', '1865~1898 산업화와 도시화', '1890~1945 세계대전과 대공황', '1945~1980 냉전과 민권 운동', '1980~현재'], ex: EX_AP_HIS, st: ['DBQ에서 사료를 주장 근거로 엮지 못해요.', '사실만 외우고 시대 흐름(인과·연속과 변화)을 정리하지 못해요.', 'LEQ 논지를 한 문장으로 세우지 못해요.'] },
+  'ap-world-history-modern': { ko: 'AP 세계사', u: ['1200~1450 세계 각 지역', '1450~1750 해양 제국과 육상 제국', '1750~1900 혁명, 산업화, 제국주의', '1900~현재 세계대전, 냉전, 탈식민, 세계화'], ex: EX_AP_HIS, st: ['지역 간 비교 문항에서 공통점·차이점 근거가 약해요.', 'DBQ 사료의 관점(POV) 분석을 빼먹어요.', '범위가 넓어서 시대별 정리가 밀려요.'] },
+  'ap-european-history': { ko: 'AP 유럽사', u: ['르네상스와 대항해', '종교개혁', '절대주의, 과학혁명, 계몽주의', '프랑스혁명과 산업혁명', '19세기 민족주의와 제국주의', '20세기 세계대전, 냉전, 현대 유럽'], ex: EX_AP_HIS, st: ['사상사(계몽주의 등) 단원을 사건과 연결하지 못해요.', 'DBQ 시간 배분이 어려워요.'] },
+  'ap-human-geography': { ko: 'AP 인문지리', u: ['지리적 사고와 지도', '인구와 이주', '문화', '정치 지리', '농업과 토지 이용', '도시', '산업과 경제 발전'], ex: '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', st: ['모델(인구 변천 모형 등)을 실제 사례에 적용하지 못해요.', '서술형에서 지시어(identify·explain)에 맞게 답하지 못해요.'] },
+  'ap-psychology': { ko: 'AP 심리학', u: ['행동의 생물학적 기초', '인지: 기억, 사고, 지능', '발달과 학습', '사회 심리와 성격', '정신 건강과 신체 건강'], ex: '객관식 66.7% + 서술형 2문항(논문 분석·근거 기반 에세이) 33.3%, 매년 5월 시험(1~5점).', st: ['비슷한 용어(예: 고전적·조작적 조건형성)를 헷갈려요.', '연구 논문 요약을 보고 연구 방법을 분석하는 서술형이 낯설어요.'] },
+  'ap-us-government-and-politics': { ko: 'AP 미국 정부와 정치', u: ['헌법과 연방제', '의회·대통령·법원·관료제', '시민의 자유와 권리', '정치 이념과 신념', '정치 참여: 선거, 정당, 이익집단, 미디어'], ex: '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', st: ['필수 대법원 판례와 기초 문서를 사례로 쓰지 못해요.', '논증 에세이(argument essay) 구조가 약해요.'] },
+  'ap-comparative-government-and-politics': { ko: 'AP 비교 정부와 정치', u: ['정치 체제, 정권, 정부', '정치 제도', '정치 문화와 참여', '정당·선거·시민사회', '정치·경제 변화'], adv: '영국·러시아·중국·이란·멕시코·나이지리아 여섯 나라를 비교해요.', ex: '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).', st: ['여섯 나라 사례가 섞여요.', '개념을 두 나라 비교에 적용하는 서술이 약해요.'] },
+  'ap-government-and-politics': { ko: 'AP 정부와 정치', u: ['미국 정부와 정치 또는 비교 정부와 정치(학교 배정에 따라)'], adv: '학교 과목표에 미국·비교 구분이 없어서, 어느 시험인지 먼저 확인해요.', st: ['어느 시험인지 확인하지 않고 준비를 시작해요.'] },
+  'igcse-history': { ko: 'IGCSE 역사', u: ['20세기 국제관계(핵심 내용)', '심화 연구: 학교가 고른 나라·시기'], ex: '사료 문항과 서술형 시험으로 구성돼요(시험 기관마다 다름).', st: ['사료 문항에서 출처 분석이 약해요.', '서술형에 구체적인 사실 근거가 부족해요.'] },
+  'igcse-geography': { ko: 'IGCSE 지리', u: ['인구와 정주', '자연 환경: 지형, 기후, 생태', '경제 발전과 자원', '지리 기술: 지도 읽기, 현장 조사'], ex: '주제 시험, 지리 기술 시험, 현장 조사 관련 평가로 구성돼요(시험 기관마다 다름).', st: ['지형도 읽기 문항에서 실수해요.', '사례 지역을 구체적으로 쓰지 못해요.'] },
+  'igcse-psychology': { ko: 'IGCSE 심리학', u: ['핵심 연구와 심리학 접근', '연구 방법'], st: ['핵심 연구 내용을 질문에 맞게 꺼내지 못해요.'] },
+  'igcse-sociology': { ko: 'IGCSE 사회학', u: ['사회학 연구 방법', '가족, 교육, 범죄, 미디어 등'], st: ['사회학 관점을 비교해 쓰는 게 어려워요.'] },
+  'igcse-religious-studies': { ko: 'IGCSE 종교학', u: ['종교의 신념과 실천'], st: ['종교별 개념을 비교해 쓰는 게 어려워요.'] },
+  'a-level-history': { ko: 'A Level 역사', u: ['학교가 고른 시기·주제의 역사', '사료 분석과 역사 해석'], ex: 'AS·A2 외부 시험(시험 기관마다 다름)이고, 연구 과제가 있는 경우도 있어요.', st: ['역사가 해석 비교 에세이가 약해요.'] },
+  'a-level-geography': { ko: 'A Level 지리', u: ['자연 지리', '인문 지리', '현장 조사'], ex: 'AS·A2 외부 시험(시험 기관마다 다름).', st: ['긴 에세이에서 사례 근거가 부족해요.'] },
+  'a-level-psychology': { ko: 'A Level 심리학', u: ['핵심 연구와 접근', '연구 방법과 통계', '선택 응용 분야'], ex: 'AS·A2 외부 시험(시험 기관마다 다름).', st: ['연구 평가 서술이 약해요.', '통계 문항이 낯설어요.'] },
+  'a-level-sociology': { ko: 'A Level 사회학', u: ['사회학 이론과 연구 방법', '가족·교육·범죄 등 주제'], st: ['이론끼리 비교·평가하는 에세이가 어려워요.'] },
+  'a-level-politics': { ko: 'A Level 정치', u: ['정치 이념', '정부와 정치 제도', '세계 정치'], st: ['개념을 실제 사례에 적용하는 서술이 약해요.'] },
+};
+const deepGet = (x) => DEEP[x.key] || DEEPX[x.key] || null;
+// 외국어: 언어별로 묶는다 ("학교명 + 중국어 + 과외")
+const LTYPE = (x) => x.P === 'IB DP' ? (/A: Language/.test(x.lab) ? 'A1' : /A: Literature/.test(x.lab) ? 'A2' : /ab initio/.test(x.lab) ? 'AB' : /Latin|Greek/.test(x.lab) ? 'CL' : 'B') : x.P === 'AP' ? (/Latin/.test(x.lab) ? 'APL' : /Literature/.test(x.lab) ? 'APLIT' : 'APC') : x.P === 'IGCSE' ? (/First/.test(x.lab) ? 'IF' : 'IFL') : 'AL';
+const LTX = {
+  A1: ['모국어 수준 언어와 문학(그룹 1). 문학 작품과 기사·광고 같은 비문학 글을 함께 분석해요.', 'SL: Paper 1 35% + Paper 2 35% + 개별 구술(IO) 30%. HL: Paper 1 35% + Paper 2 25% + HL 에세이 20% + IO 20%.'],
+  A2: ['모국어 수준 문학(그룹 1). 시·소설·희곡과 번역 작품을 깊게 읽어요.', 'SL: Paper 1 35% + Paper 2 35% + 개별 구술(IO) 30%. HL: Paper 1 35% + Paper 2 25% + HL 에세이 20% + IO 20%.'],
+  B: ['외국어로 배우는 과목(그룹 2). 정체성·경험·인간의 독창성·사회 조직·지구 공유 다섯 주제로 읽고 쓰고 말해요.', 'Paper 1(쓰기) 25% + Paper 2(듣기·읽기) 50% + 개별 구술 25%.'],
+  AB: ['처음 배우는 학생용 입문 과목(그룹 2, SL만). 같은 다섯 주제를 기초 어휘·문법으로 다뤄요.', 'Paper 1(쓰기) 25% + Paper 2(듣기·읽기) 50% + 개별 구술 25%.'],
+  CL: ['고전어 과목(그룹 2). 원문을 읽고 번역하고 작품 맥락을 공부해요.', '외부 시험(원문 독해·번역·분석) + 연구 과제 내부평가로 구성돼요.'],
+  APC: ['AP 언어와 문화. 가족과 공동체, 개인과 공공 정체성, 아름다움과 미학, 과학과 기술, 현대 생활, 세계적 과제 여섯 주제로 공부해요.', '객관식(듣기·읽기) 50% + 서술형(쓰기·말하기) 50%, 매년 5월 시험(1~5점).'],
+  APLIT: ['AP 문학과 문화. 지정 작품을 읽고 분석해요.', '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).'],
+  APL: ['AP 라틴어. 지정 라틴어 원문(베르길리우스·카이사르)을 읽고 번역·분석해요.', '객관식 50% + 서술형 50%, 매년 5월 시험(1~5점).'],
+  IF: ['IGCSE 모국어 수준 과목. 읽기와 쓰기 중심이에요.', '읽기·쓰기 시험으로 구성돼요(시험 기관마다 다름).'],
+  IFL: ['IGCSE 외국어(또는 제2언어) 과목. 듣기·읽기·말하기·쓰기 네 영역을 봐요.', '듣기·읽기·말하기·쓰기 영역 시험으로 구성돼요(시험 기관마다 다름).'],
+  AL: ['A Level 언어 과목. 언어 능력과 함께 문학·문화 주제를 다뤄요.', 'AS·A2 외부 시험(시험 기관마다 다름).'],
+};
+const LST = {
+  A1: '처음 보는 비문학 지문 분석(Paper 1)에서 분석 틀을 세우지 못해요.', A2: '비교 에세이(Paper 2)에 쓸 작품 조합을 미리 정해두지 않아요.',
+  B: '글 유형(이메일·기사·블로그)마다 형식을 맞추는 게 헷갈려요.', AB: '기초 문법과 어휘가 쌓이기 전에 진도가 빨라요.', CL: '원문 문법 분석과 번역에 시간이 오래 걸려요.',
+  APC: '이메일 답장과 논설 에세이를 시간 안에 쓰는 연습이 부족해요.', APLIT: '작품 분석 에세이를 그 언어로 쓰는 데 시간이 걸려요.', APL: '지정 원문 범위를 번역할 만큼 문법이 정리되지 않았어요.',
+  IF: '모국어라도 시험 형식(요약·지시형 글쓰기)은 따로 연습해야 해요.', IFL: '듣기·말하기 시험 형식에 익숙하지 않아요.', AL: '문학·문화 주제 에세이를 그 언어로 쓰는 게 어려워요.',
+};
+const langBlocks = (S, lst, L) => {
+  const fam = {}; for (const x of lst) (fam[x.lk] ||= []).push(x);
+  return Object.entries(fam).map(([lk, xs]) => {
+    const types = [...new Set(xs.map(LTYPE))];
+    const isKo = lk === '한국어';
+    const peers = L.filter(p => p !== S && p.ckey === S.ckey && (prepX(p), p.subjx.lang.some(y => y.lk === lk)));
+    const ctxT = `${S.nm} 과목표에서 확인한 ${lk} 과목은 ${xs.map(x => esc(x.lab)).join(', ')}이에요.${isKo && types.some(t => t === 'A1' || t === 'A2') ? ' 한국 학생에게는 IB 국어에 해당하는 과목이라, 모국어여도 분석 에세이와 구술 형식은 따로 준비해야 해요.' : ''}${types.includes('B') && types.includes('AB') ? ` ${lk} B와 입문(ab initio)이 둘 다 있어서, 학생 수준에 맞는 반 배정부터 확인해요.` : ''} ${peers.length ? `같은 ${esc(S.city || S.country)}에서 ${peers.slice(0, 2).map(p => `<a href="${sHref(p)}">${esc(p.nm)}</a>`).join(', ')}${peers.length > 2 ? ` 등 ${peers.length}곳` : ''}도 ${lk} 과목을 열어요.` : ''}`;
+    const st = [...new Set(types.map(t => LST[t]))].concat(types.some(t => /^(A1|A2|B|AB)$/.test(t)) ? ['구술 시험에서 발췌·사진을 보고 바로 말을 이어가기 어려워요.'] : []).slice(0, 3);
+    const hasIB = xs.some(x => x.P === 'IB DP');
+    const plan = [`${S.nm} ${lk} 수업 교재와 최근 과제부터 받아서, 학생이 듣는 과목(${xs.map(x => esc(x.lab.replace(/^(IB|AP|IGCSE|A Level) /, ''))).slice(0, 3).join('·')}) 수준에 맞춰 시작해요.`, hasIB ? 'Paper 1 쓰기와 Paper 2 듣기·읽기(그룹 1은 지문 분석과 비교 에세이)를 실제 시험 형식으로 연습해요.' : '시험 영역별로 기출 형식에 맞춰 연습해요.', '구술 시험은 화상으로 실제처럼 말하기 연습을 해요.'];
+    const dd = `<div class="x-dd">
+<div class="c"><h4>${esc(S.nm)} ${lk} 과목 구성</h4><ul class="un">${xs.map(x => `<li><b>${esc(x.lab)}</b> · ${esc(LTX[LTYPE(x)][0])}${cleanC(x.raw) !== x.lab.replace(/^(IB|AP|IGCSE|A Level) /, '') ? ` (학교 표기 ${esc(x.raw)})` : ''}</li>`).join('')}</ul></div>
+<div class="c"><h4>${lk} 평가 구성</h4>${[...new Set(types)].map(t => `<p><b>${{ A1: '언어와 문학(A)', A2: '문학(A)', B: 'B', AB: '입문(ab initio)', CL: '고전어', APC: 'AP 언어와 문화', APLIT: 'AP 문학', APL: 'AP 라틴어', IF: 'IGCSE 모국어', IFL: 'IGCSE 외국어', AL: 'A Level' }[t]}</b> · ${esc(LTX[t][1])}</p>`).join('')}</div>
+<div class="c"><h4>${esc(S.nm)} ${lk}, 자주 막히는 곳</h4><ul>${st.map(t => `<li>${esc(t)}</li>`).join('')}</ul></div>
+<div class="c"><h4>${esc(S.nm)} ${lk} 과외는 이렇게 해요</h4><ol>${plan.map(t => `<li>${t}</li>`).join('')}</ol></div>
+</div>`;
+    return `<article class="x-cc x-dc"><div class="top"><span class="x-sico sm">${SVG_SPEECH}</span><span class="pg">${esc([...new Set(xs.map(x => x.P))].join(' · '))}</span></div><h3>${esc(S.nm)} ${lk} 과외<small>${esc(xs.map(x => x.lab).join(' · '))} 과외${isKo && types.some(t => t === 'A1' || t === 'A2') ? ' · IB 국어(한국어 A) 과외' : ''}</small></h3><p>${ctxT}</p>${dd}<div class="lk"><a class="c" href="${T(S.nm + ' ' + lk + ' 과외')}">이 과목 상담</a></div></article>`;
+  }).join('');
+};
+const SVG_SPEECH = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>';
+const XSEC = { econ: ['ECONOMICS', '경제', '학교 과목표의 경제·경영 과목이에요. 수학과 같이 보는 학생이 많아서 이 사이트에서 함께 정리했어요.'], hum: ['HUMANITIES', '사회', '역사·지리·심리학 같은 사회 과목이에요. 에세이와 사료 분석이 많아서 영어 과외와 같이 정리했어요.'], lang: ['LANGUAGES', '외국어', '한국어·중국어·스페인어 같은 언어 과목이에요. 언어별로 학교 과목(A·B·입문)을 묶었어요.'] };
+
+const xBlock = (S, g, x, L) => {
+  const peers = L.filter(p => p !== S && p.ckey === S.ckey && (prepX(p), p.subjx[g].some(y => y.key === x.key)));
+  const pt = peers.length ? `같은 ${esc(S.city || S.country)}에서 ${peers.slice(0, 2).map(p => `<a href="${sHref(p)}">${esc(p.nm)}</a>`).join(', ')}${peers.length > 2 ? ` 등 ${peers.length}곳` : ''}도 이 과목을 열어요.` : '';
+  const bareL = x.lab.replace(/^(IB|AP|IGCSE|A Level) /, '').toLowerCase();
+  const raw = cleanC(x.raw).toLowerCase() !== bareL && !cleanC(x.raw).toLowerCase().endsWith(bareL) ? ` 학교 표기는 "${esc(x.raw)}"예요.` : '';
+  const DB = deepBlock(S, g, x, pt, raw); const D = deepGet(x); const lvx = x.P === 'IB DP' ? lvOf(x.raw) : '';
+  return `<article class="x-cc x-dc"><div class="top"><span class="x-sico sm">${sIcon(x.key, 18)}</span><span class="pg">${esc(x.P)}${lvx ? ' · ' + lvx.replace(' 둘 다', '') : ''}</span></div><h3>${esc(S.nm)} ${esc(x.lab)} 과외${D ? `<small>${esc(D.ko)} 과외</small>` : ''}</h3><p>${DB.ctx}</p>${DB.dd}<div class="lk"><a class="c" href="${T(S.nm + ' ' + x.lab + ' 과외')}">이 과목 상담</a></div></article>`;
+};
 
 const subjSchool = (S, k, X, ctx, o, L) => {
   const file = 'school/' + S.slug + '.html', V = VAR[k];
@@ -515,8 +648,10 @@ const subjSchool = (S, k, X, ctx, o, L) => {
   const top = C.slice(0, 2).map(x => x.lab).join(' · ');
   const progs = S.progs.filter(p => PROG[p]);
   const topKo = C.slice(0, 3).map(x => DEEP[x.key] ? DEEP[x.key].ko : x.lab).join('·');
-  const title = (`${S.ko}${sh} ${X}과외 | ${topKo ? topKo + ' 과외' : progs.join('·')} | ${o.siteName}`).replace(/\s+/g, ' ');
-  const lead = V.lead(S, X, C, n, progs).replace(/\s+/g, ' ').trim();
+  prepX(S); const XP = XGRP[k].filter(([g]) => S.subjx[g].length);
+  const xKo = XP.flatMap(([g]) => g === 'lang' ? [...new Set(S.subjx.lang.map(y => y.lk))].slice(0, 2) : S.subjx[g].slice(0, 1).map(y => (deepGet(y) || {}).ko || y.lab));
+  const title = (`${S.ko}${sh} ${X}과외 | ${[C.slice(0, 2).map(x => DEEP[x.key] ? DEEP[x.key].ko : x.lab).join('·'), xKo.join('·')].filter(Boolean).join(' · ') || progs.join('·')} 과외 | ${o.siteName}`).replace(/\s+/g, ' ');
+  const lead = (V.lead(S, X, C, n, progs) + (XP.length ? ` ${XP.map(([g, X2]) => X2).join('·')} 과목(${esc(xKo.join(', '))} 등)도 아래에 학교 과목 이름 그대로 정리했어요.` : '')).replace(/\s+/g, ' ').trim();
   const stRows = ORDS.filter(p => S.progs.includes(p)).map(p => { const cs = C.filter(x => x.P === p); return [p, PROG[p][0], cs.length ? cs.map(x => GUIDE[x.key] ? `<a href="${gHref(x.key)}">${esc(x.lab)}</a>` : esc(x.lab)).join(', ') : (STAGEX[k][p] || '과목 목록 비공개')]; });
   const secP = stRows.length > 1 || (stRows.length && !n) ? sec('PATHWAY', `${S.nm} 학년별 ${X} 흐름`, `${jo(S.nm, '이', '가')} 운영하는 과정 순서대로 ${jo(X, '이', '가')} 어떻게 이어지는지 정리했어요.`, tbl(['과정', '단계', `${S.nm} ${X}`], stRows), true) : '';
   const blocks = C.map((x) => {
@@ -528,6 +663,7 @@ const subjSchool = (S, k, X, ctx, o, L) => {
     return `<article class="x-cc x-dc"><div class="top"><span class="x-sico sm">${sIcon(x.key, 18)}</span><span class="pg">${esc(x.P)}${lvx ? ' · ' + lvx.replace(' 둘 다', '') : ''}</span></div><h3>${esc(S.nm)} ${esc(x.lab)} 과외${DEEP[x.key] ? `<small>${esc(DEEP[x.key].ko)} 과외 · 학교 표기 ${esc(cleanC(x.raw) || x.raw)}</small>` : ''}</h3><p>${DB.ctx}</p>${DB.dd}<div class="lk">${GUIDE[x.key] ? `<a href="${gHref(x.key)}">평가 구성 보기</a>` : ''}<a class="c" href="${T(S.nm + ' ' + x.lab + ' 과외')}">이 과목 상담</a></div></article>`;
   }).join('');
   const secC = n ? sec('COURSES', `${S.nm} ${X} 과목별 과외`, pick([`학교 공식 과목표에 있는 ${X} ${n}개를 과목마다 나눴어요.`, `${n}개 과목, 학교 표기 그대로예요.`, `${S.nm} ${X} 과목 ${n}개예요.`], S.slug + k), `<div class="x-ccards${n === 1 ? ' one' : ''}">${blocks}</div>`) : '';
+  const secX = XP.map(([g, X2]) => sec(XSEC[g][0], `${S.nm} ${X2} 과외`, XSEC[g][2], `<div class="x-ccards">${g === 'lang' ? langBlocks(S, S.subjx.lang, L) : S.subjx[g].map(x => xBlock(S, g, x, L)).join('')}</div>`)).join('\n');
   const pts = choicePts(S, k);
   const secQ = pts.length ? sec('CHECK', `${S.nm} ${X}, 먼저 확인할 것`, '', `<div class="x-pts">${pts.map(t => `<div><span>✓</span><p>${t}</p></div>`).join('')}</div>`, true) : '';
   const tk = S.tests.filter(t => TESTK[k].test(t));
@@ -550,15 +686,17 @@ const subjSchool = (S, k, X, ctx, o, L) => {
   if (k === 'english' && C.some(x => /English B/.test(x.lab))) faq.push([`${S.nm}에서 English A와 B는 어떻게 달라요?`, `English A는 모국어 수준 문학·언어 과목이고, English B는 영어를 외국어로 배우는 과목이에요. ${S.nm}에는 둘 다 있어서 배정을 먼저 확인해요.`]);
   if (k === 'science' && C.some(x => x.P === 'IB DP')) faq.push([`${S.nm} IB 과학 IA도 봐줘요?`, `${C.filter(x => x.P === 'IB DP').slice(0, 3).map(x => x.lab.replace('IB ', '')).join(', ')} 같은 ${S.nm} 과목 기준으로 연구 질문, 실험 설계, 데이터 처리를 피드백해요. 보고서는 학생이 직접 써요.`]);
   if (k === 'science' && C.some(x => x.P === 'AP')) faq.push([`${S.nm} AP 과학은 몇 과목이에요?`, `공개 목록 기준 ${C.filter(x => x.P === 'AP').length}개(${C.filter(x => x.P === 'AP').map(x => x.lab.replace('AP ', '')).join(', ')})예요.`]);
+  for (const [g, X2] of XP) faq.push([`${S.nm} ${X2} 과외도 해요?`, `네. ${S.nm} 과목표에 있는 ${esc(g === 'lang' ? [...new Set(S.subjx.lang.map(y => y.lk))].join(', ') : S.subjx[g].map(y => y.lab).slice(0, 4).join(', '))} 기준으로 1:1 화상 수업을 해요.`]);
   faq.push(V.faqEnd(S));
   const srcs = srcFor(S, k === 'math' ? ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'results', 'admission_tests', 'grades'] : k === 'english' ? ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'eal', 'language_policy', 'admission_tests', 'nationalities', 'year_start'] : ['dp_subjects', 'ap_courses', 'igcse_alevel_subjects', 'programmes', 'year_start']);
   const secS = sec('SOURCES', `${S.nm} ${X} 자료 출처`, '', (srcs.length ? `<ul class="x-notes">${srcs.slice(0, 5).map(u => `<li>${link(u, esc(host(u)) + ' · ' + esc((() => { const pth = u.replace(/^https?:\/\/[^/]+/, ''); try { return decodeURI(pth); } catch (e) { return pth; } })().slice(0, 50) || '/'))}</li>`).join('')}</ul>` : '') + `<p class="x-src">${V.disc(S)}</p>`);
   const box = sbox(S, k, X, C, [S.grades ? ['학년', esc(S.grades)] : null, k === 'english' ? ['EAL', S.eal ? '있음' : '공개 자료 없음'] : null, S.yearStart ? ['학년 시작', esc(S.yearStart)] : null, k === 'math' && tk.length ? ['입학 수학', esc(tk.slice(0, 2).join(', '))] : null].filter(Boolean).slice(0, 3));
   const body = `<div class="x-sp">${hero(`<a href="/schools.html">학교별 ${X} 과외</a> › <a href="/country/${S.cslug}.html">${esc(S.country)}</a> › ${esc(S.nm)}`, `${esc(S.city || S.country)} · ${esc(progs.join('·') || '국제학교')}`, `${esc(S.ko)} ${X}과외<br><em>${S.nm !== S.ko ? esc(S.nm) + ' ' : ''}${esc(top || progs.join('·') || X)}${top ? ' 과외' : ''}</em>`, lead, T(S.nm + ' ' + X + ' 과외'), `${esc(S.nm)} ${X} 상담 →`, box)}${trustBar(TRUSTX[k])}
 ${pick([[secC, secP, secQ, secF], [secQ, secC, secF, secP], [secC, secF, secQ, secP]], S.slug + k, 6).join('\n')}
-${secSis}${secN}${faqHtml(faq.slice(0, 5), `${esc(S.nm)} ${X} 과외 자주 묻는 질문`)}${secS}
+${secX}
+${secSis}${secN}${faqHtml(faq.slice(0, 7), `${esc(S.nm)} ${X} 과외 자주 묻는 질문`)}${secS}
 ${endBlk(V.end(S), S.nm + ' ' + X + ' 과외', '과외 상담 신청 →')}</div>`;
-  return { file, path: '/' + file, cls: 'x-home', title, desc: `${S.ko} ${X} 과외: ${n ? C.map(x => x.lab).slice(0, 4).join(', ') : progs.join('·')}. 학교 공식 과목표 기준 1:1 온라인 수업.`.slice(0, 160), body, jsonld: [faqLd(faq.slice(0, 5)), crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html'], [S.country, 'country/' + S.cslug + '.html'], [S.nm, file]])] };
+  return { file, path: '/' + file, cls: 'x-home', title, desc: `${S.ko} ${X} 과외: ${n ? C.map(x => x.lab).slice(0, 4).join(', ') : progs.join('·')}. 학교 공식 과목표 기준 1:1 온라인 수업.`.slice(0, 160), body, jsonld: [faqLd(faq.slice(0, 7)), crumbLd(o.origin, [[`학교별 ${X} 과외`, 'schools.html'], [S.country, 'country/' + S.cslug + '.html'], [S.nm, file]])] };
 };
 
 // ── 학교 찾기(검색 + 탭 + 카드) ──
